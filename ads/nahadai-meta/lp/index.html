@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>卒業生が多い教室ほど、1億円に近い｜無料オンライン講座</title>
-<meta name="claude:search" content="習い事教室の経営者向けに、客単価100万円の講座づくりを伝える無料オンライン講座の申込ランディングページ。紺と金の配色で、天井を突き抜ける棒グラフ、833人と100人の比較、講座の中身のネタバレ、講師紹介を短く並べ、画面下に申込ボタンを固定したスマホ向けLP。">
+<meta name="claude:search" content="習い事教室の経営者向けに、客単価100万円の講座づくりを伝える無料オンライン講座の申込ランディングページ。紺と金と生成りの帯を交互に重ね、天井を突き抜ける棒グラフ、833人と100人の比較カード、講座で話す4つのカード、講師紹介、進む人と進まない人の分かれ道を並べ、画面下に申込ボタンを固定したスマホ向けLP。">
 <meta name="description" content="休むと売上が止まる年商8桁の習い事教室の先生へ。客単価100万円の講座を持つための無料オンライン講座。">
 <meta property="og:title" content="卒業生が多い教室ほど、1億円に近い">
 <meta property="og:type" content="website">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@900&family=Noto+Sans+JP:wght@500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@700;900&family=Noto+Sans+JP:wght@500;700;900&display=swap" rel="stylesheet">
 <!-- Meta Pixel：IDを入れたら下のコメントを外す
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
@@ -19,68 +19,114 @@ fbq('init','PIXEL_ID'); fbq('track','PageView');
 </script>
 -->
 <style>
-:root{--navy:#14214a;--navy-d:#08122b;--cream:#f8f3e7;--gold:#d9b260;--gold-l:#f3dc95;--gold-d:#a97c2c;--mute:#aab3cc}
+:root{--navy:#14214a;--navy2:#1d2d5c;--deep:#08122b;--ivory:#f7f2e6;--paper:#fffdf8;--ink:#1a2240;--sub:#5b6382;
+      --gold:#d9b260;--gold-l:#f3dc95;--gold-d:#a97c2c;--gold-t:#b98a35;--mute:#aab3cc;--line:#e6dfcd}
 *{margin:0;padding:0;box-sizing:border-box;min-width:0}
-body{font-family:"Noto Sans JP",sans-serif;font-feature-settings:"palt";color:var(--cream);line-height:1.8;
-     background:linear-gradient(180deg,#1d2d5c 0,var(--navy) 900px,var(--navy-d) 100%);padding-bottom:96px;overflow-x:clip}
-.w{max-width:560px;margin:0 auto;padding:0 20px;text-align:center}
-.nw{white-space:nowrap}
+body{font-family:"Noto Sans JP",sans-serif;font-feature-settings:"palt";line-height:1.8;color:var(--ink);background:var(--deep);
+     padding-bottom:92px;overflow-x:clip}
+.w{max-width:560px;margin:0 auto;padding:0 20px}
+.c{text-align:center}
 .g{background:linear-gradient(180deg,var(--gold-l),var(--gold) 55%,var(--gold-d));-webkit-background-clip:text;background-clip:text;color:transparent}
-.serif{font-family:"Noto Serif JP",serif;font-weight:900}
-u{text-decoration:none;background:linear-gradient(transparent 62%,rgba(217,178,96,.45) 62%)}
+.gd{color:var(--gold-t)}
+u{text-decoration:none;background:linear-gradient(transparent 62%,rgba(217,178,96,.42) 62%)}
 
+/* 帯：背景を交互に。下端を三角で次の帯へつなぐ */
+.band{position:relative;padding:64px 0 72px}
+.band.dark{background:linear-gradient(180deg,var(--navy2),var(--navy));color:var(--ivory)}
+.band.light{background:var(--ivory);color:var(--ink)}
+.band.deep{background:var(--deep);color:var(--ivory)}
+.band::after{content:"";position:absolute;left:50%;bottom:-21px;transform:translateX(-50%);z-index:2;
+             border-left:26px solid transparent;border-right:26px solid transparent;border-top:22px solid var(--tip)}
+.band.dark{--tip:var(--navy)}.band.light{--tip:var(--ivory)}.band.deep{--tip:var(--deep)}
+.band.last::after{display:none}
+
+/* 見出しラベル＋見出し */
+.lbl{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:14px}
+.lbl span{font-size:13px;font-weight:900;letter-spacing:.06em;padding:4px 14px;border-radius:999px;border:1px solid currentColor}
+.lbl::before,.lbl::after{content:"";width:34px;height:1px;background:currentColor;opacity:.6}
+.dark .lbl,.deep .lbl{color:var(--gold)}
+.light .lbl{color:var(--gold-t)}
+h2{font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(25px,7vw,34px);line-height:1.45;text-align:center;margin-bottom:28px}
+
+/* ===== 上部帯・FV ===== */
 .gate{background:linear-gradient(180deg,#f3dc95,#d4a94f);color:#2a1d05;font-weight:900;font-size:clamp(14px,3.9vw,17px);
       padding:11px 12px;text-align:center;line-height:1.5}
-.gate u{background:linear-gradient(transparent 60%,rgba(255,255,255,.55) 60%)}
-.note{font-size:11px;color:var(--mute);text-align:right;padding:6px 14px 0}
-
-.fv{padding:18px 0 8px}
-.quote{font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(18px,5vw,22px);color:#e6e2d8}
-h1{font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(38px,11vw,62px);line-height:1.28;margin:8px 0 6px;
-   text-shadow:0 6px 22px rgba(0,0,0,.35)}
+.gate u{background:linear-gradient(transparent 60%,rgba(255,255,255,.6) 60%)}
+.fv{padding:14px 0 64px;background:radial-gradient(ellipse 90% 45% at 50% 30%,rgba(70,95,160,.32),transparent 70%),linear-gradient(180deg,var(--navy2),var(--navy))}
+.fv .note{font-size:11px;color:var(--mute);text-align:right;margin-bottom:12px}
+.quote{font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(17px,4.8vw,21px);color:#e6e2d8}
+h1{font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(38px,11vw,62px);line-height:1.28;margin:8px 0 14px;
+   color:var(--ivory);text-shadow:0 6px 22px rgba(0,0,0,.35)}
 h1>span{display:block}
 h1 .big{font-size:1.18em}
-.neg{font-weight:700;font-size:clamp(14px,3.9vw,17px);color:#e2ddd1}
-.chart{display:block;width:100%;max-width:520px;margin:22px auto 6px;overflow:visible}
-.book{display:none;width:150px;margin:20px auto 4px;border-radius:4px;box-shadow:0 16px 34px rgba(0,0,0,.5)}
+.neg{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:6px}
+.neg span{font-size:13px;font-weight:900;color:var(--ivory);border:1px solid rgba(243,220,149,.55);border-radius:6px;padding:3px 10px;white-space:nowrap}
+.neg span::after{content:"なし";color:var(--gold-l);margin-left:4px}
+.chart{display:block;width:100%;max-width:520px;margin:22px auto 0;overflow:visible}
+.offer{margin:22px auto 0;max-width:460px;background:rgba(255,255,255,.07);border:1px solid rgba(217,178,96,.5);border-radius:12px;padding:12px 14px;
+       font-size:clamp(14px,3.9vw,16px);font-weight:700;line-height:1.65;color:#e9ecf4}
+.offer b{color:var(--gold-l)}
+.book{display:none;width:150px;margin:24px auto 0;border-radius:4px;box-shadow:0 16px 34px rgba(0,0,0,.5)}
 .is-book .chart{display:none}.is-book .book{display:block}.is-book h1{font-size:clamp(34px,9.6vw,58px)}
 
-section{padding:56px 0 0}
-h2{font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(25px,7vw,34px);line-height:1.45;margin-bottom:22px}
+/* ===== 比較 ===== */
+.vs{display:grid;grid-template-columns:1fr auto 1fr;align-items:stretch;gap:8px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px 8px 16px;text-align:center;box-shadow:0 10px 24px rgba(20,33,74,.07)}
+.card small{display:block;font-size:12.5px;font-weight:700;color:var(--sub);line-height:1.5}
+.card b{display:block;font-family:"Noto Serif JP",serif;font-size:clamp(40px,12vw,58px);line-height:1.2;color:var(--navy)}
+.card b i{font-style:normal;font-size:.38em;margin-left:2px}
+.card p{font-size:12px;color:var(--sub)}
+.card.win{background:var(--navy);border-color:var(--navy);color:var(--ivory)}
+.card.win small,.card.win p{color:#c9cfdf}
+.card.win b{color:transparent;background:linear-gradient(180deg,#f3dc95,#c79a43);-webkit-background-clip:text;background-clip:text}
+.arrow{display:grid;place-items:center;color:var(--gold-t);font-weight:900;font-size:22px}
+.res{margin-top:22px;background:var(--paper);border-left:4px solid var(--gold);border-radius:0 12px 12px 0;padding:14px 16px;
+     font-weight:700;font-size:clamp(15px,4.2vw,17px);line-height:1.7}
 
-.vs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.vs div{border-radius:14px;padding:16px 8px 14px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14)}
-.vs div.win{background:rgba(217,178,96,.1);border-color:var(--gold)}
-.vs small{display:block;font-size:12.5px;font-weight:700;color:var(--mute)}
-.vs b{display:block;font-family:"Noto Serif JP",serif;font-size:clamp(40px,12vw,58px);line-height:1.15}
-.vs b i{font-style:normal;font-size:.38em;margin-left:2px}
-.vs .win b{color:transparent;background:linear-gradient(180deg,#f3dc95,#b4862f);-webkit-background-clip:text;background-clip:text}
-.vs p{font-size:12px;color:var(--mute)}
-.after{margin-top:18px;font-weight:700;font-size:clamp(15px,4.2vw,18px)}
+/* ===== 4つ ===== */
+.items{display:grid;gap:12px;counter-reset:n}
+.item{display:grid;grid-template-columns:56px 1fr;border-radius:14px;overflow:hidden;background:rgba(255,255,255,.05);border:1px solid rgba(217,178,96,.4)}
+.item .no{display:grid;place-items:center;background:linear-gradient(180deg,#f3dc95,#c99a3f);color:#2a1d05;
+          font-family:"Noto Serif JP",serif;font-weight:900;font-size:30px}
+.item .tx{padding:14px 14px 12px}
+.item h3{font-size:clamp(15.5px,4.3vw,18px);font-weight:900;line-height:1.5;color:#fff}
+.item h3 span{white-space:nowrap}
+.item .tag{display:inline-block;margin-top:8px;font-size:12px;font-weight:700;color:var(--gold-l);background:rgba(217,178,96,.14);border-radius:4px;padding:2px 8px}
+.ticket{position:relative;margin-top:30px;border:2px dashed var(--gold);border-radius:16px;padding:22px 16px 20px;text-align:center}
+.ticket p{font-weight:700;font-size:clamp(14.5px,4vw,16px);color:#dfe3ee}
+.ticket strong{display:block;font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(46px,13vw,66px);line-height:1.3}
+.ticket strong small{font-size:.48em;color:var(--ivory)}
 
-.list{text-align:left;list-style:none;display:grid;gap:16px;margin-top:4px}
-.list li{display:grid;grid-template-columns:24px 1fr;gap:8px;font-weight:900;font-size:clamp(15.5px,4.3vw,18px);line-height:1.55}
-.list li::before{content:"✔";color:var(--gold);font-size:17px}
-.list li span{display:block;font-weight:500;font-size:clamp(13px,3.6vw,15px);color:var(--mute);margin-top:2px}
-.free{margin-top:34px;font-weight:900;font-size:clamp(15px,4.2vw,18px);line-height:1.7;font-style:italic}
-.free strong{display:block;font-family:"Noto Serif JP",serif;font-style:normal;font-size:clamp(48px,14vw,72px);line-height:1.25}
-.free strong small{font-size:.5em;color:var(--cream)}
+/* ===== 講師 ===== */
+.prof{background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 10px 24px rgba(20,33,74,.07)}
+.prof .hd{display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:center;padding:20px 20px 16px;border-bottom:1px solid var(--line)}
+.prof .mono{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:var(--gold-l);
+            font-family:"Noto Serif JP",serif;font-weight:900;font-size:26px}
+.prof .role{font-size:12.5px;font-weight:700;color:var(--gold-t)}
+.prof .nm{font-family:"Noto Serif JP",serif;font-weight:900;font-size:23px;line-height:1.3}
+.prof .nm small{font-family:"Noto Sans JP";font-size:12px;font-weight:500;color:var(--sub);margin-left:6px}
+.prof .say{position:relative;margin:18px 20px 0;background:var(--ivory);border-radius:12px;padding:16px;font-size:clamp(14.5px,4vw,16px);line-height:1.9}
+.prof .say::before{content:"";position:absolute;top:-10px;left:26px;border:10px solid transparent;border-top:0;border-bottom-color:var(--ivory)}
+.prof .rec{margin:16px 20px 20px;background:var(--navy);color:var(--ivory);border-radius:12px;padding:14px;text-align:center}
+.prof .rec small{display:block;font-size:12px;color:#c9cfdf}
+.prof .rec b{font-family:"Noto Serif JP",serif;font-size:clamp(26px,7.5vw,32px);line-height:1.35}
 
-.me img{display:none}
-.me .nm{font-family:"Noto Serif JP",serif;font-weight:900;font-size:24px}
-.me .role{font-size:13.5px;font-weight:700;color:var(--gold)}
-.me p.t{font-size:clamp(15px,4.1vw,17px);margin-top:20px;line-height:2}
-.me .rec{display:inline-block;margin-top:18px;border:1px solid rgba(217,178,96,.5);border-radius:12px;padding:12px 20px}
-.me .rec small{display:block;font-size:12px;color:var(--mute)}
-.me .rec b{font-family:"Noto Serif JP",serif;font-size:30px;line-height:1.3}
-
-.split{margin-top:44px;font-size:clamp(15px,4.1vw,17px);line-height:2}
-.split p+p{margin-top:16px}
-
-.legal{font-size:11px;color:#7f89a6;text-align:left;margin-top:48px;line-height:1.7}
-.foot{font-size:12px;color:#8e97b3;margin:18px 0 28px}
+/* ===== 分かれ道 ===== */
+.fork{display:grid;gap:12px}
+.way{border-radius:14px;padding:18px 16px 16px;display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:start}
+.way .mk{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:20px}
+.way h3{font-size:clamp(15px,4.2vw,17px);font-weight:900;line-height:1.55}
+.way p{font-size:14px;margin-top:4px;line-height:1.6}
+.way.no{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.14);color:#9aa3bd}
+.way.no .mk{background:rgba(255,255,255,.08);color:#9aa3bd}
+.way.go{background:rgba(217,178,96,.1);border:1px solid var(--gold);color:var(--ivory)}
+.way.go .mk{background:var(--gold);color:#2a1d05}
+.way.go p{color:var(--gold-l);font-weight:700}
+.legal{font-size:11px;color:#7f89a6;margin-top:40px;line-height:1.7}
+.foot{font-size:12px;color:#8e97b3;text-align:center;margin-top:16px}
 .foot a{color:#b8c0d8;margin:0 6px}
 
+/* ===== 固定CTA ===== */
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:9;padding:10px 14px calc(10px + env(safe-area-inset-bottom));
      background:rgba(8,18,43,.94);backdrop-filter:blur(8px);border-top:1px solid rgba(217,178,96,.35)}
 .cta{display:block;max-width:520px;margin:0 auto;text-decoration:none;text-align:center;border-radius:12px;padding:11px 10px 9px;
@@ -88,18 +134,23 @@ h2{font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(25px,7vw,34
 .cta b{display:block;font-weight:900;font-size:clamp(17px,4.8vw,20px);letter-spacing:.04em;line-height:1.4}
 .cta small{display:block;font-weight:700;font-size:13px;line-height:1.4}
 .cta small:empty{display:none}
+.cta b::after{content:"→";margin-left:8px}
+.cta.in{margin-top:26px;padding:16px 10px 13px;border-radius:14px}
+.cta.in b{font-size:clamp(18px,5.2vw,22px)}
+.cta-note{text-align:center;font-size:12px;color:#aab3cc;margin-top:8px}
 </style>
 </head>
 <body>
 
 <div class="gate" id="gate"><u>休むと売上が止まる</u>年商8桁の習い事教室の先生へ</div>
-<p class="note">※成果には個人差があります。</p>
 
-<header class="fv" id="fv">
-  <div class="w">
+<!-- ===== FV ===== -->
+<header class="band dark fv" id="fv">
+  <div class="w c">
+    <p class="note">※成果には個人差があります。</p>
     <p class="quote" id="quote">「教えるほど、天井が近づく…」</p>
     <h1 id="h1"><span>卒業生が多い</span><span>教室ほど、</span><span><span class="g big">1億円</span>に近い</span></h1>
-    <p class="neg">（講師の求人・教室の拡大・値上げなしで…）</p>
+    <div class="neg"><span>講師の求人</span><span>教室の拡大</span><span>値上げ</span></div>
     <svg class="chart" viewBox="0 0 800 330" role="img" aria-label="5本の棒は天井の線を越えられず、6本目の金の棒だけが天井を突き抜けている図">
       <defs>
         <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3dc95"/><stop offset=".55" stop-color="#d9b260"/><stop offset="1" stop-color="#a97c2c"/></linearGradient>
@@ -117,50 +168,77 @@ h2{font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(25px,7vw,34
       <rect x="644" y="6" width="78" height="314" rx="3" fill="url(#g1)"/>
       <line x1="0" y1="321" x2="800" y2="321" stroke="#8e9bbb" stroke-width="3"/>
     </svg>
+    <p class="offer" id="offer"><b>無料オンライン講座</b>で、客単価100万円の講座を持つための<b>4つの仕組み</b>をお話しします。</p>
     <img class="book" src="img/book-cover.jpg" alt="書籍『卒業生が多い教室ほど、1億円に近い』表紙">
   </div>
 </header>
 
-<section>
+<!-- ===== 常識破壊：数字 ===== -->
+<section class="band light">
   <div class="w">
-    <h2>生徒を増やすほど、<br><span class="g">1億円は遠くなる</span></h2>
+    <div class="lbl"><span>計算してみると</span></div>
+    <h2>年商1億円まで、<br><span class="gd">何人集めますか？</span></h2>
     <div class="vs">
-      <div><small>月謝1万円で1億円なら</small><b>833<i>人</i></b><p>毎年集め続ける</p></div>
-      <div class="win"><small>100万円の講座なら</small><b>100<i>人</i></b><p>月に8人ほど</p></div>
+      <div class="card"><small>月謝1万円で<br>1億円なら</small><b>833<i>人</i></b><p>毎年集め続ける</p></div>
+      <div class="arrow">→</div>
+      <div class="card win"><small>100万円の講座で<br>1億円なら</small><b>100<i>人</i></b><p>月に8人ほど</p></div>
     </div>
-    <p class="after">売るものを変えるだけで、<br>追いかける人数は<u>8分の1以下</u>になります。</p>
+    <p class="res">違うのは、先生の努力ではありません。<br><u>売っているもの</u>だけです。</p>
   </div>
 </section>
 
-<section>
+<!-- ===== 講座の中身 ===== -->
+<section class="band dark">
   <div class="w">
-    <h2>ここまで読んだ先生に、<br><span class="g">講座の中身</span>を少しだけ</h2>
-    <ul class="list">
-      <li><div>客単価100万円の講座を、<br class="sp">最短3日で形にする設計図<span>（分厚い教材も、撮りためた動画も不要）</span></div></li>
-      <li><div>一度も会ったことのない人が、<br class="sp">100万円の講座に申し込む流れ<span>（紹介や口コミだけに頼らない）</span></div></li>
-      <li><div>1人あたり1,000円以下で、<br class="sp">受講したい人を集める方法<span>（チラシも高額な広告も使わない）</span></div></li>
-      <li><div>先生がセールスをしなくても<br class="sp">申し込みが入る「座組」<span>（売り込みが苦手な先生ほど効きます）</span></div></li>
-    </ul>
-    <p class="free">本1冊にも書かなかった、この4つを…<strong class="g">無料<small>でどうぞ！</small></strong></p>
+    <div class="lbl"><span>無料講座の中身</span></div>
+    <h2>教室を広げずに次の桁へ<br><span class="g">4つの仕組み</span></h2>
+    <div class="items">
+      <div class="item"><div class="no">1</div><div class="tx"><h3><span>客単価100万円の講座を、</span><span>最短3日で形にする設計図</span></h3><span class="tag">分厚い教材も、撮りためた動画も不要</span></div></div>
+      <div class="item"><div class="no">2</div><div class="tx"><h3><span>一度も会ったことのない人が、</span><span>100万円の講座に申し込む流れ</span></h3><span class="tag">紹介や口コミだけに頼らない</span></div></div>
+      <div class="item"><div class="no">3</div><div class="tx"><h3><span>1人あたり1,000円以下で、</span><span>受講したい人を集める方法</span></h3><span class="tag">チラシも高額な広告も使わない</span></div></div>
+      <div class="item"><div class="no">4</div><div class="tx"><h3><span>先生がセールスをしなくても</span><span>申し込みが入る「座組」</span></h3><span class="tag">売り込みが苦手な先生ほど効く</span></div></div>
+    </div>
+    <div class="ticket">
+      <p id="tk">この4つを、まとめて…</p>
+      <strong class="g">無料<small>でどうぞ！</small></strong>
+    </div>
+    <a class="cta in js-cta" href="#"><b>無料オンライン講座に参加する</b><small class="js-date"></small></a>
+    <p class="cta-note">参加費0円</p>
   </div>
 </section>
 
-<section class="me">
+<!-- ===== 講師 ===== -->
+<section class="band light">
   <div class="w">
-    <p class="role">事業プロデューサー／外部CMO</p>
-    <p class="nm">瀬名波 永遠</p>
-    <p class="t">正直に言うと、僕は習い事の先生ではありません。<br>教えることでは、先生に絶対にかないません。<br><br>ただ、教えている中身を<br><u>「100万円で選ばれる講座」にする仕事</u>だけを<br>ずっとやってきました。</p>
-    <div class="rec"><small>関わった講座・スクール事業の売上</small><b class="g">累計30億円以上</b></div>
-    <div class="split">
-      <p>もしこれを見ている先生が、<br>もっと生徒を増やして教室を広げたいなら、<br><u>この先には進まないでください。</u></p>
-      <p>教える時間を増やさずに、次の桁へ行きたいなら、<br>今すぐ下のボタンから進んでください。</p>
+    <div class="lbl"><span>講師</span></div>
+    <div class="prof">
+      <div class="hd">
+        <div class="mono">T</div>
+        <div><p class="role">事業プロデューサー／外部CMO</p><p class="nm">セナハ トワ</p></div>
+      </div>
+      <p class="say">正直に言うと、僕は習い事の先生ではありません。教える腕では、先生にかないません。<br>その代わり、教えている中身を<u>「100万円で選ばれる講座」にする仕事</u>だけを、ずっとやってきました。<br>足りないのは、教える力ではなく<b>“売り方”</b>だけかもしれません。</p>
+      <div class="rec"><small>関わった講座・スクール事業の売上</small><b class="g">累計30億円以上</b></div>
     </div>
+  </div>
+</section>
+
+<!-- ===== 分かれ道 ===== -->
+<section class="band deep last">
+  <div class="w">
+    <div class="lbl"><span>最後に</span></div>
+    <h2>この先に進むのは、<br><span class="g">どちらの先生ですか？</span></h2>
+    <div class="fork">
+      <div class="way no"><span class="mk">×</span><div><h3>もっと生徒を集めて、<br>教室を広げたい先生</h3><p>このページは閉じてください。</p></div></div>
+      <div class="way go"><span class="mk">○</span><div><h3>教える時間を増やさずに、<br>次の桁へ行きたい先生</h3><p>下のボタンから、今すぐ参加登録へ。</p></div></div>
+    </div>
+    <a class="cta in js-cta" href="#"><b>無料オンライン講座に参加する</b><small class="js-date"></small></a>
+    <p class="cta-note">参加費0円</p>
     <p class="legal">※本ページで紹介する内容は、将来の成果や売上を保証するものではありません。成果は教室の状況や取り組みにより異なります。本サイトはMeta社（Facebook／Instagram）とは一切関係ありません。</p>
     <p class="foot"><a href="#" id="privacy">プライバシーポリシー</a><a href="#" id="tokusho">特定商取引法に基づく表記</a></p>
   </div>
 </section>
 
-<div class="bar"><a class="cta" id="cta" href="#"><b>無料オンライン講座に参加する</b><small id="date"></small></a></div>
+<div class="bar"><a class="cta js-cta" href="#"><b>無料オンライン講座に参加する</b><small class="js-date"></small></a></div>
 
 <script>
 {
@@ -173,19 +251,22 @@ const TOKUSHO_URL = '#';
 const $ = id => document.getElementById(id);
 const v = new URLSearchParams(location.search).get('v') || location.hash.slice(1);
 if (v === 'a') {          // 広告A
-  $('gate').innerHTML = '<u>休むと売上が止まる</u>年商8桁の習い事教室の先生へ';
   $('h1').innerHTML = '<span>弟子が育つほど、</span><span><span class="g">次の桁</span>に近い</span>';
 } else if (v === 'book') { // Kindle本の読者
   $('fv').classList.add('is-book');
   $('gate').innerHTML = '『卒業生が多い教室ほど、1億円に近い』<u>読者限定</u>';
   $('quote').textContent = '「本に、あえて書かなかったこと…」';
   $('h1').innerHTML = '<span>本に書かなかった</span><span><span class="g big">4つ</span>を、</span><span>無料でお話しします</span>';
+  $('offer').innerHTML = '<b>読者限定</b>の無料オンライン講座です。<br>本の続きを、あなたの教室に当てはめます。';
+  $('tk').textContent = '本に書かなかったこの4つを…';
 }
-$('date').textContent = EVENT_DATE;
+document.querySelectorAll('.js-date').forEach(e => e.textContent = EVENT_DATE);
 const qs = location.search.slice(1);
-const a = $('cta');
-a.href = CTA_URL === '#' ? '#' : CTA_URL + (qs ? (CTA_URL.includes('?') ? '&' : '?') + qs : '');
-a.addEventListener('click', () => { if (window.fbq) fbq('track', 'Lead'); });
+const href = CTA_URL === '#' ? '#' : CTA_URL + (qs ? (CTA_URL.includes('?') ? '&' : '?') + qs : '');
+document.querySelectorAll('.js-cta').forEach(a => {
+  a.href = href;
+  a.addEventListener('click', () => { if (window.fbq) fbq('track', 'Lead'); });
+});
 $('privacy').href = PRIVACY_URL; $('tokusho').href = TOKUSHO_URL;
 }
 </script>
