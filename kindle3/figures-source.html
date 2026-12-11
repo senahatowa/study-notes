@@ -47,6 +47,16 @@ body{margin:0;background:#888}
 .sec:first-child{margin-top:0}
 .sec .sn{font-family:SR;font-weight:900;font-size:70px;color:var(--g);line-height:1;text-align:center}
 .sec .sx{font-weight:900;font-size:34px;line-height:1.5}
+.fu{display:grid;grid-template-columns:200px 1fr 1fr;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.fu>div{padding:22px 24px;border-top:1px solid var(--line);font-weight:700;font-size:27px;display:flex;align-items:center}
+.fu .k{background:#FAFAF7;color:var(--mut);font-size:22px;letter-spacing:.06em}
+.fu .a{color:#7D8280;background:#F4F4F0}
+.fu .b{color:var(--n);background:#FBF3F1;border-left:3px solid var(--r);border-right:3px solid var(--r)}
+.fu .h{border-top:none;font-weight:900;font-size:26px;line-height:1.4}
+.fu .h.a{background:#E4E5E0;color:#6A6F6C}
+.fu .h.b{background:var(--r);color:#fff;border-color:var(--r)}
+.fu .b.last{border-bottom:3px solid var(--r)}
+.fu .b strong{color:var(--r);font-weight:900}
 </style></head><body>
 
 <section class="fig" id="f1"><div class="hd"><span class="no">図1</span><span class="tt">会社の出口は、3つしかないと思われている</span></div>
@@ -73,18 +83,29 @@ body{margin:0;background:#888}
 </div>
 <div class="cap">第4の出口は、<b>他の3つと組み合わせて選べる</b></div></section>
 
-<section class="fig" id="f4"><div class="hd"><span class="no">図4</span><span class="tt">現場を離れても、事業は続いていく</span></div>
+<section class="fig" id="f4"><div class="hd"><span class="no">図4</span><span class="tt">10年後の、2つの姿</span></div>
+<div class="fu">
+<div class="k h"></div><div class="h a">3つの出口だけを選んだ社長</div><div class="h b">第4の出口も選んだ社長</div>
+<div class="k">呼ばれ方</div><div class="a">元社長</div><div class="b"><strong>先生・創始者</strong></div>
+<div class="k">収入</div><div class="a">これまでの蓄え</div><div class="b">教育事業の売上が続く</div>
+<div class="k">業界との縁</div><div class="a">少しずつ薄れていく</div><div class="b">修了生を通じて広がる</div>
+<div class="k">知恵</div><div class="a">本人とともに消える</div><div class="b">教科書として残る</div>
+<div class="k">時間</div><div class="a">ぽっかりと空く</div><div class="b last">家族と好きなことに使える</div>
+</div>
+<div class="cap">同じ社長でも、出口の選び方で<b>10年後の姿</b>が変わる</div></section>
+
+<section class="fig" id="f5"><div class="hd"><span class="no">図5</span><span class="tt">現場を離れても、事業は続いていく</span></div>
 <div class="tl" id="tl"></div>
 <div class="cap">社長の時間は減っていき、<b>事業の売上は残り続ける</b></div></section>
 
-<section class="fig" id="f5"><div class="hd"><span class="no">図5</span><span class="tt">知恵を言葉にすると、どの出口も良くなる</span></div>
+<section class="fig" id="f6"><div class="hd"><span class="no">図6</span><span class="tt">知恵を言葉にすると、どの出口も良くなる</span></div>
 <svg width="1064" height="560" viewBox="0 0 1064 560">
 <g stroke="#A8873A" stroke-width="3" stroke-dasharray="8 8"><line x1="532" y1="140" x2="180" y2="400"/><line x1="532" y1="140" x2="532" y2="400"/><line x1="532" y1="140" x2="884" y2="400"/></g>
 <rect x="312" y="40" width="440" height="120" rx="60" fill="#1F2A24"/>
 <text x="532" y="114" text-anchor="middle" font-size="40" font-weight="900" fill="#fff">知恵を言葉にする</text>
 <g id="br"></g></svg></section>
 
-<section class="fig" id="f6"><div class="hd"><span class="no">図6</span><span class="tt">この本に「あえて書かなかった」4つ</span></div>
+<section class="fig" id="f7"><div class="hd"><span class="no">図7</span><span class="tt">この本に「あえて書かなかった」4つ</span></div>
 <div id="secs"></div></section>
 
 <script>
