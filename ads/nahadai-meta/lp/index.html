@@ -67,6 +67,20 @@ h1 .big{font-size:1.18em}
        font-size:clamp(14px,3.9vw,16px);font-weight:700;line-height:1.65;color:#e9ecf4}
 .offer b{color:var(--gold-l)}
 .offer>span{display:inline-block}
+/* 明るい版（final2・final3：生成り＋赤の取り消し線） */
+.strike{display:none;font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(30px,8.6vw,46px);line-height:1.35;margin-top:2px;color:#2b2b2b}
+.strike s{text-decoration:none;background:linear-gradient(transparent 52%,#c8392f 52%,#c8392f 60%,transparent 60%)}
+.fv.is-light{background:#fffdf8;color:var(--ink);--tip:#fffdf8}
+.is-light .strike{display:block}
+.is-light .note{color:#8a8f9f}
+.is-light .quote{color:#2b2b2b}
+.is-light h1{color:#c8392f;text-shadow:none;font-size:clamp(36px,10.4vw,58px);margin-top:14px}
+.is-light .neg span{color:var(--ink);border-color:var(--gold-t)}
+.is-light .neg span::after{color:#c8392f}
+.is-light .chart{display:none}
+.is-light .offer{background:var(--ivory);border-color:var(--line);color:var(--ink)}
+.is-light .offer b{color:#c8392f}
+.circ{display:inline-block;border:2px solid #c8392f;border-radius:50%;padding:0 6px;margin:0 2px;font-weight:900}
 .book{display:none;width:150px;margin:24px auto 0;border-radius:4px;box-shadow:0 16px 34px rgba(0,0,0,.5)}
 .is-book .chart{display:none}.is-book .book{display:block}.is-book h1{font-size:clamp(34px,9.6vw,58px)}
 
@@ -150,6 +164,7 @@ h1 .big{font-size:1.18em}
   <div class="w c">
     <p class="note">※成果には個人差があります。</p>
     <p class="quote" id="quote">「教えるほど、天井が近づく…」</p>
+    <p class="strike" id="strike"></p>
     <h1 id="h1"><span>卒業生が多い</span><span>教室ほど、</span><span><span class="g big">1億円</span>に近い</span></h1>
     <div class="neg" id="neg"><span>講師の求人</span><span>教室の拡大</span><span>値上げ</span></div>
     <svg class="chart" viewBox="0 0 800 330" role="img" aria-label="5本の棒は天井の線を越えられず、6本目の金の棒だけが天井を突き抜けている図">
@@ -260,8 +275,22 @@ const FV = {
     h1:    '<span>弟子が育つほど、</span><span><span class="g">次の桁</span>に近い</span>',
     offer: '<span>教える時間を増やさずに、</span><span><b>生徒を講師へ</b>。</span><br><span>客単価100万円の<b>認定講座</b>を</span><span>もう一つの柱にする方法を、</span><span><b>無料オンライン講座</b>で</span><span>お話しします。</span>'
   },
-  '3': null, // final3：広告画像を受け取ったら作る
-  '2': null, // final2：広告画像を受け取ったら作る
+  '3': {   // final3「講師の求人を出しても、誰も来ません → 講師は、生徒の中にいます」
+    light: true,
+    gate:   '<u>年商8桁の</u>習い事教室経営者へ',
+    quote:  '講師の求人を出しても、',
+    strike: '<s>誰も来ません</s>',
+    h1:     '<span>講師は、</span><span>生徒の中にいます</span>',
+    offer:  '<span>ベテラン生徒を講師に育てれば、</span><br><span>客単価<span class="circ">100万円</span>の</span><span><b>認定講座</b>を持つ教室へ。</span><br><span>その方法を、</span><span><b>無料オンライン講座</b>で</span><span>お話しします。</span>'
+  },
+  '2': {   // final2「生徒の卒業を、ただの退会で終わらせていませんか → 卒業は、次の売上です」
+    light: true,
+    gate:   '<u>年商8桁の</u>習い事教室経営者へ',
+    quote:  '生徒の卒業を、ただの退会で',
+    strike: '<s>終わらせていませんか</s>',
+    h1:     '<span>卒業は、</span><span>次の売上です</span>',
+    offer:  '<span>卒業の先に、講師になる道を作る。</span><br><span>客単価<span class="circ">100万円</span>の</span><span><b>認定講座</b>を持つ教室へ。</span><br><span>その方法を、</span><span><b>無料オンライン講座</b>で</span><span>お話しします。</span>'
+  },
   'book': { // Kindle本の読者
     book:  true,
     gate:  '『卒業生が多い教室ほど、1億円に近い』<u>読者限定</u>',
@@ -275,6 +304,8 @@ FV.a = FV['4']; FV.b = FV['5'];
 const v = new URLSearchParams(location.search).get('v') || location.hash.slice(1);
 const f = FV[v] || {};
 if (f.book) $('fv').classList.add('is-book');
+if (f.light) $('fv').classList.add('is-light');
+if (f.strike) $('strike').innerHTML = f.strike;
 if (f.gate)   $('gate').innerHTML = f.gate;
 if (f.quote)  $('quote').textContent = f.quote;
 if (f.h1)     $('h1').innerHTML = f.h1;
