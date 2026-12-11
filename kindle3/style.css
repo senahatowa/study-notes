@@ -70,3 +70,18 @@ div.cta li { margin: .55em 0; padding: .25em 0 .25em .8em; border-left: 3px soli
 div.ps { margin: 3em 0 1em; padding: 1.4em 1.2em .8em; background-color: #F7F4EC; border: 1px solid #D8D0BD; }
 div.ps p { margin: 0 0 .9em; }
 div.ps p.ac, div.ps .btnwrap { text-align: center; }
+
+/* 本文中のテキストリンク */
+a.textlink, .textlink { color: #A3241B; font-weight: bold; }
+blockquote a { color: #A3241B; font-weight: bold; }
+
+/* セルフチェック */
+div.check { margin: 2.2em 0; padding: 1.3em 1.3em .8em; background-color: #FBF8F1; border: 2px solid #A8873A; }
+div.check p { margin: 0 0 .9em; }
+div.check ul { margin: .2em 0 1em; padding: 0; list-style: none; }
+div.check li { margin: .45em 0; padding: .2em 0 .35em; border-bottom: 1px dotted #D8D0BD; font-weight: bold; color: #1F2A24; line-height: 1.6; }
+
+/* よくある不安 */
+div.faq { margin: 1.4em 0 2.2em; }
+div.faq p { margin: 0 0 .7em; }
+div.faq p strong { display: block; margin-top: 1.2em; padding: .5em .8em; background-color: #1F2A24; color: #FFFFFF; font-size: .95em; line-height: 1.6; }
