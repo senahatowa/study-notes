@@ -66,6 +66,7 @@ h1 .big{font-size:1.18em}
 .offer{margin:22px auto 0;max-width:460px;background:rgba(255,255,255,.07);border:1px solid rgba(217,178,96,.5);border-radius:12px;padding:12px 14px;
        font-size:clamp(14px,3.9vw,16px);font-weight:700;line-height:1.65;color:#e9ecf4}
 .offer b{color:var(--gold-l)}
+.offer>span{display:inline-block}
 .book{display:none;width:150px;margin:24px auto 0;border-radius:4px;box-shadow:0 16px 34px rgba(0,0,0,.5)}
 .is-book .chart{display:none}.is-book .book{display:block}.is-book h1{font-size:clamp(34px,9.6vw,58px)}
 
@@ -150,7 +151,7 @@ h1 .big{font-size:1.18em}
     <p class="note">※成果には個人差があります。</p>
     <p class="quote" id="quote">「教えるほど、天井が近づく…」</p>
     <h1 id="h1"><span>卒業生が多い</span><span>教室ほど、</span><span><span class="g big">1億円</span>に近い</span></h1>
-    <div class="neg"><span>講師の求人</span><span>教室の拡大</span><span>値上げ</span></div>
+    <div class="neg" id="neg"><span>講師の求人</span><span>教室の拡大</span><span>値上げ</span></div>
     <svg class="chart" viewBox="0 0 800 330" role="img" aria-label="5本の棒は天井の線を越えられず、6本目の金の棒だけが天井を突き抜けている図">
       <defs>
         <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3dc95"/><stop offset=".55" stop-color="#d9b260"/><stop offset="1" stop-color="#a97c2c"/></linearGradient>
@@ -168,7 +169,7 @@ h1 .big{font-size:1.18em}
       <rect x="644" y="6" width="78" height="314" rx="3" fill="url(#g1)"/>
       <line x1="0" y1="321" x2="800" y2="321" stroke="#8e9bbb" stroke-width="3"/>
     </svg>
-    <p class="offer" id="offer"><b>無料オンライン講座</b>で、客単価100万円の講座を持つための<b>4つの仕組み</b>をお話しします。</p>
+    <p class="offer" id="offer"><span>教える時間を増やさずに、</span><span><b>次の桁へ</b>。</span><br><span>客単価100万円の講座を持つための</span><span><b>4つの仕組み</b>を、</span><span><b>無料オンライン講座</b>で</span><span>お話しします。</span></p>
     <img class="book" src="img/book-cover.jpg" alt="書籍『卒業生が多い教室ほど、1億円に近い』表紙">
   </div>
 </header>
@@ -249,17 +250,37 @@ const PRIVACY_URL = '#';
 const TOKUSHO_URL = '#';
 /* ========================================== */
 const $ = id => document.getElementById(id);
+/* ===== クリエイティブごとのファーストビュー =====
+   広告のリンク先URLの末尾に ?v=番号 を付ける（例：…/?v=4）。番号は広告画像のファイル名 final◯ と同じ。
+   書かれていない項目は既定（final5）のまま。 */
+const FV = {
+  '5': {}, // final5「卒業生が多い教室ほど、1億円に近い」＝既定
+  '4': {   // final4「弟子が育つほど、次の桁に近い」
+    gate:  '<u>年商1億円を目指す</u>習い事教室の先生へ',
+    h1:    '<span>弟子が育つほど、</span><span><span class="g">次の桁</span>に近い</span>',
+    offer: '<span>教える時間を増やさずに、</span><span><b>生徒を講師へ</b>。</span><br><span>客単価100万円の<b>認定講座</b>を</span><span>もう一つの柱にする方法を、</span><span><b>無料オンライン講座</b>で</span><span>お話しします。</span>'
+  },
+  '3': null, // final3：広告画像を受け取ったら作る
+  '2': null, // final2：広告画像を受け取ったら作る
+  'book': { // Kindle本の読者
+    book:  true,
+    gate:  '『卒業生が多い教室ほど、1億円に近い』<u>読者限定</u>',
+    quote: '「本に、あえて書かなかったこと…」',
+    h1:    '<span>本に書かなかった</span><span><span class="g big">4つ</span>を、</span><span>無料でお話しします</span>',
+    offer: '<span><b>読者限定</b>の無料オンライン講座です。</span><br><span>本の続きを、</span><span>あなたの教室に当てはめます。</span>',
+    ticket:'本に書かなかったこの4つを…'
+  }
+};
+FV.a = FV['4']; FV.b = FV['5'];
 const v = new URLSearchParams(location.search).get('v') || location.hash.slice(1);
-if (v === 'a') {          // 広告A
-  $('h1').innerHTML = '<span>弟子が育つほど、</span><span><span class="g">次の桁</span>に近い</span>';
-} else if (v === 'book') { // Kindle本の読者
-  $('fv').classList.add('is-book');
-  $('gate').innerHTML = '『卒業生が多い教室ほど、1億円に近い』<u>読者限定</u>';
-  $('quote').textContent = '「本に、あえて書かなかったこと…」';
-  $('h1').innerHTML = '<span>本に書かなかった</span><span><span class="g big">4つ</span>を、</span><span>無料でお話しします</span>';
-  $('offer').innerHTML = '<b>読者限定</b>の無料オンライン講座です。<br>本の続きを、あなたの教室に当てはめます。';
-  $('tk').textContent = '本に書かなかったこの4つを…';
-}
+const f = FV[v] || {};
+if (f.book) $('fv').classList.add('is-book');
+if (f.gate)   $('gate').innerHTML = f.gate;
+if (f.quote)  $('quote').textContent = f.quote;
+if (f.h1)     $('h1').innerHTML = f.h1;
+if (f.chips)  $('neg').innerHTML = f.chips.map(c => '<span>' + c + '</span>').join('');
+if (f.offer)  $('offer').innerHTML = f.offer;
+if (f.ticket) $('tk').textContent = f.ticket;
 document.querySelectorAll('.js-date').forEach(e => e.textContent = EVENT_DATE);
 const qs = location.search.slice(1);
 const href = CTA_URL === '#' ? '#' : CTA_URL + (qs ? (CTA_URL.includes('?') ? '&' : '?') + qs : '');
