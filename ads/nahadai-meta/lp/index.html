@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>卒業生が多い教室ほど、1億円に近い｜無料オンライン講座</title>
+<meta name="claude:search" content="習い事教室の経営者向けに、客単価100万円の講座づくりを伝える無料オンライン講座の申込ランディングページ。紺と金の配色で、天井を突き抜ける棒グラフ、833人と100人の比較図、講座で話す4つの内容、講師紹介、よくある質問を縦に並べたスマホ向けLP。">
 <meta name="description" content="年商8桁の習い事教室を経営する先生へ。教える時間を増やさずに次の桁へ。客単価100万円の講座を持つための無料オンライン講座。">
 <meta property="og:title" content="卒業生が多い教室ほど、1億円に近い">
 <meta property="og:description" content="教える時間を増やさずに、次の桁へ。客単価100万円の講座を持つ習い事教室の経営｜無料オンライン講座">
@@ -531,7 +532,7 @@ const PRIVACY_URL = '#';      // プライバシーポリシーのURL
 /* ========================================== */
 
 const params = new URLSearchParams(location.search);
-const v = params.get('v');
+const v = params.get('v') || location.hash.slice(1);
 const $ = id => document.getElementById(id);
 if (v === 'a') {          // 広告A
   $('fv-eyebrow').textContent = '年商1億円を目指す習い事教室を経営する先生へ';
