@@ -1,0 +1,213 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><style>
+@font-face{font-family:NS;src:url(file:///tmp/claude-0/s/844182948011/scratchpad/fonts/NotoSansCJKjp-Medium.otf);font-weight:500}
+@font-face{font-family:NS;src:url(file:///tmp/claude-0/s/844182948011/scratchpad/fonts/NotoSansCJKjp-Bold.otf);font-weight:700}
+@font-face{font-family:NS;src:url(file:///tmp/claude-0/s/844182948011/scratchpad/fonts/NotoSansCJKjp-Black.otf);font-weight:900}
+@font-face{font-family:SR;src:url(file:///tmp/claude-0/s/844182948011/scratchpad/fonts/NotoSerifCJKjp-Black.otf);font-weight:900}
+:root{--n:#13213B;--g:#B8893A;--gl:#E9D9B4;--r:#B3261E;--rl:#F6E3E1;--mut:#7B8190;--line:#E4E1DA;--soft:#F5F3EE}
+*{box-sizing:border-box}
+body{margin:0;background:#888}
+.fig{width:1200px;padding:60px 68px 68px;background:#fff;font-family:NS;color:var(--n);margin-bottom:40px;font-feature-settings:"palt"}
+.hd{display:flex;align-items:baseline;gap:20px;border-bottom:2px solid var(--n);padding-bottom:20px;margin-bottom:46px}
+.no{font-weight:700;font-size:26px;color:var(--g);letter-spacing:.06em;white-space:nowrap}
+.tt{font-weight:900;font-size:42px;letter-spacing:.02em;line-height:1.3}
+.cap{margin-top:34px;font-weight:700;font-size:28px;text-align:center;color:var(--n)}
+.cap b{color:var(--r);font-weight:900}
+svg text{font-family:NS}
+/* 2 schedule */
+.grid{display:grid;grid-template-columns:110px repeat(7,1fr);gap:10px}
+.grid .dh{text-align:center;font-weight:900;font-size:28px;padding-bottom:6px}
+.grid .tm{font-weight:500;font-size:22px;color:var(--mut);display:flex;align-items:center}
+.c{height:62px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:22px}
+.c.t{background:var(--n);color:#fff}.c.s{background:var(--g);color:#fff}.c.e{border:2px dashed #C9C5BC;color:#A9A59C;font-weight:500}
+.eqbox{margin-top:44px;display:flex;align-items:center;justify-content:center;gap:18px;padding:30px;background:var(--soft);border-radius:16px}
+.eqbox .k{font-weight:900;font-size:34px}
+.eqbox .op{font-weight:700;font-size:34px;color:var(--mut)}
+.eqbox .chip{font-weight:700;font-size:28px;background:#fff;border:2px solid var(--n);border-radius:999px;padding:8px 26px}
+/* 3 dots */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.panel{border:1px solid var(--line);border-radius:18px;padding:34px 30px 30px;text-align:center}
+.panel .lb{font-weight:700;font-size:26px;color:var(--mut)}
+.panel .big{font-weight:900;font-size:74px;line-height:1.15;margin:6px 0 24px}
+.panel .big small{font-size:32px;margin-left:6px}
+.panel .ft{font-weight:500;font-size:22px;color:var(--mut);margin-top:22px}
+/* 4 products */
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.card{border:1px solid var(--line);border-radius:18px;padding:34px 36px;position:relative;min-height:250px}
+.card .n{font-family:SR;font-weight:900;font-size:64px;color:var(--g);line-height:1;position:absolute;right:34px;top:28px;opacity:.9}
+.card .tg{font-weight:700;font-size:22px;color:var(--g);letter-spacing:.06em}
+.card h3{margin:10px 0 16px;font-weight:900;font-size:40px}
+.card p{margin:0;font-weight:500;font-size:25px;line-height:1.65;color:#3B4252}
+/* 5 compare */
+.cmp{display:grid;grid-template-columns:200px 1fr 1fr;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.cmp div{padding:26px 26px;font-size:26px;font-weight:700;border-top:1px solid var(--line);display:flex;align-items:center;line-height:1.5}
+.cmp .h{border-top:none;flex-direction:column;justify-content:center;padding:34px 20px}
+.cmp .h .p{font-weight:900;font-size:62px;line-height:1.1;margin-top:6px}
+.cmp .h .bd{margin-top:14px;font-size:24px;font-weight:900;color:#fff;padding:6px 22px;border-radius:999px}
+.cmp .rl{background:var(--soft);color:var(--mut);font-size:23px;justify-content:center;text-align:center}
+.cmp .a{background:#FAFAF8;color:#6B7180}.cmp .b{background:var(--rl);color:var(--n)}
+/* 7 steps */
+.steps{display:grid;grid-template-columns:1fr 40px 1fr 40px 1fr;align-items:stretch}
+.st{border-radius:18px;padding:30px 26px;text-align:center;background:var(--soft)}
+.st .sn{font-weight:700;font-size:22px;color:var(--g);letter-spacing:.12em}
+.st .sc{font-family:SR;font-weight:900;font-size:64px;line-height:1.1;color:var(--n)}
+.st .sx{font-weight:900;font-size:30px;line-height:1.45;margin-top:8px}
+.st.last{background:var(--n)}.st.last .sc,.st.last .sx{color:#fff}
+.ar{display:flex;align-items:center;justify-content:center}
+.sub{margin:56px 0 22px;font-weight:900;font-size:32px;text-align:center}
+.row{display:grid;grid-template-columns:210px 1fr 200px;align-items:center;gap:24px;padding:26px 30px;border-radius:16px;margin-top:14px}
+.row .rn{font-weight:700;font-size:25px}
+.row .rv{font-weight:900;font-size:40px;text-align:right}
+.row.a{background:var(--soft)}.row.a .rn,.row.a .rv{color:#6B7180}
+.row.b{background:var(--rl)}.row.b .rn,.row.b .rv{color:var(--r)}
+.dots{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+.dots i{display:block;border-radius:50%}
+.row .rs{font-weight:500;font-size:22px;color:var(--mut);margin-top:10px}
+/* 8 formula */
+.fbox{border-radius:18px;padding:28px 34px}
+.fbox .fl{font-weight:700;font-size:23px;letter-spacing:.06em}
+.fbox .fx{font-weight:900;font-size:46px;margin:6px 0 4px}
+.fbox .fs{font-weight:500;font-size:24px}
+.fbox.a{background:var(--soft);color:#7B8190}
+.fbox.b{background:var(--rl);color:var(--r)} .fbox.b .fs{color:var(--n)}
+/* 9 secrets */
+.sec{display:grid;grid-template-columns:110px 1fr 70px;align-items:center;gap:20px;padding:30px 34px;border:1px solid var(--line);border-radius:18px;margin-top:18px}
+.sec:first-child{margin-top:0}
+.sec .sn{font-family:SR;font-weight:900;font-size:70px;color:var(--g);line-height:1;text-align:center}
+.sec .sx{font-weight:900;font-size:34px;line-height:1.5}
+</style></head><body>
+
+<!-- 1 ceiling -->
+<section class="fig" id="f1"><div class="hd"><span class="no">図1</span><span class="tt">うまくいくほど、天井に近づいていく</span></div>
+<svg width="1064" height="560" viewBox="0 0 1064 560">
+<defs><linearGradient id="ar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#13213B" stop-opacity=".16"/><stop offset="1" stop-color="#13213B" stop-opacity="0"/></linearGradient></defs>
+<line x1="70" y1="500" x2="1040" y2="500" stroke="#C9C5BC" stroke-width="2"/>
+<line x1="70" y1="40" x2="70" y2="500" stroke="#C9C5BC" stroke-width="2"/>
+<text x="0" y="56" font-size="24" font-weight="700" fill="#7B8190">売上</text>
+<text x="1040" y="540" font-size="22" font-weight="500" fill="#7B8190" text-anchor="end">年数</text>
+<line x1="70" y1="112" x2="1040" y2="112" stroke="#B3261E" stroke-width="3" stroke-dasharray="14 10"/>
+<text x="1040" y="92" font-size="28" font-weight="900" fill="#B3261E" text-anchor="end">先生の時間の上限</text>
+<path id="cv" d="" fill="none" stroke="#13213B" stroke-width="7" stroke-linecap="round"/>
+<path id="ca" d="" fill="url(#ar)"/>
+<g id="ms"></g>
+</svg>
+<div class="cap">時間を足して伸ばしてきた売上は、<b>先生の時間</b>で頭打ちになる</div></section>
+
+<!-- 2 schedule -->
+<section class="fig" id="f2"><div class="hd"><span class="no">図2</span><span class="tt">売上の上限は、先生の時間で決まっている</span></div>
+<div class="grid" id="gr"></div>
+<div class="eqbox"><span class="k">売上の上限</span><span class="op">＝</span><span class="chip">教えられるコマ数</span><span class="op">×</span><span class="chip">単価</span></div>
+<div class="cap">予定表が埋まるほど、<b>伸びしろは消えていく</b></div></section>
+
+<!-- 3 dots -->
+<section class="fig" id="f3"><div class="hd"><span class="no">図3</span><span class="tt">同じ年商1億円でも、必要な人数はこれだけ違う</span></div>
+<div class="two">
+<div class="panel"><div class="lb">月謝1万円の場合</div><div class="big" style="color:#13213B">833<small>人／年</small></div><svg id="d833" width="440" height="430"></svg><div class="ft">集めて、通い続けてもらう</div></div>
+<div class="panel" style="border-color:#E8C6C2;background:#FDF7F6"><div class="lb">客単価100万円の場合</div><div class="big" style="color:#B3261E">100<small>人／年</small></div><svg id="d100" width="440" height="430"></svg><div class="ft">月に直せば、8人ほど</div></div>
+</div></section>
+
+<!-- 4 products -->
+<section class="fig" id="f4"><div class="hd"><span class="no">図4</span><span class="tt">教室の中にある「100万円の商品」</span></div>
+<div class="cards">
+<div class="card"><span class="n">1</span><div class="tg">教え方を教える</div><h3>講師養成講座</h3><p>あなたの指導法そのものを、<br>体系立てて伝える講座</p></div>
+<div class="card"><span class="n">2</span><div class="tg">肩書きを渡す</div><h3>認定資格</h3><p>修了した人が<br>「〇〇認定講師」と名乗れる仕組み</p></div>
+<div class="card"><span class="n">3</span><div class="tg">独立まで伴走する</div><h3>開業支援</h3><p>物件探しから最初の生徒集めまで、<br>教室を開くところまで</p></div>
+<div class="card"><span class="n">4</span><div class="tg">道を極める</div><h3>上級者プログラム</h3><p>趣味の範囲を超えて、<br>本気で極めたい人の特別コース</p></div>
+</div></section>
+
+<!-- 5 compare -->
+<section class="fig" id="f5"><div class="hd"><span class="no">図5</span><span class="tt">同じ人でも、お金を出す財布が違う</span></div>
+<div class="cmp">
+<div class="h rl" style="background:#fff"></div>
+<div class="h a"><span style="font-size:26px">月謝</span><span class="p">1万円</span><span class="bd" style="background:#9AA0AC">消費</span></div>
+<div class="h b"><span style="font-size:26px">講座</span><span class="p" style="color:#B3261E">100万円</span><span class="bd" style="background:#B3261E">投資</span></div>
+<div class="rl">何のための<br>お金か</div><div class="a">楽しむためのお金</div><div class="b">稼ぐためのお金</div>
+<div class="rl">景気が<br>悪くなると</div><div class="a">真っ先に見直される</div><div class="b">必要な経費として残る</div>
+<div class="rl">払った<br>お金は</div><div class="a">出ていって終わり</div><div class="b">教える収入として返ってくる</div>
+</div></section>
+
+<!-- 6 iceberg -->
+<section class="fig" id="f6"><div class="hd"><span class="no">図6</span><span class="tt">卒業の「本当の理由」は水面の下にある</span></div>
+<svg width="1064" height="760" viewBox="0 0 1064 760">
+<defs>
+<linearGradient id="wt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E5C8C"/><stop offset="1" stop-color="#13213B"/></linearGradient>
+<linearGradient id="ic" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".55" stop-color="#EEF3F8"/><stop offset=".56" stop-color="#D5E1EC"/><stop offset="1" stop-color="#C6D5E4"/></linearGradient>
+<linearGradient id="uw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9FBEDC" stop-opacity=".55"/><stop offset="1" stop-color="#9FBEDC" stop-opacity=".18"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="1064" height="230" fill="#F7F8FA"/>
+<rect x="0" y="230" width="1064" height="530" fill="url(#wt)"/>
+<path d="M190 760 L150 560 L215 370 L330 262 L430 230 L680 230 L800 285 L880 420 L920 600 L880 760 Z" fill="url(#uw)" stroke="#BFD3E6" stroke-opacity=".5" stroke-width="2"/>
+<path d="M392 232 L470 120 L512 62 L548 96 L600 78 L660 170 L700 232 Z" fill="url(#ic)" stroke="#AFC3D7" stroke-width="2"/>
+<path d="M0 230 Q 40 222 80 230 T 160 230 T 240 230 T 320 230 T 400 230 T 480 230 T 560 230 T 640 230 T 720 230 T 800 230 T 880 230 T 960 230 T 1040 230 T 1120 230" fill="none" stroke="#FFFFFF" stroke-width="3" opacity=".8"/>
+<text x="0" y="60" font-size="22" font-weight="700" fill="#B8893A" letter-spacing="2">見えている理由</text>
+<text x="0" y="108" font-size="30" font-weight="900" fill="#13213B">「目標に届いたので」</text>
+<text x="0" y="152" font-size="30" font-weight="900" fill="#13213B">「一区切りついたので」</text>
+<line x1="330" y1="128" x2="470" y2="150" stroke="#13213B" stroke-width="2"/><circle cx="470" cy="150" r="5" fill="#13213B"/>
+<text x="0" y="290" font-size="22" font-weight="700" fill="#E9D9B4" letter-spacing="2">本当の理由</text>
+<g font-size="29" font-weight="900" fill="#13213B" text-anchor="middle">
+<rect x="222" y="330" width="620" height="92" rx="14" fill="#FFFFFF" fill-opacity=".94"/><text x="532" y="388">「先生のように教えられるようになりたい」</text>
+<rect x="222" y="450" width="620" height="92" rx="14" fill="#FFFFFF" fill-opacity=".94"/><text x="532" y="508">「いつか自分の教室を持ちたい」</text>
+<rect x="222" y="570" width="620" height="92" rx="14" fill="#FFFFFF" fill-opacity=".94"/><text x="532" y="628">「教える側に回ってみたい」</text>
+</g>
+</svg></section>
+
+<!-- 7 steps -->
+<section class="fig" id="f7"><div class="hd"><span class="no">図7</span><span class="tt">100万円の講座は、3つの手順でつくれる</span></div>
+<div class="steps">
+<div class="st"><div class="sn">STEP</div><div class="sc">1</div><div class="sx">ゴールを<br>一言にする</div></div>
+<div class="ar"><svg width="26" height="40"><path d="M4 4 L22 20 L4 36" fill="none" stroke="#B8893A" stroke-width="4"/></svg></div>
+<div class="st"><div class="sn">STEP</div><div class="sc">2</div><div class="sx">教え方を<br>分解する</div></div>
+<div class="ar"><svg width="26" height="40"><path d="M4 4 L22 20 L4 36" fill="none" stroke="#B8893A" stroke-width="4"/></svg></div>
+<div class="st last"><div class="sn">STEP</div><div class="sc">3</div><div class="sx">3人から<br>始める</div></div>
+</div>
+<div class="sub">売上300万円をつくるには</div>
+<div class="row a"><div class="rn">月謝1万円</div><div><div class="dots" id="p25"></div><div class="rs">生徒25人 × 12か月</div></div><div class="rv">300万円</div></div>
+<div class="row b"><div class="rn">講座100万円</div><div><div class="dots" id="p3"></div><div class="rs" style="color:#B3261E">受講生3人</div></div><div class="rv">300万円</div></div>
+</section>
+
+<!-- 8 formula -->
+<section class="fig" id="f8"><div class="hd"><span class="no">図8</span><span class="tt">売上の決まり方が、根本から変わる</span></div>
+<div class="fbox a"><div class="fl">これまで</div><div class="fx">先生の時間 × 単価</div><div class="fs">時間が埋まれば、そこで止まる</div></div>
+<div style="text-align:center;padding:14px 0"><svg width="40" height="44"><path d="M20 2 V34 M6 22 L20 38 L34 22" fill="none" stroke="#B3261E" stroke-width="5"/></svg></div>
+<div class="fbox b"><div class="fl">これから</div><div class="fx">講座の数 × 受講生 × 100万円</div><div class="fs">卒業生が、教室を大きくする側に回る</div></div>
+<svg width="1064" height="440" viewBox="0 0 1064 440" style="margin-top:20px">
+<defs><marker id="mk" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#B8893A"/></marker></defs>
+<g fill="none" stroke="#B8893A" stroke-width="4" marker-end="url(#mk)">
+<path d="M600 92 A 170 170 0 0 1 704 300"/><path d="M640 360 A 170 170 0 0 1 424 360"/><path d="M360 300 A 170 170 0 0 1 464 92"/>
+</g>
+<g text-anchor="middle" font-weight="900">
+<circle cx="532" cy="70" r="70" fill="#13213B"/><text x="532" y="82" font-size="32" fill="#fff">生徒</text>
+<circle cx="700" cy="350" r="70" fill="#B3261E"/><text x="700" y="362" font-size="32" fill="#fff">講師</text>
+<circle cx="364" cy="350" r="70" fill="#13213B"/><text x="364" y="342" font-size="27" fill="#fff">卒業生</text><text x="364" y="376" font-size="27" fill="#fff">の教室</text>
+</g>
+<g font-size="22" font-weight="700" fill="#7B8190" text-anchor="middle">
+<text x="770" y="190">講座で育つ</text><text x="532" y="430">独立して教える</text><text x="294" y="190">また生徒が集まる</text>
+</g>
+</svg></section>
+
+<!-- 9 secrets -->
+<section class="fig" id="f9"><div class="hd"><span class="no">図9</span><span class="tt">この本に「あえて書かなかった」4つ</span></div>
+<div id="secs"></div></section>
+
+<script>
+// 1 curve
+{const pts=[];const x0=90,x1=1000,y0=480,yc=150;for(let i=0;i<=100;i++){const t=i/100;const x=x0+t*(x1-x0);const y=y0-(y0-yc)*(1-Math.exp(-3.4*t))/(1-Math.exp(-3.4));pts.push([x,y])}
+const d='M'+pts.map(p=>p.map(v=>v.toFixed(1)).join(' ')).join(' L');document.getElementById('cv').setAttribute('d',d);
+document.getElementById('ca').setAttribute('d',d+` L${x1} 500 L${x0} 500 Z`);
+const ms=[[4,'開業'],[24,'クラス増設'],[48,'講師採用'],[76,'2教室目']];
+document.getElementById('ms').innerHTML=ms.map(([i,l])=>{const [x,y]=pts[i];return `<circle cx="${x}" cy="${y}" r="11" fill="#fff" stroke="#B8893A" stroke-width="5"/><text x="${x+22}" y="${y+40}" font-size="25" font-weight="700" fill="#13213B">${l}</text>`}).join('')}
+// 2 grid
+{const days='月火水木金土日',tms=['10:00','13:00','15:00','17:00','19:00','20:30'];const E=new Set(['6-0','6-4','6-5','0-0']),S=new Set(['1-3','3-3','5-1','2-4','4-0']);
+let h='<div></div>'+[...days].map(d=>`<div class="dh">${d}</div>`).join('');
+tms.forEach((t,i)=>{h+=`<div class="tm">${t}</div>`;for(let j=0;j<7;j++){const k=j+'-'+i;h+=E.has(k)?'<div class="c e">空き</div>':S.has(k)?'<div class="c s">講師</div>':'<div class="c t">先生</div>'}});
+document.getElementById('gr').innerHTML=h}
+// 3 dots
+{const dot=(id,n,cols,r,col)=>{const s=document.getElementById(id);const W=440,pitch=W/cols;let h='';for(let i=0;i<n;i++){const cx=pitch*(i%cols)+pitch/2,cy=pitch*Math.floor(i/cols)+pitch/2;h+=`<circle cx="${cx}" cy="${cy}" r="${r}" fill="${col}"/>`}s.innerHTML=h;s.setAttribute('height',Math.ceil(n/cols)*pitch)};
+dot('d833',833,29,5.6,'#13213B');dot('d100',100,10,16,'#B3261E')}
+// 7 dots
+{document.getElementById('p25').innerHTML=Array(25).fill('<i style="width:16px;height:16px;background:#9AA0AC"></i>').join('');
+document.getElementById('p3').innerHTML=Array(3).fill('<i style="width:44px;height:44px;background:#B3261E"></i>').join('')}
+// 9
+{const L=['客単価100万円の講座を、<br>最短3日で形にする設計図','一度も会ったことのない人が、<br>100万円の講座に申し込む流れ','1人あたり1,000円以下で、<br>受講したい人を集める方法','先生がセールスをしなくても<br>申し込みが入る「座組」'];
+const lock='<svg width="54" height="62" viewBox="0 0 54 62"><rect x="4" y="26" width="46" height="34" rx="7" fill="#13213B"/><path d="M14 26 V18 a13 13 0 0 1 26 0 V26" fill="none" stroke="#13213B" stroke-width="6"/><circle cx="27" cy="42" r="5" fill="#B8893A"/></svg>';
+document.getElementById('secs').innerHTML=L.map((t,i)=>`<div class="sec"><div class="sn">${i+1}</div><div class="sx">${t}</div><div>${lock}</div></div>`).join('')}
+</script></body></html>
