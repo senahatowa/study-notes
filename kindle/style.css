@@ -39,3 +39,7 @@ a.btn { display: inline-block; margin-top: .6em; padding: .7em 1.6em; background
 h1.colophon { font-size: 1.1em; border-bottom: 1px solid #CCCCCC; }
 div.colophon { font-size: .88em; color: #444444; line-height: 1.9; }
 div.colophon p { margin: 0 0 .6em; }
+div.works { margin: 1.4em 0 1.6em; padding: 1em 1.2em; background-color: #F7F4EC; border-left: 5px solid #C89B3C; font-size: .92em; }
+div.works p { margin: 0 0 .4em; color: #13213B; }
+div.works ul { margin: 0; padding-left: 1.2em; }
+div.works li { margin: .35em 0; line-height: 1.75; }
