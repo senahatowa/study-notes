@@ -343,7 +343,7 @@ lang: ja
 
 **▶ 無料オンライン講座の詳細・お申し込みはこちら**
 
-<https://sub.nahadaiki.com/p/3LkcTTVSqONZ>
+[LPのURL]
 
 </div>
 
