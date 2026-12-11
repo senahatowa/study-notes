@@ -1,0 +1,141 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><style>
+@font-face{font-family:NS;src:url(file:///tmp/claude-0/s/844182948011/scratchpad/fonts/NotoSansCJKjp-Medium.otf);font-weight:500}
+@font-face{font-family:NS;src:url(file:///tmp/claude-0/s/844182948011/scratchpad/fonts/NotoSansCJKjp-Bold.otf);font-weight:700}
+@font-face{font-family:NS;src:url(file:///tmp/claude-0/s/844182948011/scratchpad/fonts/NotoSansCJKjp-Black.otf);font-weight:900}
+@font-face{font-family:SR;src:url(file:///tmp/claude-0/s/844182948011/scratchpad/fonts/NotoSerifCJKjp-Black.otf);font-weight:900}
+:root{--n:#2A2238;--g:#B6793F;--r:#B0281E;--rl:#F8E9E6;--mut:#7A7F7B;--line:#E3E4E0;--soft:#F4F4F0;--gn:#E7ECE8}
+*{box-sizing:border-box}
+body{margin:0;background:#888}
+.fig{width:1200px;padding:60px 68px 68px;background:#fff;font-family:NS;color:var(--n);margin-bottom:40px;font-feature-settings:"palt"}
+.hd{display:flex;align-items:baseline;gap:20px;border-bottom:2px solid var(--n);padding-bottom:20px;margin-bottom:46px}
+.no{font-weight:700;font-size:26px;color:var(--g);letter-spacing:.06em;white-space:nowrap}
+.tt{font-weight:900;font-size:42px;letter-spacing:.02em;line-height:1.3}
+.cap{margin-top:34px;font-weight:700;font-size:28px;text-align:center}
+.cap b{color:var(--r);font-weight:900}
+.c3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.c4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.door{border-radius:18px;padding:34px 26px 30px;text-align:center;background:var(--soft)}
+.door .ic{width:84px;height:84px;margin:0 auto 18px}
+.door h3{margin:0 0 14px;font-family:SR;font-weight:900;font-size:44px}
+.door p{margin:0;font-weight:700;font-size:23px;line-height:1.6;color:#55595A}
+.door .lose{margin-top:20px;padding-top:16px;border-top:1px solid #D9DAD5;font-weight:700;font-size:21px;color:var(--mut)}
+.door .lose b{color:var(--r)}
+.band{margin-top:30px;background:var(--n);color:#fff;border-radius:16px;padding:26px;text-align:center;font-weight:700;font-size:28px}
+.band b{color:#D9BC77;font-weight:900}
+.bs{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.col{border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.col h4{margin:0;padding:22px 28px;font-weight:900;font-size:28px}
+.col .it{padding:20px 28px;border-top:1px solid var(--line);font-weight:700;font-size:27px}
+.col.a h4{background:var(--soft);color:var(--mut)} .col.a .it{color:#64686A}
+.col.b{border:2px solid var(--r)} .col.b h4{background:var(--r);color:#fff}
+.ex{border-radius:18px;padding:30px 18px;text-align:center;background:var(--soft);color:#7A7F7B}
+.ex h3{margin:0 0 16px;font-family:SR;font-weight:900;font-size:40px}
+.ex .st{font-weight:700;font-size:21px;padding:8px 0;border-top:1px solid #DADBD6}
+.ex.hit{background:var(--r);color:#fff}.ex.hit .st{border-color:rgba(255,255,255,.3)}
+.ex .tag{display:inline-block;margin-bottom:12px;font-size:19px;font-weight:900;letter-spacing:.1em;padding:3px 12px;border-radius:999px;background:#E2E3DE;color:#7A7F7B}
+.ex.hit .tag{background:#fff;color:var(--r)}
+.tl{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.ph{border-radius:18px;border:1px solid var(--line);padding:28px 26px}
+.ph .pn{font-weight:900;font-size:22px;color:var(--g);letter-spacing:.1em}
+.ph h3{margin:6px 0 14px;font-family:SR;font-weight:900;font-size:34px;white-space:nowrap}
+.ph p{margin:0 0 20px;font-weight:700;font-size:23px;line-height:1.6;color:#45494A;min-height:74px}
+.bar{margin-top:10px}
+.bar .lb{font-size:19px;font-weight:700;color:var(--mut);margin-bottom:6px}
+.bar .tr{height:22px;background:#ECEDE9;border-radius:6px;overflow:hidden}
+.bar .fl{height:100%;border-radius:6px}
+.sec{display:grid;grid-template-columns:110px 1fr 70px;align-items:center;gap:20px;padding:30px 34px;border:1px solid var(--line);border-radius:18px;margin-top:18px}
+.sec:first-child{margin-top:0}
+.sec .sn{font-family:SR;font-weight:900;font-size:70px;color:var(--g);line-height:1;text-align:center}
+.sec .sx{font-weight:900;font-size:34px;line-height:1.5}
+.fu{display:grid;grid-template-columns:230px 1fr 1fr;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.fu>div{padding:22px 24px;border-top:1px solid var(--line);font-weight:700;font-size:27px;display:flex;align-items:center}
+.fu .k{background:#FAFAF7;color:var(--mut);font-size:22px;letter-spacing:.06em}
+.fu .a{color:#7D8280;background:#F4F4F0}
+.fu .b{color:var(--n);background:#FBF3F1;border-left:3px solid var(--r);border-right:3px solid var(--r)}
+.fu .h{border-top:none;font-weight:900;font-size:26px;line-height:1.4}
+.fu .h.a{background:#E4E5E0;color:#6A6F6C}
+.fu .h.b{background:var(--r);color:#fff;border-color:var(--r)}
+.fu .b.last{border-bottom:3px solid var(--r)}
+.fu .b strong{color:var(--r);font-weight:900}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.sh{border-radius:18px;padding:30px 26px;text-align:center;background:var(--soft)}
+.sh .who{font-weight:900;font-size:24px;color:var(--mut);letter-spacing:.08em;margin-bottom:12px}
+.sh .say{font-family:SR;font-weight:900;font-size:32px;line-height:1.5;color:#55595A}
+.st3{border-radius:18px;border:1px solid var(--line);padding:34px 28px}
+.st3 .n{font-family:SR;font-weight:900;font-size:64px;color:var(--g);line-height:1}
+.st3 h3{margin:14px 0 12px;font-weight:900;font-size:32px;line-height:1.45}
+.st3 p{margin:0;font-weight:700;font-size:22px;line-height:1.65;color:#55595A}
+.rl{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.rc{border-radius:18px;padding:34px 30px;border:1px solid var(--line)}
+.rc .tg{display:inline-block;font-weight:900;font-size:22px;letter-spacing:.1em;padding:4px 14px;border-radius:999px;background:#E6E2EA;color:#5E5868}
+.rc h3{margin:16px 0 18px;font-family:SR;font-weight:900;font-size:44px}
+.rc .it{padding:14px 0;border-top:1px solid var(--line);font-weight:700;font-size:25px}
+.rc.me{border:2px solid var(--r);background:#FCF4F2}.rc.me .tg{background:var(--r);color:#fff}.rc.me h3{color:var(--r)}
+.md{display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px}
+.md .bx{border-radius:18px;padding:30px 24px;text-align:center;background:var(--soft)}
+.md .bx.ceo{background:var(--n);color:#fff}
+.md .bx h3{margin:0 0 16px;font-family:SR;font-weight:900;font-size:40px}
+.md .bx .it{padding:10px 0;border-top:1px solid #DDDAE2;font-weight:700;font-size:23px}
+.md .bx.ceo .it{border-color:rgba(255,255,255,.2);color:#F1E3D3}
+</style></head><body>
+
+<section class="fig" id="f1"><div class="hd"><span class="no">図1</span><span class="tt">二代目の成果は、どこへ帰っていくのか</span></div>
+<div class="tri">
+<div class="sh"><div class="who">取引先</div><div class="say">「先代からの<br>付き合いだから」</div></div>
+<div class="sh"><div class="who">古参の社員</div><div class="say">「もともと<br>強い会社だから」</div></div>
+<div class="sh"><div class="who">周りの人</div><div class="say">「いい会社を<br>継いだね」</div></div>
+</div>
+<div class="band">伸ばしても<b>先代のおかげ</b>。落とせば<b>二代目のせい</b>。</div></section>
+
+<section class="fig" id="f2"><div class="hd"><span class="no">図2</span><span class="tt">先代の山と、あなたの山</span></div>
+<div class="fu">
+<div class="k h"></div><div class="h a">先代の山（家業を伸ばす）</div><div class="h b">あなたの山（教育事業）</div>
+<div class="k">比べる相手</div><div class="a">いつも先代</div><div class="b"><strong>誰もいない</strong></div>
+<div class="k">功績の行き先</div><div class="a">半分は先代へ</div><div class="b">すべてあなたへ</div>
+<div class="k">利益率</div><div class="a">業界並み</div><div class="b">仕入れも在庫もない</div>
+<div class="k">呼ばれ方</div><div class="a">〇〇社の二代目</div><div class="b last">〇〇アカデミーの創設者</div>
+</div>
+<div class="cap">登る山を変えれば、<b>評価の物差しそのもの</b>が変わる</div></section>
+
+<section class="fig" id="f3"><div class="hd"><span class="no">図3</span><span class="tt">二代目にしかない、3つの強み</span></div>
+<div class="tri">
+<div class="st3"><div class="n">1</div><h3>家業の知恵を<br>外から言葉にできる</h3><p>横で見て、ときに反発しながら学んだ人だから、説明できる</p></div>
+<div class="st3"><div class="n">2</div><h3>いまの集客と<br>販売を知っている</h3><p>広告、動画、オンライン説明会。先代の頃とは道具が違う</p></div>
+<div class="st3"><div class="n">3</div><h3>学ぶ世代と<br>同じ言葉で話せる</h3><p>受講生の多くは、あなたと同じか少し下の世代</p></div>
+</div>
+<div class="cap">この山は、<b>先代より二代目のほうが登りやすい</b></div></section>
+
+<section class="fig" id="f4"><div class="hd"><span class="no">図4</span><span class="tt">10年後の、2つの姿</span></div>
+<div class="fu">
+<div class="k h"></div><div class="h a">家業だけを守った二代目</div><div class="h b">教育事業も持った二代目</div>
+<div class="k">呼ばれ方</div><div class="a">先代の跡継ぎ</div><div class="b"><strong>創設者・先生</strong></div>
+<div class="k">評価の基準</div><div class="a">先代と比べて</div><div class="b">修了生の活躍で</div>
+<div class="k">利益</div><div class="a">業界並みの利益率</div><div class="b">利益率の違う柱が加わる</div>
+<div class="k">採用</div><div class="a">人が集まりにくい</div><div class="b">修了生から人が来る</div>
+<div class="k">家業の見られ方</div><div class="a">先代の会社</div><div class="b last">あなたが価値を加えた会社</div>
+</div>
+<div class="cap">同じ家業を継いでも、<b>10年後の呼ばれ方</b>が変わる</div></section>
+
+<section class="fig" id="f5"><div class="hd"><span class="no">図5</span><span class="tt">社長が教えなくても回る、役割分担</span></div>
+<div class="md">
+<div class="bx ceo"><h3>社長</h3><div class="it">方針を決める</div><div class="it">中身を監修する</div><div class="it">名前を貸す</div></div>
+<div class="bx"><h3>講師</h3><div class="it">毎回の講義</div><div class="it">添削・質問対応</div><div class="it">受講生の伴走</div></div>
+<div class="bx"><h3>仕組み</h3><div class="it">集客・説明会</div><div class="it">申し込み・決済</div><div class="it">受講生の管理</div></div>
+</div>
+<div class="cap">社長は教壇に立たない。<b>家業の手も止めない</b></div></section>
+
+<section class="fig" id="f6"><div class="hd"><span class="no">図6</span><span class="tt">先代とぶつからない、役割の分け方</span></div>
+<div class="rl">
+<div class="rc"><span class="tg">先代</span><h3>技の源流</h3><div class="it">名誉監修として講座に名前を残す</div><div class="it">修了式でひとこと話す</div><div class="it">自分のやり方が受け継がれるのを見る</div></div>
+<div class="rc me"><span class="tg">あなた</span><h3>事業の設計者</h3><div class="it">講座を設計し、立ち上げる</div><div class="it">受講生を集め、事業を回す</div><div class="it">「創設者」として名前が残る</div></div>
+</div>
+<div class="cap">先代を立てながら、<b>功績はあなたのもの</b>になる</div></section>
+
+<section class="fig" id="f7"><div class="hd"><span class="no">図7</span><span class="tt">この本に「あえて書かなかった」4つ</span></div>
+<div id="secs"></div></section>
+
+<script>
+{const L=['家業の知恵を、最短3日で<br>100万円の講座にする設計図','一度も会ったことのない人が、<br>100万円の講座に申し込む流れ','1人あたり1,000円以下で、<br>本気で学びたい人を集める方法','社長がセールスをしなくても<br>申し込みが入る「座組」'];
+const lock='<svg width="54" height="62" viewBox="0 0 54 62"><rect x="4" y="26" width="46" height="34" rx="7" fill="#2A2238"/><path d="M14 26 V18 a13 13 0 0 1 26 0 V26" fill="none" stroke="#2A2238" stroke-width="6"/><circle cx="27" cy="42" r="5" fill="#B6793F"/></svg>';
+document.getElementById('secs').innerHTML=L.map((t,i)=>`<div class="sec"><div class="sn">${i+1}</div><div class="sx">${t}</div><div>${lock}</div></div>`).join('')}
+</script></body></html>
