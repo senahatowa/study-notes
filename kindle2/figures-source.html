@@ -1,0 +1,142 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><style>
+@font-face{font-family:NS;src:url(file:///tmp/claude-0/s/844182948011/scratchpad/fonts/NotoSansCJKjp-Medium.otf);font-weight:500}
+@font-face{font-family:NS;src:url(file:///tmp/claude-0/s/844182948011/scratchpad/fonts/NotoSansCJKjp-Bold.otf);font-weight:700}
+@font-face{font-family:NS;src:url(file:///tmp/claude-0/s/844182948011/scratchpad/fonts/NotoSansCJKjp-Black.otf);font-weight:900}
+@font-face{font-family:SR;src:url(file:///tmp/claude-0/s/844182948011/scratchpad/fonts/NotoSerifCJKjp-Black.otf);font-weight:900}
+:root{--n:#1C1C1E;--g:#A8873A;--gl:#EFE6D2;--r:#8E1B1B;--rl:#F5E9E7;--mut:#7A7A80;--line:#E5E2DC;--soft:#F5F3EF}
+*{box-sizing:border-box}
+body{margin:0;background:#888}
+.fig{width:1200px;padding:60px 68px 68px;background:#fff;font-family:NS;color:var(--n);margin-bottom:40px;font-feature-settings:"palt"}
+.hd{display:flex;align-items:baseline;gap:20px;border-bottom:2px solid var(--n);padding-bottom:20px;margin-bottom:46px}
+.no{font-weight:700;font-size:26px;color:var(--g);letter-spacing:.06em;white-space:nowrap}
+.tt{font-weight:900;font-size:42px;letter-spacing:.02em;line-height:1.3}
+.cap{margin-top:34px;font-weight:700;font-size:28px;text-align:center}
+.cap b{color:var(--r);font-weight:900}
+.note{font-weight:500;font-size:20px;color:var(--mut);text-align:right;margin-top:10px}
+svg text{font-family:NS}
+/* bs */
+.bs{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.col{border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.col h4{margin:0;padding:22px 28px;font-weight:900;font-size:28px}
+.col .it{display:flex;justify-content:space-between;align-items:center;padding:20px 28px;border-top:1px solid var(--line);font-weight:700;font-size:27px}
+.col .it span{font-size:20px;font-weight:700;padding:4px 14px;border-radius:999px}
+.col.a h4{background:var(--soft);color:var(--mut)} .col.a .it{color:#6C6C72} .col.a .it span{background:#E9E7E2;color:#8A8A90}
+.col.b{border:2px solid var(--g)} .col.b h4{background:var(--n);color:#fff} .col.b .it span{background:var(--rl);color:var(--r)}
+/* cards */
+.c3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.cd{border:1px solid var(--line);border-radius:18px;padding:34px 28px;text-align:center}
+.cd h3{margin:18px 0 12px;font-weight:900;font-size:31px;line-height:1.4}
+.cd p{margin:0;font-weight:500;font-size:23px;line-height:1.65;color:#45454B}
+.band{margin-top:30px;background:var(--n);color:#fff;border-radius:16px;padding:26px;text-align:center;font-weight:700;font-size:28px}
+.band b{color:#D9BC77;font-weight:900}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.card{border:1px solid var(--line);border-radius:18px;padding:34px 36px;position:relative;min-height:240px}
+.card .n{font-family:SR;font-weight:900;font-size:64px;color:var(--g);line-height:1;position:absolute;right:34px;top:28px}
+.card .tg{font-weight:700;font-size:22px;color:var(--g);letter-spacing:.06em}
+.card h3{margin:10px 0 16px;font-weight:900;font-size:40px}
+.card p{margin:0;font-weight:500;font-size:25px;line-height:1.65;color:#3E3E44}
+/* compare */
+.cmp{display:grid;grid-template-columns:200px 1fr 1fr;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.cmp div{padding:22px 26px;font-size:25px;font-weight:700;border-top:1px solid var(--line);display:flex;align-items:center;line-height:1.5}
+.cmp .h{border-top:none;justify-content:center;font-size:30px;font-weight:900;padding:26px}
+.cmp .rl{background:var(--soft);color:var(--mut);font-size:23px;justify-content:center;text-align:center}
+.cmp .a{background:#FAFAF8;color:#6C6C72}.cmp .b{background:var(--gl);color:var(--n)}
+.cmp .h.a{background:#ECEBE7;color:#6C6C72}.cmp .h.b{background:var(--n);color:#fff}
+/* roles */
+.rl2{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.rb{border-radius:18px;padding:34px 34px}
+.rb h4{margin:0 0 20px;font-weight:900;font-size:32px}
+.rb li{list-style:none;font-weight:700;font-size:27px;padding:16px 0;border-top:1px solid rgba(0,0,0,.08);display:flex;gap:14px;align-items:center}
+.rb ul{margin:0;padding:0}
+.rb.y{background:var(--n);color:#fff}.rb.y li{border-color:rgba(255,255,255,.15)}.rb.y h4{color:#D9BC77}
+.rb.x{background:var(--soft);color:#6C6C72}
+.mk{width:30px;height:30px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900}
+.y .mk{background:#D9BC77;color:var(--n)} .x .mk{background:#D3D1CC;color:#fff}
+/* secrets */
+.sec{display:grid;grid-template-columns:110px 1fr 70px;align-items:center;gap:20px;padding:30px 34px;border:1px solid var(--line);border-radius:18px;margin-top:18px}
+.sec:first-child{margin-top:0}
+.sec .sn{font-family:SR;font-weight:900;font-size:70px;color:var(--g);line-height:1;text-align:center}
+.sec .sx{font-weight:900;font-size:34px;line-height:1.5}
+</style></head><body>
+
+<section class="fig" id="f1"><div class="hd"><span class="no">図1</span><span class="tt">売上が伸びても、利益は同じだけ伸びない</span></div>
+<svg width="1064" height="600" viewBox="0 0 1064 600" id="s1"></svg>
+<div class="note">※構造を示すイメージです</div>
+<div class="cap">売上と一緒に、<b>人件費・家賃・広告費</b>も膨らんでいく</div></section>
+
+<section class="fig" id="f2"><div class="hd"><span class="no">図2</span><span class="tt">決算書に載っていない資産がある</span></div>
+<div class="bs">
+<div class="col a"><h4>載っている資産</h4>
+<div class="it">現金・預金<span>計上済み</span></div><div class="it">売掛金<span>計上済み</span></div><div class="it">不動産<span>計上済み</span></div><div class="it">設備・車両<span>計上済み</span></div></div>
+<div class="col b"><h4>載っていない資産</h4>
+<div class="it">社長のノウハウ<span>未計上</span></div><div class="it">業界での信用<span>未計上</span></div><div class="it">顧客リスト・休眠客<span>未計上</span></div><div class="it">店舗・現場<span>未計上</span></div><div class="it">社員の技術<span>未計上</span></div></div>
+</div>
+<div class="cap">右側の資産は、いま<b>本業の中でしか使われていない</b></div></section>
+
+<section class="fig" id="f3"><div class="hd"><span class="no">図3</span><span class="tt">社長の知見に100万円を払う人</span></div>
+<div class="c3" id="buy"></div>
+<div class="band">100万円は出費ではなく、<b>数年分の遠回りを省く投資</b></div></section>
+
+<section class="fig" id="f4"><div class="hd"><span class="no">図4</span><span class="tt">社長の知見を事業にする4つの形</span></div>
+<div class="cards">
+<div class="card"><span class="n">1</span><div class="tg">勝ち方を教える</div><h3>経営塾</h3><p>同じ業界の経営者に、<br>成長の判断基準を伝える</p></div>
+<div class="card"><span class="n">2</span><div class="tg">仕事ができるまで育てる</div><h3>養成・職業教育</h3><p>未経験から、業界で<br>働ける状態まで連れていく</p></div>
+<div class="card"><span class="n">3</span><div class="tg">名前とメソッドを貸す</div><h3>認定・ライセンス</h3><p>修了者が、あなたの<br>メソッドを名乗れる仕組み</p></div>
+<div class="card"><span class="n">4</span><div class="tg">会社のやり方を届ける</div><h3>法人研修</h3><p>自社の育成ノウハウを、<br>他社の社員教育として提供</p></div>
+</div></section>
+
+<section class="fig" id="f5"><div class="hd"><span class="no">図5</span><span class="tt">同じ1億円でも、事業の形がまるで違う</span></div>
+<div class="cmp">
+<div class="h rl" style="background:#fff"></div><div class="h a">本業で1億円</div><div class="h b">教育事業で1億円</div>
+<div class="rl">原価・仕入れ</div><div class="a">売上に比例してかかる</div><div class="b">ほとんどかからない</div>
+<div class="rl">在庫</div><div class="a">抱える</div><div class="b">持たない</div>
+<div class="rl">拠点・設備</div><div class="a">増やす必要がある</div><div class="b">増やさなくていい</div>
+<div class="rl">増やすもの</div><div class="a">人と広告</div><div class="b">カリキュラムと仕組み</div>
+<div class="rl">社長の時間</div><div class="a">判断が集中する</div><div class="b">監修に限られる</div>
+<div class="rl">客単価</div><div class="a">本業の相場どおり</div><div class="b" style="color:#8E1B1B;font-weight:900">100万円 × 100人</div>
+</div></section>
+
+<section class="fig" id="f6"><div class="hd"><span class="no">図6</span><span class="tt">教育事業を持つと、本業まで強くなる</span></div>
+<svg width="1064" height="640" viewBox="0 0 1064 640">
+<g stroke="#A8873A" stroke-width="3" stroke-dasharray="8 8"><line x1="532" y1="320" x2="250" y2="120"/><line x1="532" y1="320" x2="814" y2="120"/><line x1="532" y1="320" x2="250" y2="520"/><line x1="532" y1="320" x2="814" y2="520"/></g>
+<circle cx="532" cy="320" r="130" fill="#1C1C1E"/>
+<text x="532" y="308" text-anchor="middle" font-size="38" font-weight="900" fill="#fff">教育事業</text>
+<text x="532" y="352" text-anchor="middle" font-size="22" font-weight="700" fill="#D9BC77">社長の知見</text>
+<g id="hub"></g>
+</svg></section>
+
+<section class="fig" id="f7"><div class="hd"><span class="no">図7</span><span class="tt">社長がやること、やらないこと</span></div>
+<div class="rl2">
+<div class="rb y"><h4>やること</h4><ul>
+<li><span class="mk">✓</span>誰を、どこまで連れていくか決める</li>
+<li><span class="mk">✓</span>カリキュラムの中身を監修する</li>
+<li><span class="mk">✓</span>自分の名前と信用を貸す</li></ul></div>
+<div class="rb x"><h4>やらないこと</h4><ul>
+<li><span class="mk">×</span>毎回の講義</li><li><span class="mk">×</span>集客・説明会</li><li><span class="mk">×</span>セールス</li><li><span class="mk">×</span>受講生の日々の対応</li></ul></div>
+</div>
+<div class="cap">社長が入るほど、事業は<b>社長の時間に縛られる</b></div></section>
+
+<section class="fig" id="f8"><div class="hd"><span class="no">図8</span><span class="tt">この本に「あえて書かなかった」4つ</span></div>
+<div id="secs"></div></section>
+
+<script>
+{// fig1 stacked bars
+const s=document.getElementById('s1');const stages=[['創業期',1],['成長期',2.2],['現在',3.6]];const layers=[['原価・仕入れ','#C9C6BF',.34],['人件費','#8F8D88',.30],['家賃・設備','#5E5D5A',.14],['広告費','#3C3B39',.12],['利益','#A8873A',.10]];
+const base=540,unit=115,bw=170;let h='';
+stages.forEach(([lab,v],i)=>{const x=120+i*280;let y=base;layers.forEach(([n,c,r],k)=>{const hh=v*unit*r;y-=hh;h+=`<rect x="${x}" y="${y}" width="${bw}" height="${hh}" fill="${c}" ${k==4?'':''}/>`;});
+h+=`<text x="${x+bw/2}" y="${base+44}" text-anchor="middle" font-size="27" font-weight="900" fill="#1C1C1E">${lab}</text>`});
+h+=`<line x1="100" y1="${base}" x2="1000" y2="${base}" stroke="#BDBAB3" stroke-width="2"/>`;
+// legend
+layers.forEach(([n,c],k)=>{const y=14;const lx=[40,250,410,600,760][k];h+=`<rect x="${lx}" y="${y}" width="26" height="26" rx="4" fill="${c}"/><text x="${lx+36}" y="${y+22}" font-size="24" font-weight="${n=='利益'?900:700}" fill="${n=='利益'?'#8E1B1B':'#45454B'}">${n}</text>`});
+// profit callout
+const x3=120+2*280, v3=3.6, yP=base-v3*unit; h+=`<line x1="${x3+bw+8}" y1="${yP+v3*unit*.05}" x2="${x3+bw+60}" y2="${yP+v3*unit*.05}" stroke="#8E1B1B" stroke-width="3"/><text x="${x3+bw+70}" y="${yP+v3*unit*.05+9}" font-size="25" font-weight="900" fill="#8E1B1B">残る利益</text>`;
+s.innerHTML=h}
+{const B=[['同じ業界で<br>上を目指す経営者','あなたが数年前に<br>通った道を歩く人'],['独立・開業を<br>目指す人','業界に入りたいが<br>始め方が分からない人'],['現場の技術を<br>身につけたい人','あなたの会社の技術を<br>仕事にしたい人']];
+const ic='<svg width="96" height="96" viewBox="0 0 96 96"><circle cx="48" cy="48" r="46" fill="#EFE6D2"/><circle cx="48" cy="38" r="15" fill="#1C1C1E"/><path d="M20 78 a28 24 0 0 1 56 0 Z" fill="#1C1C1E"/></svg>';
+document.getElementById('buy').innerHTML=B.map(([t,d])=>`<div class="cd">${ic}<h3>${t}</h3><p>${d}</p></div>`).join('')}
+{const H=[[250,120,'採用','人が集まる'],[814,120,'ブランド','業界の先生になる'],[250,520,'社員育成','判断基準が言葉になる'],[814,520,'紹介・取引','卒業生が経済圏になる']];
+document.getElementById('hub').innerHTML=H.map(([x,y,t,d])=>`<rect x="${x-150}" y="${y-62}" width="300" height="124" rx="20" fill="#fff" stroke="#E5E2DC" stroke-width="2"/><text x="${x}" y="${y-6}" text-anchor="middle" font-size="34" font-weight="900" fill="#1C1C1E">${t}</text><text x="${x}" y="${y+34}" text-anchor="middle" font-size="22" font-weight="700" fill="#8C6F2C">${d}</text>`).join('')}
+{const L=['社長の知見を、最短3日で<br>100万円の講座にする設計図','一度も会ったことのない人が、<br>100万円の講座に申し込む流れ','1人あたり1,000円以下で、<br>本気の受講者を集める方法','社長がセールスをしなくても<br>申し込みが入る「座組」'];
+const lock='<svg width="54" height="62" viewBox="0 0 54 62"><rect x="4" y="26" width="46" height="34" rx="7" fill="#1C1C1E"/><path d="M14 26 V18 a13 13 0 0 1 26 0 V26" fill="none" stroke="#1C1C1E" stroke-width="6"/><circle cx="27" cy="42" r="5" fill="#A8873A"/></svg>';
+document.getElementById('secs').innerHTML=L.map((t,i)=>`<div class="sec"><div class="sn">${i+1}</div><div class="sx">${t}</div><div>${lock}</div></div>`).join('')}
+</script></body></html>
