@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>なはだい Meta広告クリエイティブ</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@700;900&family=Noto+Sans+JP:wght@500;700;900&display=block" rel="stylesheet">
+<style>
+  :root{
+    --navy-top:#1d2d5c; --navy-bot:#08122b;
+    --cream:#f8f3e7; --gold-1:#f3dc95; --gold-2:#d9b260; --gold-3:#a97c2c;
+    --gold-text:#e2bd68; --bar:#3a4d78; --line:#8e9bbb;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{background:#000}
+  .ad{
+    position:relative; width:1080px; overflow:hidden;
+    background:
+      radial-gradient(ellipse 70% 45% at 50% 34%, rgba(70,95,160,.28), transparent 70%),
+      linear-gradient(180deg,var(--navy-top) 0%,#14214a 45%,var(--navy-bot) 100%);
+    color:var(--cream);
+    font-family:"Noto Sans JP",sans-serif; font-feature-settings:"palt";
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+  }
+  .ad::after{ /* 細い内枠で上質感 */
+    content:""; position:absolute; inset:28px; border:1px solid rgba(226,189,104,.22); pointer-events:none;
+  }
+  .eyebrow{display:flex;align-items:center;gap:26px;color:var(--gold-text);font-weight:900;letter-spacing:.04em;white-space:nowrap}
+  .eyebrow::before,.eyebrow::after{content:"";height:2px;background:var(--gold-text);opacity:.85}
+  h1{font-family:"Noto Serif JP",serif;font-weight:900;text-align:center;letter-spacing:.01em;
+     text-shadow:0 6px 24px rgba(0,0,0,.35)}
+  h1 .l{display:block;white-space:nowrap}
+  .gold{background:linear-gradient(180deg,var(--gold-1) 0%,var(--gold-2) 55%,var(--gold-3) 100%);
+        -webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;
+        filter:drop-shadow(0 6px 18px rgba(0,0,0,.35))}
+  .chart{display:block;overflow:visible}
+  .sub1{font-weight:900;letter-spacing:.03em;white-space:nowrap;text-align:center}
+  .sub2{font-weight:700;letter-spacing:.03em;white-space:nowrap;text-align:center;color:#e6e2d8}
+  .sub2 b{color:var(--gold-text);font-weight:900}
+
+  /* ===== 4:5 フィード 1080x1350 ===== */
+  .s-feed{height:1350px}
+  .s-feed .eyebrow{font-size:36px;margin-bottom:46px}
+  .s-feed .eyebrow::before,.s-feed .eyebrow::after{width:64px}
+  .s-feed .chart{width:820px;margin:44px 0 40px}
+  .s-feed .sub1{font-size:46px;margin-bottom:22px}
+  .s-feed .sub2{font-size:36px}
+  .s-feed.v-a h1{font-size:118px;line-height:1.3}
+  .s-feed.v-a .eyebrow,.s-story.v-a .eyebrow{font-size:33px}
+  .s-feed.v-a .eyebrow::before,.s-feed.v-a .eyebrow::after,.s-story.v-a .eyebrow::before,.s-story.v-a .eyebrow::after{width:44px}
+  .s-feed.v-b h1{font-size:126px;line-height:1.18}
+  .s-feed.v-b h1 .big{font-size:150px}
+
+  /* ===== 1:1 フィード 1080x1080 ===== */
+  .s-sq{height:1080px}
+  .s-sq .eyebrow{font-size:30px;margin-bottom:30px}
+  .s-sq .eyebrow::before,.s-sq .eyebrow::after{width:52px}
+  .s-sq .chart{width:740px;margin:26px 0 26px}
+  .s-sq .sub1{font-size:40px;margin-bottom:14px}
+  .s-sq .sub2{font-size:31px}
+  .s-sq.v-a h1{font-size:104px;line-height:1.28}
+  .s-sq.v-b h1{font-size:96px;line-height:1.16}
+  .s-sq.v-b h1 .big{font-size:116px}
+
+  /* ===== 9:16 ストーリーズ/リール 1080x1920（上14%・下20%は文字を置かない） ===== */
+  .s-story{height:1920px;padding:270px 0 384px}
+  .s-story .eyebrow{font-size:37px;margin-bottom:50px}
+  .s-story .eyebrow::before,.s-story .eyebrow::after{width:64px}
+  .s-story .chart{width:860px;margin:56px 0 52px}
+  .s-story .sub1{font-size:48px;margin-bottom:24px}
+  .s-story .sub2{font-size:37px}
+  .s-story.v-a h1{font-size:120px;line-height:1.32}
+  .s-story.v-b h1{font-size:130px;line-height:1.18}
+  .s-story.v-b h1 .big{font-size:156px}
+</style>
+</head>
+<body>
+<div id="ad" class="ad"></div>
+<template id="chart">
+  <svg class="chart" viewBox="0 0 800 330" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#f3dc95"/><stop offset=".55" stop-color="#d9b260"/><stop offset="1" stop-color="#a97c2c"/>
+      </linearGradient>
+      <linearGradient id="nb" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#43588a"/><stop offset="1" stop-color="#34466f"/>
+      </linearGradient>
+      <filter id="glow" x="-100%" y="-30%" width="300%" height="160%">
+        <feGaussianBlur stdDeviation="14" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter>
+      <clipPath id="above"><rect x="560" y="-80" width="260" height="401"/></clipPath>
+    </defs>
+    <!-- 天井ライン（金の棒の手前で途切れる） -->
+    <text x="2" y="62" fill="#e6e2d8" font-family="Noto Sans JP" font-weight="900" font-size="30">天井</text>
+    <line x1="0" y1="80" x2="628" y2="80" stroke="#c9cfdf" stroke-width="3" stroke-dasharray="18 12" opacity=".8"/>
+    <line x1="738" y1="80" x2="800" y2="80" stroke="#c9cfdf" stroke-width="3" stroke-dasharray="18 12" opacity=".8"/>
+    <!-- 棒（成長の積み上げ） -->
+    <rect x="50"  y="248" width="78" height="72"  rx="3" fill="url(#nb)"/>
+    <rect x="152" y="200" width="78" height="120" rx="3" fill="url(#nb)"/>
+    <rect x="254" y="160" width="78" height="160" rx="3" fill="url(#nb)"/>
+    <rect x="356" y="134" width="78" height="186" rx="3" fill="url(#nb)"/>
+    <rect x="458" y="116" width="78" height="204" rx="3" fill="url(#nb)"/>
+    <rect x="644" y="6"   width="78" height="314" rx="3" fill="url(#g)" filter="url(#glow)" opacity=".5" clip-path="url(#above)"/>
+    <rect x="644" y="6"   width="78" height="314" rx="3" fill="url(#g)"/>
+    <line x1="0" y1="321" x2="800" y2="321" stroke="#8e9bbb" stroke-width="3"/>
+  </svg>
+</template>
+<script>
+  const p = new URLSearchParams(location.search);
+  const v = p.get('v') || 'a', s = p.get('s') || 'feed';
+  const C = {
+    a: {
+      eyebrow: '年商1億円を目指す習い事教室を経営する先生へ',
+      h1: '<span class="l">弟子が育つほど、</span><span class="l"><span class="gold">次の桁</span>に近い</span>',
+      sub1: '教える時間を増やさずに、生徒を講師へ',
+      sub2: '客単価<b>100万円</b>の認定講座を、もう一つの柱に'
+    },
+    b: {
+      eyebrow: '年商8桁の習い事教室を経営する先生へ',
+      h1: '<span class="l">卒業生が多い</span><span class="l">教室ほど、</span><span class="l"><span class="gold big">1億円</span>に近い</span>',
+      sub1: '教える時間を増やさずに、次の桁へ。',
+      sub2: '客単価<b>100万円</b>の講座を持つ習い事教室の経営'
+    }
+  }[v];
+  const ad = document.getElementById('ad');
+  ad.className = `ad s-${s} v-${v}`;
+  ad.innerHTML = `<div class="eyebrow">${C.eyebrow}</div><h1>${C.h1}</h1>`
+    + document.getElementById('chart').innerHTML
+    + `<div class="sub1">${C.sub1}</div><div class="sub2">${C.sub2}</div>`;
+</script>
+</body>
+</html>
