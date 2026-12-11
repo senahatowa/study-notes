@@ -1,0 +1,9 @@
+body { font-family: serif; line-height: 1.9; margin: 0 4%; }
+h1 { font-size: 1.4em; line-height: 1.5; margin: 2em 0 1.2em; padding-bottom: .4em; border-bottom: 2px solid #14213D; page-break-before: always; }
+h2 { font-size: 1.15em; line-height: 1.5; margin: 2em 0 .8em; padding-left: .5em; border-left: 5px solid #C8102E; }
+p { margin: 0 0 1em; text-indent: 0; }
+strong { font-weight: bold; }
+blockquote { margin: 2em 0; padding: .9em 1em; background: #F3EEE3; border: 1px solid #D8CFBD; }
+blockquote p { margin: 0; font-weight: bold; }
+.cta { margin: 2em 0; padding: 1.2em; border: 2px solid #C8102E; text-align: center; }
+.cta p { margin: .3em 0; }
