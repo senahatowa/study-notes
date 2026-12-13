@@ -85,3 +85,11 @@ div.check li { margin: .45em 0; padding: .2em 0 .35em; border-bottom: 1px dotted
 div.faq { margin: 1.4em 0 2.2em; }
 div.faq p { margin: 0 0 .7em; }
 div.faq p strong { display: block; margin-top: 1.2em; padding: .5em .8em; background-color: #2A2238; color: #FFFFFF; font-size: .95em; line-height: 1.6; }
+
+/* 実績（読者の疑問への答え） */
+div.proof { margin: 2em 0; padding: 1.3em 1.3em .9em; background-color: #2A2238; color: #FFFFFF; }
+div.proof p { margin: 0 0 .9em; }
+div.proof .al { background-color: #B6793F; }
+div.proof ul { margin: 0; padding: 0; list-style: none; }
+div.proof li { margin: .5em 0; padding: .45em 0; border-top: 1px solid #463C55; line-height: 1.6; font-size: .95em; color: #E0DCE6; }
+.pn { display: inline-block; min-width: 7.5em; color: #E7B98A; font-weight: bold; font-size: 1.1em; }
