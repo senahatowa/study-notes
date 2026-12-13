@@ -98,6 +98,25 @@ h1 .big{font-size:1.18em}
 .res{margin-top:22px;background:var(--paper);border-left:4px solid var(--gold);border-radius:0 12px 12px 0;padding:14px 16px;
      font-weight:700;font-size:clamp(15px,4.2vw,17px);line-height:1.7}
 
+.res>span{display:inline-block}
+.eq{margin-top:10px;text-align:center;font-size:11.5px;color:var(--sub)}
+/* ===== あの質問 ===== */
+.ask{display:grid;gap:14px;margin-bottom:6px}
+.bub{position:relative;justify-self:start;max-width:88%;background:var(--paper);border:1px solid var(--line);border-radius:18px 18px 18px 4px;
+     padding:12px 16px;font-family:"Noto Serif JP",serif;font-weight:700;font-size:clamp(15.5px,4.3vw,18px);line-height:1.6;box-shadow:0 8px 18px rgba(20,33,74,.06)}
+.bub.r{justify-self:end;border-radius:18px 18px 4px 18px}
+/* ===== よそで払われる ===== */
+.flow{list-style:none;display:grid;gap:22px;counter-reset:f}
+.flow li{position:relative;counter-increment:f;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:14px 16px 14px 62px}
+.flow li::before{content:counter(f);position:absolute;left:16px;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:50%;
+     display:grid;place-items:center;background:rgba(217,178,96,.18);color:var(--gold-l);font-family:"Noto Serif JP",serif;font-weight:900}
+.flow li:not(:last-child)::after{content:"";position:absolute;left:50%;bottom:-17px;transform:translateX(-50%);border:7px solid transparent;border-top:9px solid var(--gold)}
+.flow b{display:block;font-size:12.5px;color:#aab3cc;font-weight:700}
+.flow span{display:block;font-weight:900;font-size:clamp(15.5px,4.3vw,18px);line-height:1.5}
+.flow li:last-child{border-color:#c8392f;background:rgba(200,57,47,.12)}
+.flow li:last-child span{color:#ffd9d4}
+.loss{margin-top:24px;text-align:center;font-weight:700;font-size:clamp(14.5px,4vw,16px);line-height:1.8;color:#dfe3ee}
+.loss u{background:linear-gradient(transparent 62%,rgba(217,178,96,.45) 62%)}
 /* ===== 4つ ===== */
 .items{display:grid;gap:12px;counter-reset:n}
 .item{display:grid;grid-template-columns:56px 1fr;border-radius:14px;overflow:hidden;background:rgba(255,255,255,.05);border:1px solid rgba(217,178,96,.4)}
@@ -157,7 +176,7 @@ h1 .big{font-size:1.18em}
 </head>
 <body>
 
-<div class="gate" id="gate"><u>休むと売上が止まる</u>年商8桁の習い事教室の先生へ</div>
+<div class="gate" id="gate"><u>卒業生がいる</u>年商8桁の習い事教室の先生へ</div>
 
 <!-- ===== FV ===== -->
 <header class="band dark fv" id="fv">
@@ -184,22 +203,50 @@ h1 .big{font-size:1.18em}
       <rect x="644" y="6" width="78" height="314" rx="3" fill="url(#g1)"/>
       <line x1="0" y1="321" x2="800" y2="321" stroke="#8e9bbb" stroke-width="3"/>
     </svg>
-    <p class="offer" id="offer"><span>教える時間を増やさずに、</span><span><b>次の桁へ</b>。</span><br><span>客単価100万円の講座を持つための</span><span><b>4つの仕組み</b>を、</span><span><b>無料オンライン講座</b>で</span><span>お話しします。</span></p>
+    <p class="offer" id="offer"><span>教える時間を増やさずに、</span><span><b>次の桁へ</b>。</span><br><span>卒業生を講師に育てる</span><span>客単価100万円の<b>認定講座</b>を、</span><span><b>無料オンライン講座</b>で</span><span>お話しします。</span></p>
     <img class="book" src="img/book-cover.jpg" alt="書籍『卒業生が多い教室ほど、1億円に近い』表紙">
   </div>
 </header>
 
-<!-- ===== 常識破壊：数字 ===== -->
+<!-- ===== 気づき：あの質問 ===== -->
+<section class="band light">
+  <div class="w">
+    <div class="lbl"><span>思い出してください</span></div>
+    <h2>レッスンのあと、<br><span class="gd">こう聞かれたことは？</span></h2>
+    <div class="ask">
+      <p class="bub">「先生って、どうやって<br>この教室を始めたんですか？」</p>
+      <p class="bub r">「これって、資格とか<br>あるんですか？」</p>
+    </div>
+    <p class="res">あれは雑談ではありません。<br><u>「次のステージに連れて行ってほしい」</u>というサインです。</p>
+  </div>
+</section>
+
+<!-- ===== 損失：よそで払われる100万円 ===== -->
+<section class="band dark">
+  <div class="w">
+    <div class="lbl"><span>そのサインを見送ると</span></div>
+    <h2>卒業生の100万円は、<br><span class="g">よそのスクール</span>で払われる</h2>
+    <ol class="flow">
+      <li><b>卒業した生徒さんが</b><span>「〇〇 資格 講座」と検索する</span></li>
+      <li><b>よそのスクールで</b><span>100万円の講師養成講座に申し込む</span></li>
+      <li><b>先生が育てたその人が</b><span>別の教室の看板で、教え始める</span></li>
+    </ol>
+    <p class="loss">長く教えてきた先生ほど、卒業生は多い。<br>取りこぼしている100万円も、<u>それだけ大きい</u>。</p>
+  </div>
+</section>
+
+<!-- ===== 解決：100万円の商品はもう教室にある ===== -->
 <section class="band light">
   <div class="w">
     <div class="lbl"><span>計算してみると</span></div>
-    <h2>年商1億円まで、<br><span class="gd">何人集めますか？</span></h2>
+    <h2>100万円の講座は、<br><span class="gd">もう教室の中にある</span></h2>
     <div class="vs">
-      <div class="card"><small>月謝1万円で<br>1億円なら</small><b>833<i>人</i></b><p>毎年集め続ける</p></div>
-      <div class="arrow">→</div>
-      <div class="card win"><small>100万円の講座で<br>1億円なら</small><b>100<i>人</i></b><p>月に8人ほど</p></div>
+      <div class="card"><small>月謝1万円の生徒さん<br>1年分の月謝なら</small><b>25<i>人</i></b><p>毎月、教え続ける</p></div>
+      <div class="arrow">＝</div>
+      <div class="card win"><small>100万円の<br>認定講座なら</small><b>3<i>人</i></b><p>卒業生の中から</p></div>
     </div>
-    <p class="res">違うのは、先生の努力ではありません。<br><u>売っているもの</u>だけです。</p>
+    <p class="eq">どちらも300万円（月謝1万円×25人×12か月＝100万円×3人）</p>
+    <p class="res"><span>教室を広げなくていい。</span><span>講師を募集しなくていい。</span><br><span>教えてきた中身を</span><span><u>「講師養成・認定講座」</u>に</span><span>するだけです。</span></p>
   </div>
 </section>
 
@@ -207,15 +254,15 @@ h1 .big{font-size:1.18em}
 <section class="band dark">
   <div class="w">
     <div class="lbl"><span>無料講座の中身</span></div>
-    <h2>教室を広げずに次の桁へ<br><span class="g">4つの仕組み</span></h2>
+    <h2>卒業生を講師に育てる<br><span class="g">4つの仕組み</span></h2>
     <div class="items">
-      <div class="item"><div class="no">1</div><div class="tx"><h3><span>客単価100万円の講座を、</span><span>最短3日で形にする設計図</span></h3><span class="tag">分厚い教材も、撮りためた動画も不要</span></div></div>
-      <div class="item"><div class="no">2</div><div class="tx"><h3><span>一度も会ったことのない人が、</span><span>100万円の講座に申し込む流れ</span></h3><span class="tag">紹介や口コミだけに頼らない</span></div></div>
-      <div class="item"><div class="no">3</div><div class="tx"><h3><span>1人あたり1,000円以下で、</span><span>受講したい人を集める方法</span></h3><span class="tag">チラシも高額な広告も使わない</span></div></div>
-      <div class="item"><div class="no">4</div><div class="tx"><h3><span>先生がセールスをしなくても</span><span>申し込みが入る「座組」</span></h3><span class="tag">売り込みが苦手な先生ほど効く</span></div></div>
+      <div class="item"><div class="no">1</div><div class="tx"><h3><span>100万円の認定講座を、</span><span>最短3日で形にする設計図</span></h3><span class="tag">分厚い教材も、撮りためた動画も不要</span></div></div>
+      <div class="item"><div class="no">2</div><div class="tx"><h3><span>卒業生の外にいる「教えたい人」が、</span><span>申し込んでくる流れ</span></h3><span class="tag">紹介や口コミだけに頼らない</span></div></div>
+      <div class="item"><div class="no">3</div><div class="tx"><h3><span>1人あたり1,000円以下で、</span><span>本気の人だけを集める方法</span></h3><span class="tag">チラシも高額な広告も使わない</span></div></div>
+      <div class="item"><div class="no">4</div><div class="tx"><h3><span>先生が売り込まなくても</span><span>申し込みが入る「座組」</span></h3><span class="tag">先生は教えることに集中できる</span></div></div>
     </div>
     <div class="ticket">
-      <p id="tk">この4つを、まとめて…</p>
+      <p id="tk">事例と実際の画面を見ながら、この4つを…</p>
       <strong class="g">無料<small>でどうぞ！</small></strong>
     </div>
     <a class="cta in js-cta" href="#"><b>無料オンライン講座に参加する</b><small class="js-date"></small></a>
@@ -242,10 +289,10 @@ h1 .big{font-size:1.18em}
 <section class="band deep last">
   <div class="w">
     <div class="lbl"><span>最後に</span></div>
-    <h2>この先に進むのは、<br><span class="g">どちらの先生ですか？</span></h2>
+    <h2>次の卒業生を、<br><span class="g">どこへ送り出しますか？</span></h2>
     <div class="fork">
-      <div class="way no"><span class="mk">×</span><div><h3>もっと生徒を集めて、<br>教室を広げたい先生</h3><p>このページは閉じてください。</p></div></div>
-      <div class="way go"><span class="mk">○</span><div><h3>教える時間を増やさずに、<br>次の桁へ行きたい先生</h3><p>下のボタンから、今すぐ参加登録へ。</p></div></div>
+      <div class="way no"><span class="mk">×</span><div><h3>これまで通り、<br>卒業生を見送る先生</h3><p>このページは閉じてください。</p></div></div>
+      <div class="way go"><span class="mk">○</span><div><h3>卒業生と一緒に、<br>次の桁へ行く先生</h3><p>次の卒業生が出る前に、下のボタンから。</p></div></div>
     </div>
     <a class="cta in js-cta" href="#"><b>無料オンライン講座に参加する</b><small class="js-date"></small></a>
     <p class="cta-note">参加費0円</p>
