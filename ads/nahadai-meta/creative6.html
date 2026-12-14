@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>なはだい Meta広告｜1億円サブスク×緊急課題（MAGIC）</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@700;900&family=Noto+Sans+JP:wght@500;700;900&display=block" rel="stylesheet">
+<style>
+  :root{--navy-top:#1d2d5c;--navy-bot:#08122b;--cream:#f8f3e7;--gold-1:#f3dc95;--gold-2:#d9b260;--gold-3:#a97c2c;--gold-text:#e2bd68}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{background:#000}
+  .ad{position:relative;width:1080px;overflow:hidden;color:var(--cream);
+      background:radial-gradient(ellipse 75% 40% at 50% 30%,rgba(70,95,160,.32),transparent 70%),
+                 linear-gradient(180deg,var(--navy-top) 0%,#14214a 45%,var(--navy-bot) 100%);
+      font-family:"Noto Sans JP",sans-serif;font-feature-settings:"palt";
+      display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+  .ad::after{content:"";position:absolute;inset:28px;border:1px solid rgba(226,189,104,.22);pointer-events:none}
+  .g{background:linear-gradient(180deg,var(--gold-1) 0%,var(--gold-2) 55%,var(--gold-3) 100%);-webkit-background-clip:text;background-clip:text;
+     color:transparent;text-shadow:none;filter:drop-shadow(0 6px 18px rgba(0,0,0,.35))}
+
+  /* A：アバター */
+  .avatar{display:flex;align-items:center;gap:22px;color:var(--gold-text);font-weight:900;letter-spacing:.04em;white-space:nowrap}
+  .avatar::before,.avatar::after{content:"";height:2px;width:54px;background:var(--gold-text);opacity:.85}
+  /* M：矛盾フック（いちばん大きく） */
+  h1{font-family:"Noto Serif JP",serif;font-weight:900;line-height:1.24;text-shadow:0 6px 24px rgba(0,0,0,.4)}
+  h1 .l{display:table;margin:0 auto;white-space:nowrap}
+  .why{font-weight:900;color:#c9cfdf;letter-spacing:.1em;white-space:nowrap}
+  .pain{display:inline-block;font-weight:900;white-space:nowrap;color:#fff;background:rgba(200,57,47,.92);border-radius:8px}
+  .pain i{font-style:normal;opacity:.85;margin-right:.6em}
+  .sol{font-weight:900;white-space:nowrap;color:var(--cream)}
+  .sol b{color:var(--gold-1)}
+  /* G：ゴール（具体） */
+  .goal{display:flex;align-items:center;justify-content:center}
+  .tile{border-radius:18px;background:rgba(255,255,255,.06);border:2px solid rgba(226,189,104,.55);display:flex;flex-direction:column;align-items:center;justify-content:center}
+  .tile small{font-weight:900;color:#d6dbe8;letter-spacing:.08em;white-space:nowrap}
+  .tile b{font-family:"Noto Serif JP",serif;font-weight:900;line-height:1.05;white-space:nowrap}
+  .x{font-weight:900;color:var(--gold-text)}
+  /* I：期間 ＋ C：パッケージ */
+  .plate{display:flex;align-items:center;justify-content:center;border-top:2px solid rgba(226,189,104,.5);border-bottom:2px solid rgba(226,189,104,.5)}
+  .badge{flex:none;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;
+         background:linear-gradient(180deg,#f6e3a6,#d9b260 60%,#b98a35);color:#2a1d05;font-weight:900;line-height:1.1;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+  .badge b{font-family:"Noto Serif JP",serif;line-height:1}
+  .pk{text-align:left}
+  .pk small{display:block;font-weight:700;color:#d6dbe8;white-space:nowrap}
+  .pk strong{display:block;font-family:"Noto Serif JP",serif;font-weight:900;white-space:nowrap;line-height:1.25}
+  .cta{font-weight:900;white-space:nowrap}
+  .cta b{color:var(--gold-1)}
+  .note{position:absolute;right:56px;color:rgba(230,226,216,.6);font-weight:500}
+
+  /* ===== 4:5 1080x1350 ===== */
+  .s-feed{height:1350px}
+  .s-feed .avatar{font-size:34px;margin-bottom:34px}
+  .s-feed .pain{font-size:32px;padding:8px 22px 10px;margin-bottom:24px}
+  .s-feed .sol{font-size:34px;margin-top:22px}
+  .s-feed h1{font-size:112px}
+  .s-feed h1.n3{font-size:100px}
+  .s-feed .why{font-size:30px;margin:28px 0 18px}
+  .s-feed .tile{width:330px;height:150px}.s-feed .tile small{font-size:28px}.s-feed .tile b{font-size:72px}
+  .s-feed .x{font-size:48px;margin:0 22px}
+  .s-feed .plate{width:900px;margin-top:34px;padding:22px 0;gap:30px}
+  .s-feed .badge{width:150px;height:150px;font-size:22px}.s-feed .badge b{font-size:54px;margin:3px 0 1px}
+  .s-feed .pk small{font-size:27px;margin-bottom:2px}.s-feed .pk strong{font-size:64px}
+  .s-feed .cta{font-size:34px;margin-top:30px}
+  .s-feed .note{bottom:46px;font-size:20px}
+
+  /* ===== 1:1 1080x1080 ===== */
+  .s-sq{height:1080px}
+  .s-sq .avatar{font-size:28px;margin-bottom:22px}
+  .s-sq .pain{font-size:26px;padding:6px 18px 8px;margin-bottom:16px}
+  .s-sq .sol{font-size:28px;margin-top:14px}
+  .s-sq h1{font-size:88px}
+  .s-sq h1.n3{font-size:76px}
+  .s-sq .why{font-size:24px;margin:16px 0 12px}
+  .s-sq .tile{width:280px;height:118px}.s-sq .tile small{font-size:23px}.s-sq .tile b{font-size:58px}
+  .s-sq .x{font-size:40px;margin:0 18px}
+  .s-sq .plate{width:860px;margin-top:22px;padding:14px 0;gap:24px}
+  .s-sq .badge{width:118px;height:118px;font-size:18px}.s-sq .badge b{font-size:42px;margin:2px 0 1px}
+  .s-sq .pk small{font-size:22px}.s-sq .pk strong{font-size:52px}
+  .s-sq .cta{font-size:28px;margin-top:18px}
+  .s-sq .note{bottom:42px;font-size:17px}
+
+  /* ===== 9:16 1080x1920（上270・下384は文字なし） ===== */
+  .s-story{height:1920px;padding:270px 0 384px}
+  .s-story .avatar{font-size:36px;margin-bottom:40px}
+  .s-story .pain{font-size:34px;padding:8px 24px 10px;margin-bottom:28px}
+  .s-story .sol{font-size:36px;margin-top:26px}
+  .s-story h1{font-size:118px}
+  .s-story h1.n3{font-size:108px}
+  .s-story .why{font-size:32px;margin:36px 0 24px}
+  .s-story .tile{width:350px;height:160px}.s-story .tile small{font-size:30px}.s-story .tile b{font-size:76px}
+  .s-story .x{font-size:50px;margin:0 22px}
+  .s-story .plate{width:920px;margin-top:40px;padding:24px 0;gap:32px}
+  .s-story .badge{width:160px;height:160px;font-size:23px}.s-story .badge b{font-size:58px;margin:3px 0 1px}
+  .s-story .pk small{font-size:28px;margin-bottom:2px}.s-story .pk strong{font-size:66px}
+  .s-story .cta{font-size:36px;margin-top:36px}
+  .s-story .note{bottom:400px;font-size:20px}
+</style>
+</head>
+<body>
+<div id="ad" class="ad"></div>
+<script>
+  const p = new URLSearchParams(location.search);
+  const v = p.get('v') || '1', s = p.get('s') || 'feed';
+  // 1本につき「緊急性の高い課題」を1つ。課題 → 矛盾フック → 1億円サブスクでの解決
+  // ※「休むと売上が落ちる」系はなはだい側の訴求なので使わない
+  const C = {
+    '1': { pain: '求人を出しても、来ない', hook: ['求人を<span class="g">出さない</span>教室ほど、', '売上が<span class="g">伸びる</span>。'], sol: '人を増やさず、<b>オンラインで回す</b>' },
+    '2': { pain: '育てても、すぐ辞める',   hook: ['人を<span class="g">育てない</span>教室ほど、', '売上が<span class="g">安定する</span>。'], sol: '人に頼らず、<b>仕組みで回る</b>' },
+    '3': { pain: '単発で売って、毎月ゼロから', hook: ['<span class="g">売らない月</span>にも、', '売上が<span class="g">立つ</span>。'], sol: '単発ではなく、<b>毎月続くサブスク</b>へ' },
+    '4': { pain: '客単価が、何年も上がらない', hook: ['<span class="g">値上げしない</span>教室ほど、', '客単価が<span class="g">上がる</span>。'], sol: '月謝とは別に、<b>高単価のサブスク</b>を持つ' },
+    '5': { pain: '近所の教室と、価格で比べられる', hook: ['<span class="g">高い</span>教室ほど、', '<span class="g">選ばれる</span>。'], sol: '比べられない、<b>自分だけのサブスク</b>へ' },
+    '6': { pain: 'SNSを更新しても、売上にならない', hook: ['<span class="g">投稿しない</span>教室ほど、', '申し込みが<span class="g">増える</span>。'], sol: '投稿ではなく、<b>自動で集まる仕組み</b>へ' }
+  }[v];
+  const ad = document.getElementById('ad');
+  ad.className = `ad s-${s}`;
+  ad.innerHTML =
+      `<div class="avatar">年商8桁の習い事教室を経営する先生へ</div>`
+    + `<div class="pain"><i>悩み</i>${C.pain}</div>`
+    + `<h1 class="n${C.hook.length}">${C.hook.map(t => `<span class="l">${t}</span>`).join('')}</h1>`
+    + `<div class="sol">→ ${C.sol}</div>`
+    + `<div class="why">― 1億円サブスクで目指すのは ―</div>`
+    + `<div class="goal"><div class="tile"><small>年商</small><b class="g">1億円</b></div><span class="x">×</span><div class="tile"><small>先生の稼働</small><b class="g">週4時間</b></div></div>`
+    + `<div class="plate"><div class="badge"><span>期間</span><b>1年</b><span>で目指す</span></div>`
+    + `<div class="pk"><small>習い事教室に導入する</small><strong>『<span class="g">1億円サブスク</span>』</strong></div></div>`
+    + `<div class="cta">▶ <b>無料オンライン講座</b>で公開中</div>`
+    + `<div class="note">※成果には個人差があります</div>`;
+  // フックの文字数に合わせて、見出しが枠（左右90px）に収まるまで縮める
+  document.fonts.ready.then(() => {
+    const h1 = ad.querySelector('h1'), lim = 900;
+    let fs = parseFloat(getComputedStyle(h1).fontSize);
+    const w = () => Math.max(...[...h1.querySelectorAll('.l')].map(e => e.getBoundingClientRect().width));
+    while (w() > lim && fs > 40) { fs -= 2; h1.style.fontSize = fs + 'px'; }
+    document.body.dataset.ready = '1';
+  });
+</script>
+</body>
+</html>

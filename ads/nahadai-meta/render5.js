@@ -2,7 +2,7 @@
 const {chromium}=require('playwright'); const path=require('path');
 const SIZES={feed:[1350,'4x5'],sq:[1080,'1x1'],story:[1920,'9x16']};
 (async()=>{const b=await chromium.launch();const pg=await b.newPage({viewport:{width:1080,height:1920}});
-for(const v of ['1','2','3','4'])for(const [s,[h,tag]] of Object.entries(SIZES)){
+for(const v of ['1','2','3','4','5','6','7','8'])for(const [s,[h,tag]] of Object.entries(SIZES)){
   await pg.setViewportSize({width:1080,height:h});
   await pg.goto('file://'+path.join(__dirname,'creative5.html')+`?v=${v}&s=${s}`);
   await pg.waitForSelector('body[data-ready]'); await pg.waitForTimeout(300);
