@@ -5,7 +5,7 @@ const SIZES={feed:[1350,'4x5'],sq:[1080,'1x1'],story:[1920,'9x16']};
 for(const v of ['1','2','3','4'])for(const [s,[h,tag]] of Object.entries(SIZES)){
   await pg.setViewportSize({width:1080,height:h});
   await pg.goto('file://'+path.join(__dirname,'creative5.html')+`?v=${v}&s=${s}`);
-  await pg.evaluate(()=>document.fonts.ready); await pg.waitForTimeout(400);
+  await pg.waitForSelector('body[data-ready]'); await pg.waitForTimeout(300);
   const bad=await pg.evaluate(([s])=>{const out=[];const top=s==='story'?270:56,bot=s==='story'?1920-384:innerHeight-40;
     document.querySelectorAll('.ad *').forEach(e=>{if(e.classList.contains('note'))return;const r=e.getBoundingClientRect();
       if(r.width&&(r.left<60||r.right>1020||r.top<top||r.bottom>bot))out.push(e.className||e.tagName)});return [...new Set(out)]},[s]);
