@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>なはだい Meta広告｜課題攻め：求人（上下2分割・シンプル版）</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@700;900&family=Noto+Sans+JP:wght@500;700;900&display=block" rel="stylesheet">
+<style>
+  :root{--navy:#14214a;--navy2:#1d2d5c;--deep:#08122b;--cream:#f7f2e6;--ink:#1a2240;--red:#c8392f;
+        --gold-1:#f3dc95;--gold-2:#d9b260;--gold-3:#a97c2c}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{background:#000}
+  .ad{position:relative;width:1080px;overflow:hidden;display:flex;flex-direction:column;text-align:center;
+      font-family:"Noto Sans JP",sans-serif;font-feature-settings:"palt"}
+  .serif{font-family:"Noto Serif JP",serif;font-weight:900}
+  .g{background:linear-gradient(180deg,var(--gold-1) 0%,var(--gold-2) 55%,var(--gold-3) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .l{display:table;margin:0 auto;white-space:nowrap}
+
+  /* 上：悩み */
+  .top{position:relative;flex:none;background:var(--cream);color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:1}
+  .top::after{content:"";position:absolute;left:50%;bottom:0;transform:translate(-50%,100%);border-left:70px solid transparent;border-right:70px solid transparent;border-top:56px solid var(--cream)}
+  .who{font-weight:900;color:var(--gold-3);letter-spacing:.06em;white-space:nowrap}
+  .pain{line-height:1.22}
+  .pain em{font-style:normal;color:var(--red)}
+  .loss{font-weight:900;color:var(--red);white-space:nowrap}
+
+  /* 下：答え */
+  .bot{position:relative;flex:1;color:var(--cream);display:flex;flex-direction:column;align-items:center;justify-content:center;
+       background:radial-gradient(ellipse 80% 55% at 50% 45%,rgba(70,95,160,.35),transparent 70%),linear-gradient(180deg,var(--navy2),var(--deep))}
+  .hook{line-height:1.24;text-shadow:0 6px 24px rgba(0,0,0,.4)}
+  .pk small{display:block;font-weight:700;color:#c9cfdf;white-space:nowrap}
+  .pk strong{display:block;white-space:nowrap;line-height:1.2}
+  .cta{display:inline-block;font-weight:900;white-space:nowrap;color:var(--gold-1);border:2px solid rgba(243,220,149,.7);border-radius:999px}
+  .note{position:absolute;right:44px;color:rgba(230,226,216,.55);font-weight:500}
+
+  /* ===== 4:5 1080x1350 ===== */
+  .s-feed .top{height:560px;padding-top:10px}
+  .s-feed .who{font-size:30px;margin-bottom:26px}
+  .s-feed .pain{font-size:104px}
+  .s-feed .loss{font-size:38px;margin-top:22px}
+  .s-feed .bot{padding-top:40px}
+  .s-feed .hook{font-size:104px}
+  .s-feed .pk{margin-top:52px}.s-feed .pk small{font-size:28px;margin-bottom:6px}.s-feed .pk strong{font-size:66px}
+  .s-feed .cta{font-size:30px;padding:12px 40px 14px;margin-top:40px}
+  .s-feed .note{bottom:30px;font-size:18px}
+  .s-feed{height:1350px}
+
+  /* ===== 1:1 1080x1080 ===== */
+  .s-sq{height:1080px}
+  .s-sq .top{height:450px;padding-top:6px}
+  .s-sq .who{font-size:26px;margin-bottom:18px}
+  .s-sq .pain{font-size:84px}
+  .s-sq .loss{font-size:32px;margin-top:14px}
+  .s-sq .bot{padding-top:34px}
+  .s-sq .hook{font-size:84px}
+  .s-sq .pk{margin-top:32px}.s-sq .pk small{font-size:24px;margin-bottom:4px}.s-sq .pk strong{font-size:54px}
+  .s-sq .cta{font-size:26px;padding:10px 34px 12px;margin-top:26px}
+  .s-sq .note{bottom:26px;font-size:16px}
+
+  /* ===== 9:16 1080x1920（上270・下384は文字なし） ===== */
+  .s-story{height:1920px}
+  .s-story .top{height:880px;padding-top:270px}
+  .s-story .who{font-size:32px;margin-bottom:30px}
+  .s-story .pain{font-size:110px}
+  .s-story .loss{font-size:40px;margin-top:26px}
+  .s-story .bot{padding:40px 0 450px}
+  .s-story .hook{font-size:108px}
+  .s-story .pk{margin-top:56px}.s-story .pk small{font-size:30px;margin-bottom:6px}.s-story .pk strong{font-size:70px}
+  .s-story .cta{font-size:32px;padding:12px 42px 14px;margin-top:44px}
+  .s-story .note{bottom:400px;font-size:18px}
+</style>
+</head>
+<body>
+<div id="ad" class="ad"></div>
+<script>
+  const p = new URLSearchParams(location.search);
+  const v = p.get('v') || '1', s = p.get('s') || 'feed';
+  // 2×2テスト：今まさに出ている損失 × 答え（矛盾フック）
+  const LOSS = { a: 'だから、入会希望を断っている。', b: 'だから、辞めた講師の穴を自分で埋めている。' };
+  const HOOK = {
+    a: ['求人を<span class="g">出さない</span>教室ほど、', '講師が<span class="g">増える</span>。'],
+    b: ['講師が、<span class="g">お金を払って</span>', '入ってくる教室。']
+  };
+  const [L, H] = { '1': ['a','a'], '2': ['b','a'], '3': ['a','b'], '4': ['b','b'] }[v];
+  const ad = document.getElementById('ad');
+  ad.className = `ad s-${s}`;
+  ad.innerHTML =
+      `<section class="top">`
+    +   `<p class="who">年商8桁の習い事教室の先生へ</p>`
+    +   `<h2 class="pain serif"><span class="l">求人を出しても、</span><span class="l">応募<em>ゼロ</em>。</span></h2>`
+    +   `<p class="loss">${LOSS[L]}</p>`
+    + `</section>`
+    + `<section class="bot">`
+    +   `<h1 class="hook serif">${HOOK[H].map(t => `<span class="l">${t}</span>`).join('')}</h1>`
+    +   `<div class="pk"><small>求人ゼロで、講師が増え続ける仕組み</small><strong class="serif">『<span class="g">1億円サブスク</span>』</strong></div>`
+    +   `<span class="cta">無料オンライン講座で公開中 ▶</span>`
+    +   `<span class="note">※成果には個人差があります</span>`
+    + `</section>`;
+  // 見出しが左右90pxの余白に収まるまで縮める
+  document.fonts.ready.then(() => {
+    const fit = (el, lim) => { let fs = parseFloat(getComputedStyle(el).fontSize);
+      const w = () => Math.max(...[...el.querySelectorAll('.l')].map(e => e.getBoundingClientRect().width));
+      while (w() > lim && fs > 30) { fs -= 2; el.style.fontSize = fs + 'px'; } };
+    fit(ad.querySelector('.hook'), 900); fit(ad.querySelector('.pain'), 900);
+    const loss = ad.querySelector('.loss'); let fs = parseFloat(getComputedStyle(loss).fontSize);
+    while (loss.getBoundingClientRect().width > 900 && fs > 20) { fs -= 1; loss.style.fontSize = fs + 'px'; }
+    document.body.dataset.ready = '1';
+  });
+</script>
+</body>
+</html>
