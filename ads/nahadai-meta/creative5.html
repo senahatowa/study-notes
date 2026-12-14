@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>なはだい Meta広告｜5要素版（マグネット・ターゲット・ゴール・期間・パッケージ）</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@700;900&family=Noto+Sans+JP:wght@500;700;900&display=block" rel="stylesheet">
+<style>
+  :root{--navy-top:#1d2d5c;--navy-bot:#08122b;--cream:#f8f3e7;--gold-1:#f3dc95;--gold-2:#d9b260;--gold-3:#a97c2c;--gold-text:#e2bd68}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{background:#000}
+  .ad{position:relative;width:1080px;overflow:hidden;color:var(--cream);
+      background:radial-gradient(ellipse 70% 45% at 50% 40%,rgba(70,95,160,.3),transparent 70%),
+                 linear-gradient(180deg,var(--navy-top) 0%,#14214a 45%,var(--navy-bot) 100%);
+      font-family:"Noto Sans JP",sans-serif;font-feature-settings:"palt";
+      display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+  .ad::after{content:"";position:absolute;inset:28px;border:1px solid rgba(226,189,104,.22);pointer-events:none}
+  .nw{white-space:nowrap}
+
+  /* ターゲット */
+  .target{display:flex;align-items:center;gap:22px;color:var(--gold-text);font-weight:900;letter-spacing:.04em;white-space:nowrap}
+  .target::before,.target::after{content:"";height:2px;width:54px;background:var(--gold-text);opacity:.85}
+  /* マグネット（フック） */
+  .hook{display:inline-block;font-family:"Noto Serif JP",serif;font-weight:900;white-space:nowrap;color:#fff;
+        background:rgba(200,57,47,.92);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+  /* ゴール */
+  h1{font-family:"Noto Serif JP",serif;font-weight:900;line-height:1.22;text-shadow:0 6px 24px rgba(0,0,0,.35)}
+  h1 .l{display:block;white-space:nowrap}
+  .g{background:linear-gradient(180deg,var(--gold-1) 0%,var(--gold-2) 55%,var(--gold-3) 100%);-webkit-background-clip:text;background-clip:text;
+     color:transparent;text-shadow:none;filter:drop-shadow(0 6px 18px rgba(0,0,0,.35))}
+  h1 .big{font-size:1.24em}
+  /* 期間＋パッケージ */
+  .plate{display:flex;align-items:center;justify-content:center;border:2px solid rgba(226,189,104,.7);border-radius:22px;background:rgba(255,255,255,.05)}
+  .badge{flex:none;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;
+         background:linear-gradient(180deg,#f6e3a6,#d9b260 60%,#b98a35);color:#2a1d05;font-weight:900;line-height:1.1;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+  .badge b{font-family:"Noto Serif JP",serif;line-height:1}
+  .pk{text-align:left}
+  .pk small{display:block;font-weight:700;color:#d6dbe8;white-space:nowrap}
+  .pk strong{display:block;font-family:"Noto Serif JP",serif;font-weight:900;white-space:nowrap;line-height:1.25}
+  /* 下部 */
+  .cta{font-weight:900;white-space:nowrap;color:var(--cream)}
+  .cta b{color:var(--gold-1)}
+  .note{position:absolute;right:56px;color:rgba(230,226,216,.6);font-weight:500}
+
+  /* ===== 4:5 1080x1350 ===== */
+  .s-feed{height:1350px;gap:0}
+  .s-feed .target{font-size:34px;margin-bottom:40px}
+  .s-feed .hook{font-size:50px;padding:10px 30px 12px;margin-bottom:40px}
+  .s-feed h1{font-size:100px;margin-bottom:50px}
+  .s-feed .plate{width:920px;padding:24px 34px;gap:34px}
+  .s-feed .badge{width:178px;height:178px;font-size:26px}.s-feed .badge b{font-size:64px;margin:4px 0 2px}
+  .s-feed .pk small{font-size:30px;margin-bottom:6px}.s-feed .pk strong{font-size:70px}
+  .s-feed .cta{font-size:36px;margin-top:44px}
+  .s-feed .note{bottom:48px;font-size:20px}
+
+  /* ===== 1:1 1080x1080 ===== */
+  .s-sq{height:1080px}
+  .s-sq .target{font-size:30px;margin-bottom:26px}
+  .s-sq .hook{font-size:42px;padding:8px 26px 10px;margin-bottom:28px}
+  .s-sq h1{font-size:82px;margin-bottom:34px}
+  .s-sq .plate{width:880px;padding:18px 30px;gap:28px}
+  .s-sq .badge{width:146px;height:146px;font-size:22px}.s-sq .badge b{font-size:52px;margin:3px 0 1px}
+  .s-sq .pk small{font-size:26px;margin-bottom:4px}.s-sq .pk strong{font-size:58px}
+  .s-sq .cta{font-size:30px;margin-top:28px}
+  .s-sq .note{bottom:44px;font-size:18px}
+
+  /* ===== 9:16 1080x1920（上270・下384は文字なし） ===== */
+  .s-story{height:1920px;padding:270px 0 384px}
+  .s-story .target{font-size:36px;margin-bottom:44px}
+  .s-story .hook{font-size:54px;padding:10px 32px 12px;margin-bottom:46px}
+  .s-story h1{font-size:108px;margin-bottom:58px}
+  .s-story .plate{width:930px;padding:26px 34px;gap:34px}
+  .s-story .badge{width:184px;height:184px;font-size:27px}.s-story .badge b{font-size:66px;margin:4px 0 2px}
+  .s-story .pk small{font-size:31px;margin-bottom:6px}.s-story .pk strong{font-size:72px}
+  .s-story .cta{font-size:38px;margin-top:50px}
+  .s-story .note{bottom:400px;font-size:20px}
+</style>
+</head>
+<body>
+<div id="ad" class="ad"></div>
+<script>
+  const p = new URLSearchParams(location.search);
+  const v = p.get('v') || '1', s = p.get('s') || 'feed';
+  // マグネット（フック）だけを差し替えてテストする。ほかの4要素は共通。
+  const HOOK = {
+    '1': '休んだら、売上が止まる。',
+    '2': '夕方も土日も、ずっとレッスン。',
+    '3': '講師が辞めるたび、現場に逆戻り。',
+    '4': 'まだ、毎日教室に立ちますか？'
+  }[v];
+  const ad = document.getElementById('ad');
+  ad.className = `ad s-${s}`;
+  ad.innerHTML =
+      `<div class="target">年商8桁の習い事教室を経営する先生へ</div>`
+    + `<div class="hook">${HOOK}</div>`
+    + `<h1><span class="l">年商<span class="g big">1億円</span>を、</span><span class="l"><span class="g big">週4時間</span>で</span><span class="l">目指しませんか？</span></h1>`
+    + `<div class="plate"><div class="badge"><span>最短</span><b>3日</b><span>で講座化</span></div>`
+    + `<div class="pk"><small>先生が教室に立たなくても回る仕組み</small><strong>『<span class="g">スケールスクール</span>』</strong></div></div>`
+    + `<div class="cta">▶ <b>無料オンライン講座</b>で公開中</div>`
+    + `<div class="note">※成果には個人差があります</div>`;
+</script>
+</body>
+</html>
