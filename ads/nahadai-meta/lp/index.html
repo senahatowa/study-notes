@@ -100,6 +100,37 @@ h1 .big{font-size:1.18em}
 
 .res>span{display:inline-block}
 .eq{margin-top:10px;text-align:center;font-size:11.5px;color:var(--sub)}
+/* ===== 1週間の図 ===== */
+.week{margin:24px auto 0;max-width:460px;display:grid;gap:8px}
+.wk{display:grid;grid-template-columns:62px repeat(7,1fr);gap:5px;align-items:center}
+.wk b{font-size:12px;color:#aab3cc;font-weight:700}
+.wk .lb{font-size:12.5px;font-weight:900;text-align:left;color:#c9cfdf}
+.wk i{height:36px;border-radius:6px;font-style:normal}
+.wk.now i{background:linear-gradient(180deg,#4a5d90,#34466f)}
+.wk.aft .lb{color:var(--gold-l)}
+.wk.aft i{border:1px dashed rgba(201,207,223,.3)}
+.wk.aft i.on{border:0;background:linear-gradient(180deg,#f3dc95,#c99a3f);color:#2a1d05;font-weight:900;font-size:13px;display:grid;place-items:center;
+            box-shadow:0 0 18px rgba(243,220,149,.45)}
+.is-book .week{display:none}
+/* ===== チェック ===== */
+.chk{list-style:none;display:grid;gap:10px}
+.chk li{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:13px 14px 13px 50px;
+        font-weight:700;font-size:clamp(14.5px,4vw,16.5px);line-height:1.55}
+.chk li::before{content:"✓";position:absolute;left:14px;top:50%;transform:translateY(-50%);width:24px;height:24px;border-radius:6px;
+        background:var(--navy);color:var(--gold-l);display:grid;place-items:center;font-size:14px;font-weight:900}
+/* ===== いま→これから ===== */
+.ba{display:grid;gap:8px}
+.bx{border-radius:14px;padding:16px 18px}
+.bx .tt{font-size:13px;font-weight:900;letter-spacing:.08em;margin-bottom:6px}
+.bx ul{list-style:none;display:grid;gap:6px}
+.bx li{font-weight:700;font-size:clamp(14.5px,4vw,16.5px);line-height:1.5;padding-left:18px;position:relative}
+.bx li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.6}
+.before{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);color:#aab3cc}
+.after{background:rgba(217,178,96,.1);border:1px solid var(--gold);color:var(--ivory)}
+.after .tt{color:var(--gold-l)}
+.ba .ar{text-align:center;color:var(--gold);font-size:18px;line-height:1}
+.key{margin-top:24px;text-align:center;font-weight:700;font-size:clamp(15px,4.2vw,17px);line-height:1.8;color:#e6e9f2}
+.key>span{display:inline-block}
 /* ===== あの質問 ===== */
 .ask{display:grid;gap:14px;margin-bottom:6px}
 .bub{position:relative;justify-self:start;max-width:88%;background:var(--paper);border:1px solid var(--line);border-radius:18px 18px 18px 4px;
@@ -176,97 +207,53 @@ h1 .big{font-size:1.18em}
 </head>
 <body>
 
-<div class="gate" id="gate"><u>卒業生がいる</u>年商8桁の習い事教室の先生へ</div>
+<div class="gate" id="gate"><u>休むと売上が止まる</u>年商8桁の習い事教室の先生へ</div>
 
 <!-- ===== FV ===== -->
 <header class="band dark fv" id="fv">
   <div class="w c">
     <p class="note">※成果には個人差があります。</p>
-    <p class="quote" id="quote">「教えるほど、天井が近づく…」</p>
+    <p class="quote" id="quote">毎日、教室に立ち続けていませんか？</p>
     <p class="strike" id="strike"></p>
-    <h1 id="h1"><span>卒業生が多い</span><span>教室ほど、</span><span><span class="g big">1億円</span>に近い</span></h1>
+    <h1 id="h1"><span>年商<span class="g big">1億円</span>を、</span><span><span class="g big">週4時間</span>で</span><span>目指しませんか？</span></h1>
     <div class="neg" id="neg"><span>講師の求人</span><span>教室の拡大</span><span>値上げ</span></div>
-    <svg class="chart" viewBox="0 0 800 330" role="img" aria-label="5本の棒は天井の線を越えられず、6本目の金の棒だけが天井を突き抜けている図">
-      <defs>
-        <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3dc95"/><stop offset=".55" stop-color="#d9b260"/><stop offset="1" stop-color="#a97c2c"/></linearGradient>
-        <linearGradient id="n1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#43588a"/><stop offset="1" stop-color="#34466f"/></linearGradient>
-        <filter id="gl" x="-100%" y="-30%" width="300%" height="160%"><feGaussianBlur stdDeviation="14"/></filter>
-        <clipPath id="cp"><rect x="560" y="-80" width="260" height="401"/></clipPath>
-      </defs>
-      <text x="2" y="62" fill="#e6e2d8" font-family="Noto Sans JP" font-weight="900" font-size="30">天井</text>
-      <line x1="0" y1="80" x2="628" y2="80" stroke="#c9cfdf" stroke-width="3" stroke-dasharray="18 12" opacity=".8"/>
-      <line x1="738" y1="80" x2="800" y2="80" stroke="#c9cfdf" stroke-width="3" stroke-dasharray="18 12" opacity=".8"/>
-      <rect x="50" y="248" width="78" height="72" rx="3" fill="url(#n1)"/><rect x="152" y="200" width="78" height="120" rx="3" fill="url(#n1)"/>
-      <rect x="254" y="160" width="78" height="160" rx="3" fill="url(#n1)"/><rect x="356" y="134" width="78" height="186" rx="3" fill="url(#n1)"/>
-      <rect x="458" y="116" width="78" height="204" rx="3" fill="url(#n1)"/>
-      <rect x="644" y="6" width="78" height="314" rx="3" fill="url(#g1)" filter="url(#gl)" opacity=".5" clip-path="url(#cp)"/>
-      <rect x="644" y="6" width="78" height="314" rx="3" fill="url(#g1)"/>
-      <line x1="0" y1="321" x2="800" y2="321" stroke="#8e9bbb" stroke-width="3"/>
-    </svg>
-    <p class="offer" id="offer"><span>教える時間を増やさずに、</span><span><b>次の桁へ</b>。</span><br><span>卒業生を講師に育てる</span><span>客単価100万円の<b>認定講座</b>を、</span><span><b>無料オンライン講座</b>で</span><span>お話しします。</span></p>
+    <div class="week" aria-label="いまは毎日教室に立っている。目指すのは週4時間だけ">
+      <div class="wk hd"><span></span><b>月</b><b>火</b><b>水</b><b>木</b><b>金</b><b>土</b><b>日</b></div>
+      <div class="wk now"><span class="lb">いま</span><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="wk aft"><span class="lb">目指す形</span><i class="on">4h</i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+    <p class="offer" id="offer"><span>教室に立つ時間を減らしながら、</span><span><b>売上は次の桁へ</b>。</span><br><span>その仕組みを、</span><span><b>無料オンライン講座</b>で</span><span>お話しします。</span></p>
     <img class="book" src="img/book-cover.jpg" alt="書籍『卒業生が多い教室ほど、1億円に近い』表紙">
   </div>
 </header>
 
-<!-- ===== 気づき：あの質問 ===== -->
+<!-- ===== 痛み：チェック ===== -->
 <section class="band light">
   <div class="w">
-    <div class="lbl"><span>思い出してください</span></div>
-    <h2>レッスンのあと、<br><span class="gd">こう聞かれたことは？</span></h2>
-    <div class="ask">
-      <p class="bub">「先生って、どうやって<br>この教室を始めたんですか？」</p>
-      <p class="bub r">「これって、資格とか<br>あるんですか？」</p>
-    </div>
-    <p class="res">あれは雑談ではありません。<br><u>「次のステージに連れて行ってほしい」</u>というサインです。</p>
+    <div class="lbl"><span>ひとつでも当てはまったら</span></div>
+    <h2>その忙しさ、<br><span class="gd">いつまで続けますか？</span></h2>
+    <ul class="chk">
+      <li>夕方と土日は、毎週レッスンで埋まる</li>
+      <li>家族の予定より、レッスンを優先してきた</li>
+      <li>熱があっても、代わりがいなくて休めない</li>
+      <li>講師が辞めるたび、自分が現場に戻る</li>
+      <li>売上を上げようとすると、もっと忙しくなる</li>
+    </ul>
+    <p class="res"><span>原因は、先生の努力不足ではありません。</span><br><span><u>先生が教室に立たないと、</u></span><span><u>売上が立たない形</u>だからです。</span></p>
   </div>
 </section>
 
-<!-- ===== 損失：よそで払われる100万円 ===== -->
+<!-- ===== 目指す形 ===== -->
 <section class="band dark">
   <div class="w">
-    <div class="lbl"><span>そのサインを見送ると</span></div>
-    <h2>卒業生の100万円は、<br><span class="g">よそのスクール</span>で払われる</h2>
-    <ol class="flow">
-      <li><b>卒業した生徒さんが</b><span>「〇〇 資格 講座」と検索する</span></li>
-      <li><b>よそのスクールで</b><span>100万円の講師養成講座に申し込む</span></li>
-      <li><b>先生が育てたその人が</b><span>別の教室の看板で、教え始める</span></li>
-    </ol>
-    <p class="loss">長く教えてきた先生ほど、卒業生は多い。<br>取りこぼしている100万円も、<u>それだけ大きい</u>。</p>
-  </div>
-</section>
-
-<!-- ===== 解決：100万円の商品はもう教室にある ===== -->
-<section class="band light">
-  <div class="w">
-    <div class="lbl"><span>計算してみると</span></div>
-    <h2>100万円の講座は、<br><span class="gd">もう教室の中にある</span></h2>
-    <div class="vs">
-      <div class="card"><small>月謝1万円の生徒さん<br>1年分の月謝なら</small><b>25<i>人</i></b><p>毎月、教え続ける</p></div>
-      <div class="arrow">＝</div>
-      <div class="card win"><small>100万円の<br>認定講座なら</small><b>3<i>人</i></b><p>卒業生の中から</p></div>
+    <div class="lbl"><span>目指すのは</span></div>
+    <h2>先生が立たなくても、<br><span class="g">売上が立つ教室</span></h2>
+    <div class="ba">
+      <div class="bx before"><p class="tt">いま</p><ul><li>毎日、自分がレッスンに立つ</li><li>休めば、売上が止まる</li><li>売上を上げるほど、忙しくなる</li></ul></div>
+      <div class="ar">▼</div>
+      <div class="bx after"><p class="tt">これから</p><ul><li>レッスンは、育てた講師が担当</li><li>休んでも、売上は止まらない</li><li>売上を上げるほど、時間が空く</li></ul></div>
     </div>
-    <p class="eq">どちらも300万円（月謝1万円×25人×12か月＝100万円×3人）</p>
-    <p class="res"><span>教室を広げなくていい。</span><span>講師を募集しなくていい。</span><br><span>教えてきた中身を</span><span><u>「講師養成・認定講座」</u>に</span><span>するだけです。</span></p>
-  </div>
-</section>
-
-<!-- ===== 講座の中身 ===== -->
-<section class="band dark">
-  <div class="w">
-    <div class="lbl"><span>無料講座の中身</span></div>
-    <h2>卒業生を講師に育てる<br><span class="g">4つの仕組み</span></h2>
-    <div class="items">
-      <div class="item"><div class="no">1</div><div class="tx"><h3><span>100万円の認定講座を、</span><span>最短3日で形にする設計図</span></h3><span class="tag">分厚い教材も、撮りためた動画も不要</span></div></div>
-      <div class="item"><div class="no">2</div><div class="tx"><h3><span>卒業生の外にいる「教えたい人」が、</span><span>申し込んでくる流れ</span></h3><span class="tag">紹介や口コミだけに頼らない</span></div></div>
-      <div class="item"><div class="no">3</div><div class="tx"><h3><span>1人あたり1,000円以下で、</span><span>本気の人だけを集める方法</span></h3><span class="tag">チラシも高額な広告も使わない</span></div></div>
-      <div class="item"><div class="no">4</div><div class="tx"><h3><span>先生が売り込まなくても</span><span>申し込みが入る「座組」</span></h3><span class="tag">先生は教えることに集中できる</span></div></div>
-    </div>
-    <div class="ticket">
-      <p id="tk">事例と実際の画面を見ながら、この4つを…</p>
-      <strong class="g">無料<small>でどうぞ！</small></strong>
-    </div>
-    <a class="cta in js-cta" href="#"><b>無料オンライン講座に参加する</b><small class="js-date"></small></a>
-    <p class="cta-note">参加費0円</p>
+    <p class="key"><span>カギは、先生の教え方を</span><span><b class="g">「100万円の講師養成講座」</b>に</span><span>すること。</span></p>
   </div>
 </section>
 
@@ -285,14 +272,34 @@ h1 .big{font-size:1.18em}
   </div>
 </section>
 
+<!-- ===== 講座の中身 ===== -->
+<section class="band dark">
+  <div class="w">
+    <div class="lbl"><span>無料講座の中身</span></div>
+    <h2>週4時間で回すための<br><span class="g">4つの仕組み</span></h2>
+    <div class="items">
+      <div class="item"><div class="no">1</div><div class="tx"><h3><span>先生の教え方を、</span><span>100万円の講座にする設計図</span></h3><span class="tag">最短3日。分厚い教材は不要</span></div></div>
+      <div class="item"><div class="no">2</div><div class="tx"><h3><span>会ったことのない人から、</span><span>申し込みが入る流れ</span></h3><span class="tag">紹介や口コミだけに頼らない</span></div></div>
+      <div class="item"><div class="no">3</div><div class="tx"><h3><span>1人1,000円以下で、</span><span>本気の人だけ集める方法</span></h3><span class="tag">チラシも高額な広告も使わない</span></div></div>
+      <div class="item"><div class="no">4</div><div class="tx"><h3><span>先生が売り込まなくても</span><span>申し込みが入る「座組」</span></h3><span class="tag">先生は教えることだけに集中</span></div></div>
+    </div>
+    <div class="ticket">
+      <p id="tk">この4つを、まとめて…</p>
+      <strong class="g">無料<small>でどうぞ！</small></strong>
+    </div>
+    <a class="cta in js-cta" href="#"><b>無料オンライン講座に参加する</b><small class="js-date"></small></a>
+    <p class="cta-note">参加費0円</p>
+  </div>
+</section>
+
 <!-- ===== 分かれ道 ===== -->
 <section class="band deep last">
   <div class="w">
     <div class="lbl"><span>最後に</span></div>
-    <h2>次の卒業生を、<br><span class="g">どこへ送り出しますか？</span></h2>
+    <h2>来年も、今と同じ<br><span class="g">働き方を続けますか？</span></h2>
     <div class="fork">
-      <div class="way no"><span class="mk">×</span><div><h3>これまで通り、<br>卒業生を見送る先生</h3><p>このページは閉じてください。</p></div></div>
-      <div class="way go"><span class="mk">○</span><div><h3>卒業生と一緒に、<br>次の桁へ行く先生</h3><p>次の卒業生が出る前に、下のボタンから。</p></div></div>
+      <div class="way no"><span class="mk">×</span><div><h3>これからも、毎日<br>教室に立ち続けたい先生</h3><p>このページは閉じてください。</p></div></div>
+      <div class="way go"><span class="mk">○</span><div><h3>教室に立つ時間を減らして、<br>次の桁へ行きたい先生</h3><p>来年を変えるなら、下のボタンから。</p></div></div>
     </div>
     <a class="cta in js-cta" href="#"><b>無料オンライン講座に参加する</b><small class="js-date"></small></a>
     <p class="cta-note">参加費0円</p>
@@ -316,32 +323,14 @@ const $ = id => document.getElementById(id);
    広告のリンク先URLの末尾に ?v=番号 を付ける（例：…/?v=4）。番号は広告画像のファイル名 final◯ と同じ。
    書かれていない項目は既定（final5）のまま。 */
 const FV = {
-  '5': {}, // final5「卒業生が多い教室ほど、1億円に近い」＝既定
-  '4': {   // final4「弟子が育つほど、次の桁に近い」
-    gate:  '<u>年商1億円を目指す</u>習い事教室の先生へ',
-    h1:    '<span>弟子が育つほど、</span><span><span class="g">次の桁</span>に近い</span>',
-    offer: '<span>教える時間を増やさずに、</span><span><b>生徒を講師へ</b>。</span><br><span>客単価100万円の<b>認定講座</b>を</span><span>もう一つの柱にする方法を、</span><span><b>無料オンライン講座</b>で</span><span>お話しします。</span>'
-  },
-  '3': {   // final3「講師の求人を出しても、誰も来ません → 講師は、生徒の中にいます」
-    light: true,
-    gate:   '<u>年商8桁の</u>習い事教室経営者へ',
-    quote:  '講師の求人を出しても、',
-    strike: '<s>誰も来ません</s>',
-    h1:     '<span>講師は、</span><span>生徒の中にいます</span>',
-    offer:  '<span>ベテラン生徒を講師に育てれば、</span><br><span>客単価<span class="circ">100万円</span>の</span><span><b>認定講座</b>を持つ教室へ。</span><br><span>その方法を、</span><span><b>無料オンライン講座</b>で</span><span>お話しします。</span>'
-  },
-  '2': {   // final2「生徒の卒業を、ただの退会で終わらせていませんか → 卒業は、次の売上です」
-    light: true,
-    gate:   '<u>年商8桁の</u>習い事教室経営者へ',
-    quote:  '生徒の卒業を、ただの退会で',
-    strike: '<s>終わらせていませんか</s>',
-    h1:     '<span>卒業は、</span><span>次の売上です</span>',
-    offer:  '<span>卒業の先に、講師になる道を作る。</span><br><span>客単価<span class="circ">100万円</span>の</span><span><b>認定講座</b>を持つ教室へ。</span><br><span>その方法を、</span><span><b>無料オンライン講座</b>で</span><span>お話しします。</span>'
-  },
+  '5': { quote: '卒業生が多い教室ほど、1億円に近い。' },   // final5
+  '4': { quote: '弟子が育つほど、次の桁に近い。' },         // final4
+  '3': { quote: '講師は、生徒の中にいます。' },             // final3
+  '2': { quote: '卒業は、次の売上です。' },                 // final2
   'book': { // Kindle本の読者
     book:  true,
     gate:  '『卒業生が多い教室ほど、1億円に近い』<u>読者限定</u>',
-    quote: '「本に、あえて書かなかったこと…」',
+    quote: '本に、あえて書かなかったこと…',
     h1:    '<span>本に書かなかった</span><span><span class="g big">4つ</span>を、</span><span>無料でお話しします</span>',
     offer: '<span><b>読者限定</b>の無料オンライン講座です。</span><br><span>本の続きを、</span><span>あなたの教室に当てはめます。</span>',
     ticket:'本に書かなかったこの4つを…'
