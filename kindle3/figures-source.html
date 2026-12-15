@@ -115,7 +115,7 @@ document.getElementById('tl').innerHTML=P.map(([n,h,p,a,b],i)=>`<div class="ph">
 <div class="bar"><div class="lb">教育事業の売上</div><div class="tr"><div class="fl" style="width:${b}%;background:#A3241B"></div></div></div></div>`).join('')}
 {const B=[[180,'継がせるなら','後継者が','手順で育つ'],[532,'売るなら','会社の強みを','説明できる'],[884,'続けるなら','社長がいなくても','回る会社になる']];
 document.getElementById('br').innerHTML=B.map(([x,t,a,b])=>`<rect x="${x-165}" y="330" width="330" height="190" rx="20" fill="#F4F4F0"/><text x="${x}" y="388" text-anchor="middle" font-size="30" font-weight="900" fill="#A3241B">${t}</text><text x="${x}" y="440" text-anchor="middle" font-size="28" font-weight="700" fill="#1F2A24">${a}</text><text x="${x}" y="482" text-anchor="middle" font-size="28" font-weight="700" fill="#1F2A24">${b}</text>`).join('')}
-{const L=['社長の知恵を、最短3日で<br>100万円の講座にする設計図','一度も会ったことのない人が、<br>100万円の講座に申し込む流れ','1人あたり1,000円以下で、<br>本気で学びたい人を集める方法','社長がセールスをしなくても<br>申し込みが入る「座組」'];
+{const L=['社長の知恵を、最短3日で<br>100万円の講座にまとめる方法','一度も会ったことのない人が、<br>100万円の講座に申し込む流れ','1人あたり1,000円以下で、<br>本気で学びたい人を集める方法','社長が売り込まなくても<br>申し込みが入る仕組み'];
 const lock='<svg width="54" height="62" viewBox="0 0 54 62"><rect x="4" y="26" width="46" height="34" rx="7" fill="#1F2A24"/><path d="M14 26 V18 a13 13 0 0 1 26 0 V26" fill="none" stroke="#1F2A24" stroke-width="6"/><circle cx="27" cy="42" r="5" fill="#A8873A"/></svg>';
 document.getElementById('secs').innerHTML=L.map((t,i)=>`<div class="sec"><div class="sn">${i+1}</div><div class="sx">${t}</div><div>${lock}</div></div>`).join('')}
 </script></body></html>

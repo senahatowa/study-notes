@@ -85,3 +85,13 @@ div.check li { margin: .45em 0; padding: .2em 0 .35em; border-bottom: 1px dotted
 div.faq { margin: 1.4em 0 2.2em; }
 div.faq p { margin: 0 0 .7em; }
 div.faq p strong { display: block; margin-top: 1.2em; padding: .5em .8em; background-color: #1F2A24; color: #FFFFFF; font-size: .95em; line-height: 1.6; }
+
+/* 付録：書き込みシート */
+div.sheet { margin: 1.2em 0 2em; padding: 1.2em 1.2em .5em; border: 2px solid #A8873A; background-color: #FFFFFF; }
+div.sheet p { margin: 0 0 .4em; }
+div.sheet p strong { color: #1F2A24; }
+.ex { display: block; font-size: .85em; color: #777777; }
+div.ln { height: 2em; margin: 0 0 1em; border-bottom: 1px dotted #999999; }
+div.ln p { margin: 0; }
+div.script { margin: 1.2em 0 2em; padding: 1.1em 1.2em .6em; background-color: #F7F4EC; border-left: 5px solid #A8873A; }
+div.script p { margin: 0 0 .8em; }

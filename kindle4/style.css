@@ -93,3 +93,13 @@ div.proof .al { background-color: #B6793F; }
 div.proof ul { margin: 0; padding: 0; list-style: none; }
 div.proof li { margin: .5em 0; padding: .45em 0; border-top: 1px solid #463C55; line-height: 1.6; font-size: .95em; color: #E0DCE6; }
 .pn { display: inline-block; min-width: 7.5em; color: #E7B98A; font-weight: bold; font-size: 1.1em; }
+
+/* 付録：書き込みシート */
+div.sheet { margin: 1.2em 0 2em; padding: 1.2em 1.2em .5em; border: 2px solid #B6793F; background-color: #FFFFFF; }
+div.sheet p { margin: 0 0 .4em; }
+div.sheet p strong { color: #2A2238; }
+.ex { display: block; font-size: .85em; color: #777777; }
+div.ln { height: 2em; margin: 0 0 1em; border-bottom: 1px dotted #999999; }
+div.ln p { margin: 0; }
+div.script { margin: 1.2em 0 2em; padding: 1.1em 1.2em .6em; background-color: #F7F4EC; border-left: 5px solid #B6793F; }
+div.script p { margin: 0 0 .8em; }
