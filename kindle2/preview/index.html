@@ -289,6 +289,27 @@
   .rt { font-weight: bold; color: #1C1C1E; }
   .rd { display: block; margin-top: .3em; font-size: .9em; line-height: 1.7; color: #555555; }
   div.road li:last-child .rn { background-color: #1C1C1E; }
+
+  /* 最後のCTA（唯一の申し込み導線） */
+  div.cta.final { margin: 2.6em 0 2.2em; padding: 2em 1.3em 1.6em; background-color: #1C1C1E; border: none; border-top: 6px solid #A8873A; color: #FFFFFF; text-align: center; }
+  div.cta.final p { margin: .55em 0; color: #FFFFFF; }
+  div.cta.final .ctalabel { background-color: #A8873A; color: #FFFFFF; }
+  div.cta.final strong { display: block; margin: .5em 0 .2em; font-size: 1.45em; line-height: 1.5; color: #FFFFFF; }
+  .ctahead { display: block; margin-top: 1.4em; color: #A8873A; font-size: .9em; font-weight: bold; letter-spacing: .12em; }
+  div.cta.final ul { margin: .6em 0 1.4em; padding: 0; list-style: none; text-align: left; }
+  div.cta.final li { margin: 0; padding: .7em .2em .7em 1.9em; border-left: none; border-bottom: 1px solid rgba(255,255,255,.18); color: #FFFFFF; font-size: .95em; line-height: 1.6; position: relative; }
+  div.cta.final li:before { content: "✓"; position: absolute; left: .3em; top: .7em; color: #A8873A; font-weight: bold; }
+  div.gift { margin: 1.2em 0 1.6em; padding: 1.2em 1em 1em; background-color: #FBF7EE; border: 2px dashed #A8873A; color: #1C1C1E; }
+  div.gift p { color: #1C1C1E !important; margin: .35em 0; font-size: .92em; line-height: 1.7; }
+  div.gift strong { color: #1C1C1E !important; font-size: 1.12em !important; margin: .3em 0 !important; }
+  .giftlabel { display: inline-block; padding: .15em 1em; background-color: #8E1B1B; color: #FFFFFF; font-size: .8em; font-weight: bold; letter-spacing: .12em; }
+  div.cta.final a.btn { display: block; margin: .4em 0 .2em; padding: 1em .8em; background-color: #8E1B1B; color: #FFFFFF; font-size: 1.15em; font-weight: bold; letter-spacing: .04em; border-radius: 6px; border-bottom: 4px solid rgba(0,0,0,.28); text-decoration: none; }
+  .ctafree { display: block; font-size: .85em; color: #E9E4D8; }
+  div.cta.final .ctanote { display: block; margin-top: .9em; font-size: .85em; color: #C9C6BE; line-height: 1.7; }
+
+  /* 最後の案内へ読み進めてもらう一文 */
+  div.readon { margin: 2.4em 0 1em; padding: .9em 1em; border-top: 1px solid #A8873A; border-bottom: 1px solid #A8873A; font-size: .88em; line-height: 1.8; color: #555555; text-align: center; }
+  div.readon p { margin: 0; }
   body { max-width: 640px; margin: 0 auto !important; padding: 24px 18px 80px; background:#fff; font-family: "Hiragino Mincho ProN","Yu Mincho",serif; }
   .cover { width: 70%; display:block; margin: 0 auto 2em; box-shadow: 0 6px 24px rgba(0,0,0,.18); }
   nav#TOC { display:none; }
@@ -329,9 +350,7 @@ class="mk">本業とは別の、利益率のまったく違う事業</span>に�
 <p>終盤では、社長の時間をほとんど使わずに、本業の外に1億円の柱が立つまでの5つの段階をお見せします。ここを知っているかどうかで、会社の5年後の選択肢は大きく変わります。</p>
 <p>それから、先にお伝えしておくと、この本には<span
 class="mk">あえて書かなかったことが4つ</span>あります。社長の知見を、最短3日で100万円の講座にまとめる方法。社長に会ったことのない人が、100万円の講座に申し込む流れ。本気で学びたい人だけを集める方法。社長が売り込まなくても申し込みが入る仕組み。</p>
-<p>この4つは、読者限定の無料講座でお話ししています。読み終えてからで構いませんが、先に全体像を知っておきたい方はこちらからどうぞ。</p>
-<p><a href="LPのURL" class="textlink">読者限定・無料講座の内容を先に見る
-→</a></p>
+<p>この4つは、読者限定の無料講座でお話ししています。ご案内は、この本のいちばん最後にまとめてあります。まずは最後まで、読み進めてみてください。</p>
 <h1 id="第1章-売上が増えても利益が残らない理由"><span
 class="cn">第1章</span> 売上が増えても、利益が残らない理由</h1>
 <div class="lead">
@@ -341,7 +360,7 @@ class="cn">第1章</span> 売上が増えても、利益が残らない理由</h
 <p>社長が現場に立ち、営業も採用も自分でこなしていた。忙しかったけれど、売上の伸びがそのまま手元に残る実感があったはずです。</p>
 <p>数億円になった今はどうでしょうか。売上を伸ばすには、人を増やす。人を増やせば、管理する人が要る。拠点を増やせば、家賃と設備がついてくる。お客さんを増やすには、広告費を積む。</p>
 <p><img src="img/01_profit.png"
-alt="売上が伸びるほど、人件費・家賃・広告費も一緒に増え、手元に残る利益は思ったほど増えない" /></p>
+alt="本業は売上が伸びるほど人件費・家賃・広告費も増え、残る利益は細いまま。その横に、仕入れも在庫もなく利益の厚いもうひとつの柱を立てられる" /></p>
 <p>本業の売上は、ほとんどの場合<span
 class="mk">コストと一緒にしか伸びない</span>のです。だから売上が倍になっても、利益は倍にならない。</p>
 <h2 id="外から削られていく利益">外から削られていく利益</h2>
@@ -354,10 +373,6 @@ class="red">本業の利益率には、業界ごとの天井がある</span>。�
 <p>社長が1か月現場を離れたら、何が止まるでしょうか。大口の商談、幹部の判断、新しい取り組みの方向づけ。会社が大きくなっても、いちばん価値の高い判断は、社長の頭の中にしかありません。</p>
 <p>裏を返せば、社長の頭の中にあるものこそが、この会社でいちばん価値のある資産だということです。</p>
 <p>問題は、その資産がいま、本業の中でしか使われていないことです。</p>
-<blockquote>
-<p>社長の知見をどう事業にするか。無料講座で具体的にお伝えしています。</p>
-<p><a href="LPのURL">無料講座の詳細を見る →</a></p>
-</blockquote>
 <h1 id="第2章-決算書に載っていないいちばん大きな資産"><span
 class="cn">第2章</span> 決算書に載っていない、いちばん大きな資産</h1>
 <div class="lead">
@@ -396,10 +411,6 @@ class="mk">すでに持っていた信用を、「買う理由」と「買う順
 <p><span
 class="mk">3つ以上当てはまったなら、あなたの会社の決算書の外には、事業にできる資産が眠っています。</span></p>
 </div>
-<blockquote>
-<p>自社に眠っている資産の見つけ方は、無料講座でお伝えしています。</p>
-<p><a href="LPのURL">無料講座の詳細を見る →</a></p>
-</blockquote>
 <h1 id="第3章-社長の知見は100万円で売れる"><span class="cn">第3章</span>
 社長の知見は、100万円で売れる</h1>
 <div class="lead">
@@ -456,10 +467,6 @@ alt="社長の知見を事業にする4つの形：経営塾、養成講座・�
 <p><strong>法人研修。</strong>あなたの会社のやり方を、他社の社員教育として提供する。</p>
 <p>どの形でも共通しているのは、売っているのが情報ではなく、<span
 class="mk">買った人の「その後の仕事と収入」</span>だということです。</p>
-<blockquote>
-<p>あなたの会社ならどの形が合うか。無料講座で、その見極め方をお伝えしています。</p>
-<p><a href="LPのURL">無料講座の詳細を見る →</a></p>
-</blockquote>
 <h1 id="第4章-利益率がまるで違うもうひとつの事業"><span
 class="cn">第4章</span> 利益率が、まるで違うもうひとつの事業</h1>
 <div class="lead">
@@ -488,14 +495,8 @@ class="mk">社長は「中身に目を通す人」に徹します</span>。何�
 <div class="point">
 <p>本業を増やすのではなく、本業とは別の利益の柱を立てる。</p>
 </div>
-<div class="cta">
-<p><span class="ctalabel">読者限定</span></p>
-<p><strong>本業とは別の利益の柱を、具体的に描いてみませんか</strong></p>
-<p>あなたの会社の知見が、どんな講座になり、社長の時間を使わずにどう回っていくのか。無料のオンライン講座で、実際の事例と画面を使ってお見せしています。</p>
-<p><a href="LPのURL"
-class="btn">無料講座の詳細・お申し込みはこちら</a></p>
-<p><span
-class="ctanote">本を読み終えてからでも、もちろん大丈夫です。</span></p>
+<div class="readon">
+<p>この本のいちばん最後に、読者限定のご案内を用意しています。ここから先の章が、そのご案内の前提になります。まずは、このまま読み進めてください。</p>
 </div>
 <h1 id="第5章-教育事業を持つと本業まで強くなる"><span
 class="cn">第5章</span> 教育事業を持つと、本業まで強くなる</h1>
@@ -520,10 +521,6 @@ class="mk">受講生の成果が、ブランドを強くする</span>循環で�
 <p>修了した人たちは、業界のあちこちで仕事を始めます。その人たちが、取引先になり、紹介元になり、次の受講生を連れてきます。</p>
 <p>教育事業は単体の利益ではなく、<span
 class="mk">会社のまわりに、自社を中心とした経済圏をつくる事業</span>なのです。</p>
-<blockquote>
-<p>教育事業を本業の強さにつなげるやり方は、無料講座でお伝えしています。</p>
-<p><a href="LPのURL">無料講座の詳細を見る →</a></p>
-</blockquote>
 <h1 id="第6章-社長がやることやらないこと"><span class="cn">第6章</span>
 社長がやること、やらないこと</h1>
 <div class="lead">
@@ -602,21 +599,6 @@ alt="この本にあえて書かなかった4つ：社長の知見を最短3日�
 <p>そこで、この本に書かなかった4つをまとめてお話しする、無料のオンライン講座を用意しました。</p>
 <p>講座では、<span
 class="mk">あなたの会社に眠っている資産が、どんな講座の形になりうるのか</span>を、事例と照らし合わせながら確かめられます。</p>
-<div class="cta">
-<p><span class="ctalabel">読者限定</span></p>
-<p><strong>無料オンライン講座</strong></p>
-<p>この本に書かなかった4つを、事例と実際の画面を使ってお話しします。</p>
-<ul>
-<li>社長の知見を、最短3日で100万円の講座にまとめる方法</li>
-<li>会ったことのない人から、100万円の申し込みが入る流れ</li>
-<li>1人あたり1,000円以下で、本気で学びたい人を集める方法</li>
-<li>社長が売り込まなくても申し込みが入る仕組み</li>
-</ul>
-<p><strong>登録特典</strong>　LINEに登録した方に、「1億円の柱を描くワークシート」をお渡しします。第6章の5つの段階を、あなたの会社に当てはめて書き込めるシートです。</p>
-<p><a href="LPのURL" class="btn">講座の詳細・お申し込みはこちら</a></p>
-<p><span
-class="ctanote">講座を見たからといって、何かを決める必要はありません。まずは、あなたの会社のもうひとつの柱を確かめに来てください。</span></p>
-</div>
 <p>はじめにお話しした、3年後の月曜の朝を覚えているでしょうか。</p>
 <p>本業の数字の下に、もうひとつの事業の数字が並ぶ朝。その朝は、ある日突然やってくるわけではありません。社長の知見を、事業の形にしようと決めた日から始まります。</p>
 <p>あなたの頭の中には、まだ誰にも売っていない1億円があります。それを自社の新しい柱にするか、本業の中で使い続けるか。</p>
@@ -628,9 +610,32 @@ class="red">社長の知見は、会社でいちばん高く売れる資産で�
 <p>もし、この本を後ろから開いたのなら、ひとつだけお伝えさせてください。</p>
 <p>本業の売上は、人件費や家賃と一緒にしか伸びません。でも、社長が何年もかけて身につけた知見は、決算書に載っていないだけで、客単価100万円の事業にできます。仕入れも在庫もなく、社長の時間もほとんど使いません。</p>
 <p>その具体的な方法を、読者限定の無料講座でお話ししています。</p>
-<div class="btnwrap">
-<p><a href="LPのURL" class="btn">無料講座の詳細はこちら</a></p>
 </div>
+<h1 id="最後まで読んでくださった方へ">最後まで読んでくださった方へ</h1>
+<div class="lead">
+<p>ここまで読んでくださったあなたに、読者限定のご案内です。</p>
+</div>
+<div class="cta final">
+<p><span class="ctalabel">読者限定・無料オンライン講座</span></p>
+<p><strong>本業の外に立つ、もうひとつの柱を確かめる</strong></p>
+<p>この本に書かなかった4つを、事例と実際の画面を使ってお話しします。</p>
+<p><span class="ctahead">この講座で受け取れるもの</span></p>
+<ul>
+<li>社長の知見を、最短3日で100万円の講座にまとめる方法</li>
+<li>会ったことのない人から、100万円の申し込みが入る流れ</li>
+<li>1人あたり1,000円以下で、本気で学びたい人を集める方法</li>
+<li>社長が売り込まなくても申し込みが入る仕組み</li>
+</ul>
+<div class="gift">
+<p><span class="giftlabel">登録特典</span></p>
+<p><strong>「1億円の柱を描くワークシート」</strong></p>
+<p>第6章の5つの段階を、あなたの会社に当てはめて書き込めるシートです。</p>
+</div>
+<p><a href="LPのURL" class="btn">LINEで無料講座を受け取る →</a></p>
+<p><span
+class="ctafree">登録は無料です。いつでも解除できます。</span></p>
+<p><span
+class="ctanote">講座を見たからといって、何かを決める必要はありません。まずは、あなたの会社のもうひとつの柱を確かめに来てください。</span></p>
 </div>
 <h1 id="著者紹介">著者紹介</h1>
 <p><img src="img/author.jpg" class="author"

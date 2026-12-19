@@ -110,3 +110,24 @@ div.proof li { padding: .8em 0 .7em; }
 
 /* 著者写真 */
 img.author { display: block; width: 38%; max-width: 240px; margin: .5em auto 1.2em; }
+
+/* 最後のCTA（唯一の申し込み導線） */
+div.cta.final { margin: 2.6em 0 2.2em; padding: 2em 1.3em 1.6em; background-color: #13213B; border: none; border-top: 6px solid #C89B3C; color: #FFFFFF; text-align: center; }
+div.cta.final p { margin: .55em 0; color: #FFFFFF; }
+div.cta.final .ctalabel { background-color: #C89B3C; color: #FFFFFF; }
+div.cta.final strong { display: block; margin: .5em 0 .2em; font-size: 1.45em; line-height: 1.5; color: #FFFFFF; }
+.ctahead { display: block; margin-top: 1.4em; color: #C89B3C; font-size: .9em; font-weight: bold; letter-spacing: .12em; }
+div.cta.final ul { margin: .6em 0 1.4em; padding: 0; list-style: none; text-align: left; }
+div.cta.final li { margin: 0; padding: .7em .2em .7em 1.9em; border-left: none; border-bottom: 1px solid rgba(255,255,255,.18); color: #FFFFFF; font-size: .95em; line-height: 1.6; position: relative; }
+div.cta.final li:before { content: "✓"; position: absolute; left: .3em; top: .7em; color: #C89B3C; font-weight: bold; }
+div.gift { margin: 1.2em 0 1.6em; padding: 1.2em 1em 1em; background-color: #FBF7EE; border: 2px dashed #C89B3C; color: #13213B; }
+div.gift p { color: #13213B !important; margin: .35em 0; font-size: .92em; line-height: 1.7; }
+div.gift strong { color: #13213B !important; font-size: 1.12em !important; margin: .3em 0 !important; }
+.giftlabel { display: inline-block; padding: .15em 1em; background-color: #B3261E; color: #FFFFFF; font-size: .8em; font-weight: bold; letter-spacing: .12em; }
+div.cta.final a.btn { display: block; margin: .4em 0 .2em; padding: 1em .8em; background-color: #B3261E; color: #FFFFFF; font-size: 1.15em; font-weight: bold; letter-spacing: .04em; border-radius: 6px; border-bottom: 4px solid rgba(0,0,0,.28); text-decoration: none; }
+.ctafree { display: block; font-size: .85em; color: #E9E4D8; }
+div.cta.final .ctanote { display: block; margin-top: .9em; font-size: .85em; color: #C9C6BE; line-height: 1.7; }
+
+/* 最後の案内へ読み進めてもらう一文 */
+div.readon { margin: 2.4em 0 1em; padding: .9em 1em; border-top: 1px solid #C89B3C; border-bottom: 1px solid #C89B3C; font-size: .88em; line-height: 1.8; color: #555555; text-align: center; }
+div.readon p { margin: 0; }
