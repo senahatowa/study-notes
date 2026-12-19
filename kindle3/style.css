@@ -95,3 +95,17 @@ div.ln { height: 2em; margin: 0 0 1em; border-bottom: 1px dotted #999999; }
 div.ln p { margin: 0; }
 div.script { margin: 1.2em 0 2em; padding: 1.1em 1.2em .6em; background-color: #F7F4EC; border-left: 5px solid #A8873A; }
 div.script p { margin: 0 0 .8em; }
+
+/* 著者写真 */
+img.author { display: block; width: 38%; max-width: 240px; margin: .5em auto 1.2em; }
+
+/* 5つの段階 */
+div.road { margin: 2em 0; padding: 1.3em 1.3em .6em; border: 2px solid #A8873A; background-color: #FFFFFF; }
+div.road p { margin: 0 0 .9em; }
+div.road .al { background-color: #1F2A24; color: #FFFFFF; }
+div.road ul { margin: 0; padding: 0; list-style: none; }
+div.road li { margin: 0; padding: .75em 0 .7em; border-top: 1px solid #E2DED5; }
+.rn { display: inline-block; padding: .1em .7em; margin-right: .6em; background-color: #A8873A; color: #FFFFFF; font-size: .8em; font-weight: bold; letter-spacing: .08em; }
+.rt { font-weight: bold; color: #1F2A24; }
+.rd { display: block; margin-top: .3em; font-size: .9em; line-height: 1.7; color: #555555; }
+div.road li:last-child .rn { background-color: #1F2A24; }

@@ -45,6 +45,17 @@ svg text{font-family:NS}
 .cmp .h .bd{margin-top:14px;font-size:24px;font-weight:900;color:#fff;padding:6px 22px;border-radius:999px}
 .cmp .rl{background:var(--soft);color:var(--mut);font-size:23px;justify-content:center;text-align:center}
 .cmp .a{background:#FAFAF8;color:#6B7180}.cmp .b{background:var(--rl);color:var(--n)}
+/* 7 stair */
+.stair{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;align-items:end;height:560px}
+.stair .col{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-end;height:100%}
+.stair .sp{border-radius:16px 16px 6px 6px;padding:26px 12px 0;text-align:center;background:var(--soft)}
+.stair .col:nth-child(2) .sp{background:#EFE7D6}.stair .col:nth-child(3) .sp{background:var(--gl)}.stair .col:nth-child(4) .sp{background:#D9BF86}
+.stair .sl{font-weight:700;font-size:20px;color:var(--g);letter-spacing:.14em}
+.stair .col:nth-child(4) .sl{color:#fff}
+.stair .sc{font-family:SR;font-weight:900;font-size:60px;line-height:1.1;color:var(--n)}
+.stair .sx{font-weight:900;font-size:24px;line-height:1.45;margin-top:10px;color:var(--n)}
+.stair .sp.top{background:var(--n)}.stair .sp.top .sc,.stair .sp.top .sx{color:#fff}.stair .sp.top .sl{color:#E2B85E}
+.stair .flag{align-self:center;margin-bottom:16px;padding:8px 20px;border-radius:999px;background:var(--r);color:#fff;font-weight:900;font-size:24px;letter-spacing:.04em}
 /* 7 steps */
 .steps{display:grid;grid-template-columns:1fr 40px 1fr 40px 1fr;align-items:stretch}
 .st{border-radius:18px;padding:30px 26px;text-align:center;background:var(--soft)}
@@ -151,17 +162,15 @@ svg text{font-family:NS}
 </svg></section>
 
 <!-- 7 steps -->
-<section class="fig" id="f7"><div class="hd"><span class="no">図7</span><span class="tt">100万円の講座は、3つの手順でつくれる</span></div>
-<div class="steps">
-<div class="st"><div class="sn">STEP</div><div class="sc">1</div><div class="sx">ゴールを<br>一言にする</div></div>
-<div class="ar"><svg width="26" height="40"><path d="M4 4 L22 20 L4 36" fill="none" stroke="#B8893A" stroke-width="4"/></svg></div>
-<div class="st"><div class="sn">STEP</div><div class="sc">2</div><div class="sx">教え方を<br>分解する</div></div>
-<div class="ar"><svg width="26" height="40"><path d="M4 4 L22 20 L4 36" fill="none" stroke="#B8893A" stroke-width="4"/></svg></div>
-<div class="st last"><div class="sn">STEP</div><div class="sc">3</div><div class="sx">3人から<br>始める</div></div>
+<section class="fig" id="f7"><div class="hd"><span class="no">図7</span><span class="tt">年商1億円の教室までの、5つの段階</span></div>
+<div class="stair">
+<div class="col"><div class="sp" style="height:250px"><div class="sl">段階</div><div class="sc">1</div><div class="sx">100万円の<br>講座が<br>できる</div></div></div>
+<div class="col"><div class="sp" style="height:300px"><div class="sl">段階</div><div class="sc">2</div><div class="sx">最初の1人が<br>申し込む</div></div></div>
+<div class="col"><div class="sp" style="height:350px"><div class="sl">段階</div><div class="sc">3</div><div class="sx">会ったことの<br>ない人が<br>申し込む</div></div></div>
+<div class="col"><div class="sp" style="height:400px"><div class="sl">段階</div><div class="sc">4</div><div class="sx">説明しなくても<br>申し込みが<br>入る</div></div></div>
+<div class="col"><div class="flag">年商1億円</div><div class="sp top" style="height:450px"><div class="sl">段階</div><div class="sc">5</div><div class="sx">1対1から、<br>クラスへ</div></div></div>
 </div>
-<div class="sub">売上300万円をつくるには</div>
-<div class="row a"><div class="rn">月謝1万円</div><div><div class="dots" id="p25"></div><div class="rs">生徒25人 × 12か月</div></div><div class="rv">300万円</div></div>
-<div class="row b"><div class="rn">講座100万円</div><div><div class="dots" id="p3"></div><div class="rs" style="color:#B3261E">受講生3人</div></div><div class="rv">300万円</div></div>
+<div class="cap">育った講師が増えるほど、<b>教室は大きくなっていく</b></div>
 </section>
 
 <!-- 8 formula -->
@@ -204,8 +213,6 @@ document.getElementById('gr').innerHTML=h}
 {const dot=(id,n,cols,r,col)=>{const s=document.getElementById(id);const W=440,pitch=W/cols;let h='';for(let i=0;i<n;i++){const cx=pitch*(i%cols)+pitch/2,cy=pitch*Math.floor(i/cols)+pitch/2;h+=`<circle cx="${cx}" cy="${cy}" r="${r}" fill="${col}"/>`}s.innerHTML=h;s.setAttribute('height',Math.ceil(n/cols)*pitch)};
 dot('d833',833,29,5.6,'#13213B');dot('d100',100,10,16,'#B3261E')}
 // 7 dots
-{document.getElementById('p25').innerHTML=Array(25).fill('<i style="width:16px;height:16px;background:#9AA0AC"></i>').join('');
-document.getElementById('p3').innerHTML=Array(3).fill('<i style="width:44px;height:44px;background:#B3261E"></i>').join('')}
 // 9
 {const L=['自分の教え方を、最短3日で<br>100万円の講座にまとめる方法','一度も会ったことのない人が、<br>100万円の講座に申し込む流れ','1人あたり1,000円以下で、<br>本気で学びたい人を集める方法','先生が売り込まなくても<br>申し込みが入る仕組み'];
 const lock='<svg width="54" height="62" viewBox="0 0 54 62"><rect x="4" y="26" width="46" height="34" rx="7" fill="#13213B"/><path d="M14 26 V18 a13 13 0 0 1 26 0 V26" fill="none" stroke="#13213B" stroke-width="6"/><circle cx="27" cy="42" r="5" fill="#B8893A"/></svg>';

@@ -109,7 +109,7 @@ body{margin:0;background:#888}
 <div id="secs"></div></section>
 
 <script>
-{const P=[['現役','知恵を言葉にする','判断基準を書き出し、<br>講座の形にする',90,40],['移行期','監修に回る','講師を育て、<br>中身の監修だけを担う',45,75],['引退後','名前を貸す','名前と監修だけで、<br>事業が続いていく',12,100]];
+{const P=[['現役','知恵を言葉にする','判断基準を書き出し、<br>講座の形にする',90,40],['移行期','中身に目を通す','講師を育て、<br>教える中身だけを見る',45,75],['引退後','名前を出す','あなたの名前で、<br>事業が続いていく',12,100]];
 document.getElementById('tl').innerHTML=P.map(([n,h,p,a,b],i)=>`<div class="ph"><div class="pn">PHASE ${i+1}｜${n}</div><h3>${h}</h3><p>${p}</p>
 <div class="bar"><div class="lb">社長の時間</div><div class="tr"><div class="fl" style="width:${a}%;background:#9AA19C"></div></div></div>
 <div class="bar"><div class="lb">教育事業の売上</div><div class="tr"><div class="fl" style="width:${b}%;background:#A3241B"></div></div></div></div>`).join('')}
