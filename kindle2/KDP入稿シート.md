@@ -33,7 +33,7 @@ Shacho no Atama no Naka niwa, Mada Utteinai Ichiokuen ga Aru
 **サブタイトルのフリガナ**
 ホンギョウハソノママニ。ケイエイノチケンヲキャクタンカヒャクマンエンノジギョウニスル
 
-**著者**　瀬名波 永遠
+**著者**　セナハ トワ
 **著者のフリガナ**　セナハ トワ
 **著者のローマ字**　Towa Senaha
 

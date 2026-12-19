@@ -36,7 +36,7 @@ Sotsugyosei ga Ooi Kyoshitsu hodo, Ichiokuen ni Chikai
 
 **シリーズ**　なし　　**版**　空欄
 
-**著者**　瀬名波 永遠
+**著者**　セナハ トワ
 **著者のフリガナ**　セナハ トワ
 **著者のローマ字**　Towa Senaha
 
