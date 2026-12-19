@@ -6,6 +6,13 @@
 <title>読者限定 無料オンライン講座｜卒業生が多い教室ほど、1億円に近い</title>
 <meta name="description" content="Kindle『卒業生が多い教室ほど、1億円に近い』の読者限定。本に書かなかった4つをお話しする無料オンライン講座と、登録特典のワークシート。">
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#14214a">
+<!-- 公開時：og:image と og:url は公開先のURLから始まる絶対パスに書き換える -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="読者限定 無料オンライン講座｜卒業生が多い教室ほど、1億円に近い">
+<meta property="og:description" content="本に書かなかった4つを、事例と実際の画面でお話しします。登録特典：3年後の教室を描くワークシート">
+<meta property="og:image" content="img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@700;900&family=Noto+Sans+JP:wght@500;700;900&display=swap" rel="stylesheet">
@@ -302,6 +309,31 @@ h1 .big{font-size:1.18em}
 .last-say>span{display:inline-block}
 .calm{margin-top:18px;font-size:14px;line-height:1.8;color:#c9cfdf;text-align:center}
 .calm>span{display:inline-block}
+/* 本のおさらい */
+.recap .card b{font-size:clamp(44px,13vw,62px)}
+.recap .card small{font-size:12px}
+.recap .eq{margin-top:12px}
+.recap .eq span{display:block}
+.vs3{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:stretch}
+/* 明るい帯に置く特典 */
+.light .gift-tx{color:var(--ink)}
+.light .gift-tx b{color:var(--gold-t)}
+.light .sheet{box-shadow:0 18px 36px rgba(20,33,74,.16);border:1px solid var(--line)}
+/* 第4章の3人 */
+.three{margin-top:22px;background:rgba(217,178,96,.1);border:1px solid var(--gold);border-radius:14px;padding:16px;text-align:center;color:var(--ivory)}
+.three p{font-size:12.5px;font-weight:700;color:var(--gold-l)}
+.three b{display:block;font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(16.5px,4.6vw,20px);line-height:1.6;margin-top:4px}
+.three b>span{display:inline-block}
+.why-not{margin-top:14px;font-size:12.5px;color:#aab3cc;text-align:center}
+.why-not>span{display:inline-block}
+.light .prof{color:var(--ink)}
+.from{font-size:clamp(15px,4.2vw,17px);font-weight:700;color:#c9cfdf;text-align:center;margin-bottom:10px}
+.from>span{display:inline-block}
+/* 海外の事例（出典確認後に表示） */
+.ovs{margin-top:34px;padding-top:26px;border-top:1px solid rgba(217,178,96,.3)}
+.ovs h3{font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(19px,5.4vw,24px);text-align:center;line-height:1.5;margin-bottom:16px}
+.ovs q span{display:inline-block}
+.ovs .src{font-size:11px;color:#8e97b3;margin-top:12px;line-height:1.6}
 </style>
 </head>
 <body>
@@ -321,26 +353,42 @@ h1 .big{font-size:1.18em}
   </div>
 </header>
 
+<!-- ===== 本のおさらい ===== -->
+<section class="band light recap">
+  <div class="w">
+    <div class="lbl"><span>本のおさらい</span></div>
+    <h2>年商1億円までに<br><span class="gd">必要な人数</span></h2>
+    <div class="vs3">
+      <div class="card"><small>月謝1万円なら</small><b>833<i>人</i></b><p>毎年、集め続ける</p></div>
+      <div class="arrow">→</div>
+      <div class="card win"><small>客単価100万円なら</small><b>100<i>人</i></b><p>1人に深く関わる</p></div>
+    </div>
+    <p class="eq"><span>1億円 ÷ 12万円（月謝1万円×12か月）＝ 約833人</span><span>1億円 ÷ 100万円 ＝ 100人</span></p>
+    <p class="res"><span>しかも最初の受講生は、</span><span><u>あなたの教室の卒業生の中</u>に、</span><span>もういるかもしれません。</span></p>
+  </div>
+</section>
+
 <!-- ===== 書かなかった4つ ===== -->
-<section class="band light">
+<section class="band dark">
   <div class="w">
     <div class="lbl"><span>講座で受け取れるもの</span></div>
     <h2>本に書かなかった<br><span class="gd">4つ</span></h2>
-    <div class="items lt">
+    <div class="items">
       <div class="item"><div class="no">1</div><div class="tx"><h3><span>自分の教え方を、最短3日で</span><span>100万円の講座にまとめる方法</span></h3><span class="tag">第5章「段階1」の型</span></div></div>
       <div class="item"><div class="no">2</div><div class="tx"><h3><span>会ったことのない人から、</span><span>100万円の申し込みが入る流れ</span></h3><span class="tag">教室の外の「教える側になりたい人」と出会う</span></div></div>
       <div class="item"><div class="no">3</div><div class="tx"><h3><span>1人あたり1,000円以下で、</span><span>本気で学びたい人を集める方法</span></h3><span class="tag">チラシや高額な広告に頼らない</span></div></div>
       <div class="item"><div class="no">4</div><div class="tx"><h3><span>先生が売り込まなくても</span><span>申し込みが入る仕組み</span></h3><span class="tag">先生は、教えることに集中できる</span></div></div>
     </div>
-    <p class="res"><span>手順や数字は時期によって変わるため、</span><span>本ではなく、<u>最新の形を直接</u>お伝えしています。</span></p>
+    <div class="three"><p>第4章で、3人の顔を思い浮かべましたか？</p><b><span>講座では、その3人に</span><span>どう声をかければいいのかまで</span><span>確かめられます。</span></b></div>
+    <p class="why-not"><span>手順や数字は時期によって変わるため、</span><span>本ではなく、最新の形を直接お伝えしています。</span></p>
   </div>
 </section>
 
 <!-- ===== 登録特典 ===== -->
-<section class="band dark">
+<section class="band light">
   <div class="w">
     <div class="lbl"><span>LINE登録特典</span></div>
-    <h2>3年後の教室を描く<br><span class="g">ワークシート</span></h2>
+    <h2>3年後の教室を描く<br><span class="gd">ワークシート</span></h2>
     <div class="sheet">
       <h3>3年後の教室を描くワークシート</h3>
       <p class="sb">第5章の5つの段階を、あなたの教室に当てはめて書き込む</p>
@@ -355,23 +403,36 @@ h1 .big{font-size:1.18em}
 </section>
 
 <!-- ===== お客様の声 ===== -->
-<section class="band light">
+<section class="band dark">
   <div class="w">
     <div class="lbl"><span>お客様の声</span></div>
-    <h2>この仕組みに触れた<br><span class="gd">経営者・講師の声</span></h2>
-    <div class="voices lt">
+    <h2>この仕組みに触れた<br><span class="g">経営者・講師の声</span></h2>
+    <div class="voices">
       <div class="voice"><q>頭のネジが外れてしまいました。</q><img src="img/voice_niisato.jpg" alt=""><small>スピリチュアルカウンセラー講師<br>新里美菜子 様</small></div>
       <div class="voice"><q>今までの概念がぶっ壊されました。</q><img src="img/voice_nomoto.jpg" alt=""><small>某証券会社トップセールスマン<br>野元慶 様</small></div>
       <div class="voice"><q>衝撃と希望のオンパレードでした。</q><img src="img/voice_tan.jpg" alt=""><small>役員向け自己理解コーチ<br>丹七美 様</small></div>
       <div class="voice"><q>1人では絶対辿り着けない仕組みでした。</q><img src="img/voice_monma.jpg" alt=""><small>1日2組限定サロン経営<br>門馬百里 様</small></div>
       <div class="voice"><q>WEBマーケ挫折組におすすめです。</q><img src="img/voice_arakaki.jpg" alt=""><small>プログラミング会社経営<br>新垣誠 様</small></div>
     </div>
-    <p class="vnote dk">※個人の感想です。成果を保証するものではありません。</p>
+    <p class="vnote">※個人の感想です。成果を保証するものではありません。</p>
+    <!-- 海外の事例：出典を確認できたら SHOW_OVERSEAS を true にし、.src に出典を書く -->
+    <div class="ovs" id="overseas" hidden>
+      <h3>海外の起業家の声</h3>
+      <div class="voices">
+        <div class="voice"><q>この仕組みで売上30倍になりました。</q><img src="img/ov_shelton.jpg" alt=""><small>フォロワー1800万人コーチ<br>Trent Shelton</small></div>
+        <div class="voice"><q>2万人のコミュニティを構築できました。</q><img src="img/ov_morby.jpg" alt=""><small>不動産700億円 不動産投資家<br>Pace Morby</small></div>
+        <div class="voice"><q><span>100万人の女性の</span><span>人生を変えられました。</span></q><img src="img/ov_poulin.jpg" alt=""><small>年間30億円コーチ<br>Kaelin Poulin</small></div>
+        <div class="voice"><q><span>6年間フツーの稼ぎ、</span><span>5ヶ月で億超えしました。</span></q><img src="img/ov_henry.jpg" alt=""><small>総売上15億円 マーケター<br>Dan Henry</small></div>
+        <div class="voice"><q><span>今までの稼ぎを、</span><span>たった1日で上回りました。</span></q><img src="img/ov_wilder.jpg" alt=""><small>1日1億円を2度達成 講演家<br>Eileen Wilder</small></div>
+        <div class="voice"><q><span>広告費も維持費も削減して</span><span>売上が伸びました。</span></q><img src="img/ov_fikaris.jpg" alt=""><small>1年以内に1.5億円 家具専門家<br>Yanni Fikaris</small></div>
+      </div>
+      <p class="src" id="ov-src">出典：（確認後に記入）</p>
+    </div>
   </div>
 </section>
 
 <!-- ===== 講師 ===== -->
-<section class="band dark">
+<section class="band light">
   <div class="w">
     <div class="lbl"><span>講師・著者</span></div>
     <div class="prof">
@@ -394,6 +455,7 @@ h1 .big{font-size:1.18em}
 <section class="band deep last">
   <div class="w">
     <div class="lbl"><span>最後に</span></div>
+    <p class="from"><span>送り出すだけの教室から、</span><span>講師が育っていく教室へ。</span></p>
     <p class="last-say"><span>次の桁は、</span><span>もう<span class="g">あなたの教室の中</span>にあります。</span></p>
     <p class="calm"><span>講座を見たからといって、何かを決める必要はありません。</span><span>まずは、あなたの教室の次の姿を</span><span>確かめに来てください。</span></p>
     <a class="cta in line js-cta" href="#"><b>LINEで無料講座を受け取る</b></a>
@@ -411,11 +473,14 @@ h1 .big{font-size:1.18em}
 const LINE_URL = '#';       // LINE友だち追加URL（例：https://lin.ee/xxxxxxx）
 const PRIVACY_URL = '#';
 const TOKUSHO_URL = '#';
+const SHOW_OVERSEAS = false;  // 海外の声：出典を確認できたら true
+const OVERSEAS_SRC = '';      // 例：'出典：〇〇（URL）'
 /* ========================================== */
 document.querySelectorAll('.js-cta').forEach(a => {
   a.href = LINE_URL;
   a.addEventListener('click', () => { if (window.fbq) fbq('track', 'Lead', { content_name: 'kindle1' }); });
 });
+if (SHOW_OVERSEAS && OVERSEAS_SRC) { const o = document.getElementById('overseas'); o.hidden = false; document.getElementById('ov-src').textContent = OVERSEAS_SRC; }
 document.getElementById('privacy').href = PRIVACY_URL;
 document.getElementById('tokusho').href = TOKUSHO_URL;
 }
