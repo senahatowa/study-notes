@@ -6,9 +6,8 @@
 <title>求人を出さない教室ほど、講師が増える｜1億円サブスク 無料オンライン講座</title>
 <meta name="description" content="求人を出しても人が来ない、年商8桁の習い事教室の経営者へ。人を雇わずに伸ばす『1億円サブスク』の無料オンライン講座。">
 <meta name="robots" content="noindex">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@700;900&family=Noto+Sans+JP:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/serif-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/sans-700.woff2" as="font" type="font/woff2" crossorigin>
 <!-- Meta Pixel：IDを入れたら下のコメントを外す
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
@@ -16,10 +15,15 @@ fbq('init','PIXEL_ID'); fbq('track','PageView');
 </script>
 -->
 <style>
+@font-face{font-family:"LP Sans";src:url(fonts/sans-500.woff2) format("woff2");font-weight:100 500;font-display:block}
+@font-face{font-family:"LP Sans";src:url(fonts/sans-700.woff2) format("woff2");font-weight:600 700;font-display:block}
+@font-face{font-family:"LP Sans";src:url(fonts/sans-900.woff2) format("woff2");font-weight:800 900;font-display:block}
+@font-face{font-family:"LP Serif";src:url(fonts/serif-700.woff2) format("woff2");font-weight:100 700;font-display:block}
+@font-face{font-family:"LP Serif";src:url(fonts/serif-900.woff2) format("woff2");font-weight:800 900;font-display:block}
 :root{--navy:#14214a;--navy2:#1d2d5c;--deep:#08122b;--ivory:#f7f2e6;--paper:#fffdf8;--ink:#1a2240;--sub:#5b6382;
       --gold:#d9b260;--gold-l:#f3dc95;--gold-d:#a97c2c;--gold-t:#b98a35;--mute:#aab3cc;--line:#e6dfcd}
 *{margin:0;padding:0;box-sizing:border-box;min-width:0}
-body{font-family:"Noto Sans JP",sans-serif;font-feature-settings:"palt";line-height:1.8;color:var(--ink);background:var(--deep);
+body{font-family:"LP Sans","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;font-feature-settings:"palt";line-height:1.8;color:var(--ink);background:var(--deep);
      padding-bottom:92px;overflow-x:clip}
 .w{max-width:560px;margin:0 auto;padding:0 20px}
 .c{text-align:center}
@@ -43,7 +47,7 @@ u{text-decoration:none;background:linear-gradient(transparent 62%,rgba(217,178,9
 .lbl::before,.lbl::after{content:"";width:34px;height:1px;background:currentColor;opacity:.6}
 .dark .lbl,.deep .lbl{color:var(--gold)}
 .light .lbl{color:var(--gold-t)}
-h2{font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(25px,7vw,34px);line-height:1.45;text-align:center;margin-bottom:28px}
+h2{font-family:"LP Serif","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:900;font-size:clamp(25px,7vw,34px);line-height:1.45;text-align:center;margin-bottom:28px}
 
 /* ===== 上部帯・FV ===== */
 .gate{background:linear-gradient(180deg,#f3dc95,#d4a94f);color:#2a1d05;font-weight:900;font-size:clamp(14px,3.9vw,17px);
@@ -51,8 +55,8 @@ h2{font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(25px,7vw,34
 .gate u{background:linear-gradient(transparent 60%,rgba(255,255,255,.6) 60%)}
 .fv{padding:14px 0 64px;background:radial-gradient(ellipse 90% 45% at 50% 30%,rgba(70,95,160,.32),transparent 70%),linear-gradient(180deg,var(--navy2),var(--navy))}
 .fv .note{font-size:11px;color:var(--mute);text-align:right;margin-bottom:12px}
-.quote{font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(17px,4.8vw,21px);color:#e6e2d8}
-h1{font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(38px,11vw,62px);line-height:1.28;margin:8px 0 14px;
+.quote{font-family:"LP Serif","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:900;font-size:clamp(17px,4.8vw,21px);color:#e6e2d8}
+h1{font-family:"LP Serif","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:900;font-size:clamp(38px,11vw,62px);line-height:1.28;margin:8px 0 14px;
    color:var(--ivory);text-shadow:0 6px 22px rgba(0,0,0,.35)}
 h1>span{display:block}
 h1 .big{font-size:1.18em}
@@ -65,7 +69,7 @@ h1 .big{font-size:1.18em}
 .offer b{color:var(--gold-l)}
 .offer>span{display:inline-block}
 /* 明るい版（final2・final3：生成り＋赤の取り消し線） */
-.strike{display:none;font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(30px,8.6vw,46px);line-height:1.35;margin-top:2px;color:#2b2b2b}
+.strike{display:none;font-family:"LP Serif","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:900;font-size:clamp(30px,8.6vw,46px);line-height:1.35;margin-top:2px;color:#2b2b2b}
 .strike s{text-decoration:none;background:linear-gradient(transparent 52%,#c8392f 52%,#c8392f 60%,transparent 60%)}
 .fv.is-light{background:#fffdf8;color:var(--ink);--tip:#fffdf8}
 .is-light .strike{display:block}
@@ -85,7 +89,7 @@ h1 .big{font-size:1.18em}
 .vs{display:grid;grid-template-columns:1fr auto 1fr;align-items:stretch;gap:8px}
 .card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px 8px 16px;text-align:center;box-shadow:0 10px 24px rgba(20,33,74,.07)}
 .card small{display:block;font-size:12.5px;font-weight:700;color:var(--sub);line-height:1.5}
-.card b{display:block;font-family:"Noto Serif JP",serif;font-size:clamp(40px,12vw,58px);line-height:1.2;color:var(--navy)}
+.card b{display:block;font-family:"LP Serif","Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(40px,12vw,58px);line-height:1.2;color:var(--navy)}
 .card b i{font-style:normal;font-size:.38em;margin-left:2px}
 .card p{font-size:12px;color:var(--sub)}
 .card.win{background:var(--navy);border-color:var(--navy);color:var(--ivory)}
@@ -134,13 +138,13 @@ h1 .big{font-size:1.18em}
 /* ===== あの質問 ===== */
 .ask{display:grid;gap:14px;margin-bottom:6px}
 .bub{position:relative;justify-self:start;max-width:88%;background:var(--paper);border:1px solid var(--line);border-radius:18px 18px 18px 4px;
-     padding:12px 16px;font-family:"Noto Serif JP",serif;font-weight:700;font-size:clamp(15.5px,4.3vw,18px);line-height:1.6;box-shadow:0 8px 18px rgba(20,33,74,.06)}
+     padding:12px 16px;font-family:"LP Serif","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:700;font-size:clamp(15.5px,4.3vw,18px);line-height:1.6;box-shadow:0 8px 18px rgba(20,33,74,.06)}
 .bub.r{justify-self:end;border-radius:18px 18px 4px 18px}
 /* ===== よそで払われる ===== */
 .flow{list-style:none;display:grid;gap:22px;counter-reset:f}
 .flow li{position:relative;counter-increment:f;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:14px 16px 14px 62px}
 .flow li::before{content:counter(f);position:absolute;left:16px;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:50%;
-     display:grid;place-items:center;background:rgba(217,178,96,.18);color:var(--gold-l);font-family:"Noto Serif JP",serif;font-weight:900}
+     display:grid;place-items:center;background:rgba(217,178,96,.18);color:var(--gold-l);font-family:"LP Serif","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:900}
 .flow li:not(:last-child)::after{content:"";position:absolute;left:50%;bottom:-17px;transform:translateX(-50%);border:7px solid transparent;border-top:9px solid var(--gold)}
 .flow b{display:block;font-size:12.5px;color:#aab3cc;font-weight:700}
 .flow span{display:block;font-weight:900;font-size:clamp(15.5px,4.3vw,18px);line-height:1.5}
@@ -152,29 +156,29 @@ h1 .big{font-size:1.18em}
 .items{display:grid;gap:12px;counter-reset:n}
 .item{display:grid;grid-template-columns:56px 1fr;border-radius:14px;overflow:hidden;background:rgba(255,255,255,.05);border:1px solid rgba(217,178,96,.4)}
 .item .no{display:grid;place-items:center;background:linear-gradient(180deg,#f3dc95,#c99a3f);color:#2a1d05;
-          font-family:"Noto Serif JP",serif;font-weight:900;font-size:30px}
+          font-family:"LP Serif","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:900;font-size:30px}
 .item .tx{padding:14px 14px 12px}
 .item h3{font-size:clamp(15.5px,4.3vw,18px);font-weight:900;line-height:1.5;color:#fff}
 .item h3 span{white-space:nowrap}
 .item .tag{display:inline-block;margin-top:8px;font-size:12px;font-weight:700;color:var(--gold-l);background:rgba(217,178,96,.14);border-radius:4px;padding:2px 8px}
 .ticket{position:relative;margin-top:30px;border:2px dashed var(--gold);border-radius:16px;padding:22px 16px 20px;text-align:center}
 .ticket p{font-weight:700;font-size:clamp(14.5px,4vw,16px);color:#dfe3ee}
-.ticket strong{display:block;font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(46px,13vw,66px);line-height:1.3}
+.ticket strong{display:block;font-family:"LP Serif","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:900;font-size:clamp(46px,13vw,66px);line-height:1.3}
 .ticket strong small{font-size:.48em;color:var(--ivory)}
 
 /* ===== 講師 ===== */
 .prof{background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 10px 24px rgba(20,33,74,.07)}
 .prof .hd{display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:center;padding:20px 20px 16px;border-bottom:1px solid var(--line)}
 .prof .mono{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:var(--gold-l);
-            font-family:"Noto Serif JP",serif;font-weight:900;font-size:26px}
+            font-family:"LP Serif","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:900;font-size:26px}
 .prof .role{font-size:12.5px;font-weight:700;color:var(--gold-t)}
-.prof .nm{font-family:"Noto Serif JP",serif;font-weight:900;font-size:23px;line-height:1.3}
-.prof .nm small{font-family:"Noto Sans JP";font-size:12px;font-weight:500;color:var(--sub);margin-left:6px}
+.prof .nm{font-family:"LP Serif","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:900;font-size:23px;line-height:1.3}
+.prof .nm small{font-family:"LP Sans","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;font-size:12px;font-weight:500;color:var(--sub);margin-left:6px}
 .prof .say{position:relative;margin:18px 20px 0;background:var(--ivory);border-radius:12px;padding:16px;font-size:clamp(14.5px,4vw,16px);line-height:1.9}
 .prof .say::before{content:"";position:absolute;top:-10px;left:26px;border:10px solid transparent;border-top:0;border-bottom-color:var(--ivory)}
 .prof .rec{margin:16px 20px 20px;background:var(--navy);color:var(--ivory);border-radius:12px;padding:14px;text-align:center}
 .prof .rec small{display:block;font-size:12px;color:#c9cfdf}
-.prof .rec b{font-family:"Noto Serif JP",serif;font-size:clamp(26px,7.5vw,32px);line-height:1.35}
+.prof .rec b{font-family:"LP Serif","Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(26px,7.5vw,32px);line-height:1.35}
 
 /* ===== 分かれ道 ===== */
 .fork{display:grid;gap:12px}
@@ -210,7 +214,7 @@ h1 .big{font-size:1.18em}
 .fv2{background:var(--ivory);color:var(--ink);padding:18px 0 46px;position:relative;--tip:var(--ivory)}
 .fv2 .note{font-size:11px;color:#8a8f9f;text-align:right;margin-bottom:6px}
 .fv2 .who{font-size:13px;font-weight:900;color:var(--gold-t);letter-spacing:.04em}
-.pain{font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(38px,11vw,60px);line-height:1.25;margin:8px 0 10px}
+.pain{font-family:"LP Serif","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:900;font-size:clamp(38px,11vw,60px);line-height:1.25;margin:8px 0 10px}
 .pain>span{display:block}
 .pain em{font-style:normal;color:#c8392f}
 .loss{font-weight:900;font-size:clamp(14.5px,4.1vw,18px);color:#c8392f}
@@ -218,24 +222,24 @@ h1 .big{font-size:1.18em}
 .fv3 h1{margin-top:0}
 .neg span::after{content:"なし"}
 .offer2{margin:22px auto 0;max-width:460px;font-size:clamp(14px,3.9vw,16px);font-weight:700;line-height:1.7;color:#e9ecf4}
-.offer2 strong{display:block;font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(30px,8.6vw,42px);line-height:1.3;margin-top:2px}
+.offer2 strong{display:block;font-family:"LP Serif","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:900;font-size:clamp(30px,8.6vw,42px);line-height:1.3;margin-top:2px}
 .offer2>span{display:inline-block}
 /* 仕組み */
 .why3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px}
 .why3 div{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 6px 14px;text-align:center}
-.why3 b{display:block;font-family:"Noto Serif JP",serif;font-size:clamp(17px,4.8vw,21px);line-height:1.35;color:var(--navy)}
+.why3 b{display:block;font-family:"LP Serif","Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(17px,4.8vw,21px);line-height:1.35;color:var(--navy)}
 .why3 i{display:inline-block;font-style:normal;font-weight:900;font-size:12.5px;color:#fff;background:#c8392f;border-radius:4px;padding:1px 8px;margin-top:8px}
 .why3 small{display:block;font-size:11.5px;color:var(--sub);line-height:1.5;margin-top:8px}
 .shift{margin-top:22px;background:var(--navy);color:var(--ivory);border-radius:16px;padding:18px 16px;text-align:center}
 .shift p{font-size:13px;color:#c9cfdf;font-weight:700}
-.shift b{display:block;font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(19px,5.4vw,24px);line-height:1.5;margin-top:4px}
+.shift b{display:block;font-family:"LP Serif","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:900;font-size:clamp(19px,5.4vw,24px);line-height:1.5;margin-top:4px}
 .shift>b>span{display:inline-block}
 /* お客様の声 */
 .voices{display:grid;gap:12px}
 .voice{display:grid;grid-template-columns:44px 1fr;gap:4px 12px;align-items:center;background:rgba(255,255,255,.05);border:1px solid rgba(217,178,96,.35);border-radius:14px;padding:14px 16px}
 .voice q{grid-column:1/-1;margin-bottom:8px}
 .voice img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid rgba(243,220,149,.7)}
-.voice q{display:block;font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(15.5px,4.3vw,18px);line-height:1.5;color:#fff;quotes:"「" "」"}
+.voice q{display:block;font-family:"LP Serif","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:900;font-size:clamp(15.5px,4.3vw,18px);line-height:1.5;color:#fff;quotes:"「" "」"}
 .voice small{display:block;font-size:12px;color:#c9cfdf;line-height:1.5}
 .vnote{font-size:11px;color:#8e97b3;margin-top:14px;line-height:1.6}
 /* 明るい帯に置く「4つ」「無料でどうぞ」 */
