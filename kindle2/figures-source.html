@@ -61,7 +61,7 @@ svg text{font-family:NS}
 .hubm .hg{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px;position:relative}.hubm .hg div{border:2px solid #E5E2DC;border-radius:18px;padding:22px 18px;text-align:center}.hubm .hg b{display:block;font-size:32px;font-weight:900;margin-bottom:8px}.hubm .hg span{font-size:24px;font-weight:700;color:#8C6F2C;line-height:1.5}</style></head><body>
 
 <section class="fig" id="f1"><div class="hd"><span class="no">図1</span><span class="tt">本業は、売上と一緒に重くなる</span></div>
-<svg width="540" height="580" viewBox="0 0 540 580" id="s1" style="overflow:visible"></svg>
+<svg width="588" height="500" viewBox="0 0 540 500" id="s1" style="overflow:visible"></svg>
 <div class="note">※構造を示すイメージです</div>
 <div class="cap">その横に、<b>利益の厚いもうひとつの柱</b>を立てられるとしたら</div></section>
 
@@ -118,7 +118,7 @@ svg text{font-family:NS}
 
 <script>
 {// fig1 mobile
-const s=document.getElementById('s1');const base=520,unit=100;let h='';
+const s=document.getElementById('s1');const base=450,unit=85;let h='';
 h+=`<defs><linearGradient id="gg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9B866"/><stop offset="1" stop-color="#A8873A"/></linearGradient><filter id="gl" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="12"/></filter></defs>`;
 h+=`<rect x="0" y="4" width="24" height="24" rx="4" fill="#B3B0AA"/><text x="34" y="25" font-size="23" font-weight="700" fill="#45454B">人件費・家賃・広告費などのコスト</text><rect x="0" y="44" width="24" height="24" rx="4" fill="#A8873A"/><text x="34" y="65" font-size="23" font-weight="900" fill="#8E1B1B">利益</text>`;
 const cost=[['#D6D3CC',.34],['#B3B0AA',.30],['#8E8C87',.14],['#6E6D69',.12]];
@@ -145,17 +145,40 @@ document.getElementById('hub').innerHTML=H.map(([x,y,t,d])=>`<rect x="${x-150}" 
 {const L=['社長の知見を、最短3日で<br>100万円の講座にまとめる方法','一度も会ったことのない人が、<br>100万円の講座に申し込む流れ','1人あたり1,000円以下で、<br>本気で学びたい人を集める方法','社長が売り込まなくても<br>申し込みが入る仕組み'];
 const lock='<svg width="54" height="62" viewBox="0 0 54 62"><rect x="4" y="26" width="46" height="34" rx="7" fill="#1C1C1E"/><path d="M14 26 V18 a13 13 0 0 1 26 0 V26" fill="none" stroke="#1C1C1E" stroke-width="6"/><circle cx="27" cy="42" r="5" fill="#A8873A"/></svg>';
 document.getElementById('secs').innerHTML=L.map((t,i)=>`<div class="sec"><div class="sn">${i+1}</div><div class="sx">${t}</div><div>${lock}</div></div>`).join('')}
-</script><style>.fig{width:600px!important;padding:36px 30px 40px!important}
-.fig [style*="grid-template-columns"], .fig .c3,.fig .c4,.fig .bs,.fig .tl,.fig .tri,.fig .rl,.fig .md{grid-template-columns:1fr!important}
-.fig .hd{flex-direction:column;gap:6px!important;margin-bottom:28px!important}
-.fig .ph h3,.fig *{white-space:normal!important}
-.fig .two,.fig .cards,.fig .c3,.fig .c4,.fig .bs,.fig .tl,.fig .tri,.fig .rl,.fig .md{grid-template-columns:1fr!important}
-.fig .cmp,.fig .fu{grid-template-columns:118px 1fr 1fr!important}
-.fig .sec{grid-template-columns:60px 1fr 50px!important;padding:24px 22px!important}
-.fig .card{padding-right:100px!important;min-height:0!important}
-.fig .cap{font-size:28px!important;line-height:1.55}
-.fig .cmp>div,.fig .fu>div{padding:18px 14px!important}
-.fig .sec .sx{font-size:26px!important;line-height:1.5}
-.fig .cap,.fig .tt,.fig h3,.fig .sx,.fig p{text-wrap:balance}
-.fig .bar .lb,.fig .ex .tag{font-size:22px!important}
+</script><style>.fig{width:640px!important;padding:26px 26px 28px!important}
+.fig *{white-space:normal!important}
+.fig .hd{flex-direction:row!important;align-items:baseline;gap:12px!important;margin-bottom:18px!important;padding-bottom:12px!important}
+.fig .no{font-size:22px!important}
+.fig .tt{font-size:34px!important;line-height:1.3!important}
+.fig .cap{font-size:26px!important;line-height:1.5;margin-top:16px!important}
+.fig .band{margin-top:14px!important;padding:16px 18px!important;font-size:25px!important}
+.fig .cap,.fig .tt,.fig h3,.fig .sx,.fig p,.fig .band,.fig .say{text-wrap:balance}
+.fig .cmp,.fig .fu{grid-template-columns:124px 1fr 1fr!important}
+.fig .cmp>div,.fig .fu>div{padding:11px 14px!important;font-size:24px!important;line-height:1.35}
+.fig .fu .k,.fig .cmp .rl{font-size:21px!important}
+.fig .sec{grid-template-columns:56px 1fr 46px!important;padding:12px 20px!important;margin-top:10px!important}
+.fig .sec:first-child{margin-top:0!important}
+.fig .sec .sn{font-size:50px!important}.fig .sec .sx{font-size:26px!important;line-height:1.45}
+.fig .sec svg{width:40px;height:46px}
+.fig .bar .lb,.fig .ex .tag{font-size:20px!important}
+.fig .cards .card{padding:18px 18px!important;min-height:0!important}
+.fig .cards{grid-template-columns:1fr 1fr!important;gap:12px!important}
+.fig .card .n{font-size:40px!important;right:16px!important;top:14px!important}
+.fig .card .tg{font-size:20px!important;padding-right:34px}
+.fig .card h3{font-size:30px!important;margin:6px 0 8px!important}
+.fig .card p{font-size:22px!important;line-height:1.55}.fig .card p br{display:none}
+.fig .bs{grid-template-columns:1fr 1fr!important;gap:12px!important}
+.fig .bs .col h4{padding:12px 16px!important;font-size:24px!important}
+.fig .bs .col .it{padding:11px 16px!important;font-size:23px!important}
+.fig .bs .col .it span{display:none}
+.fig .no{white-space:nowrap!important;flex-shrink:0}
+.fig .cmp,.fig .fu{grid-template-columns:150px 1fr 1fr!important}
+.fig .cmp>div,.fig .fu>div{text-wrap:balance}
+.fig .fu .k,.fig .cmp .rl{padding:11px 10px!important}
+#f3 .c3{grid-template-columns:1fr!important;gap:10px!important}
+#f3 .cd{display:grid;grid-template-columns:72px 1fr;column-gap:18px;text-align:left;padding:14px 20px!important;align-items:center}
+#f3 .cd svg{width:72px;height:72px;grid-row:span 2}#f3 .cd h3{margin:0 0 2px!important;font-size:28px!important}
+#f3 .cd h3 br,#f3 .cd p br{display:none}#f3 .cd p{font-size:22px!important}
+#f6 .hubm .core{padding:16px!important}#f6 .hubm .hg div{padding:16px 14px!important}
+#f7 .rb{padding:18px 16px!important}
 </style></body></html>
