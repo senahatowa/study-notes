@@ -9,6 +9,6 @@ if [ -z "$LP_URL" ]; then echo "LPのURLを指定してください: ./build.sh 
 sed "s#(LPのURL)#(${LP_URL})#g" manuscript.md > .build.md
 pandoc .build.md -f markdown-implicit_figures -t epub3 --toc --toc-depth=1 --split-level=1 \
   --css style.css --epub-cover-image cover.jpg -M toc-title=目次 \
-  -o nidaime-sendai-no-rieki.epub
+  -o nidaime-wa-chigau-yama.epub
 rm -f .build.md
-echo "OK: nidaime-sendai-no-rieki.epub（CTAリンク: ${LP_URL}）"
+echo "OK: nidaime-wa-chigau-yama.epub（CTAリンク: ${LP_URL}）"
