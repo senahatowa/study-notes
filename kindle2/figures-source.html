@@ -57,10 +57,11 @@ svg text{font-family:NS}
 .sec:first-child{margin-top:0}
 .sec .sn{font-family:SR;font-weight:900;font-size:70px;color:var(--g);line-height:1;text-align:center}
 .sec .sx{font-weight:900;font-size:34px;line-height:1.5}
-</style></head><body>
+</style><style>.hubm .core{background:#1C1C1E;color:#fff;border-radius:20px;padding:26px;text-align:center}.hubm .core b{display:block;font-size:40px;font-weight:900}.hubm .core span{font-size:25px;font-weight:700;color:#D9BC77}
+.hubm .hg{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px;position:relative}.hubm .hg div{border:2px solid #E5E2DC;border-radius:18px;padding:22px 18px;text-align:center}.hubm .hg b{display:block;font-size:32px;font-weight:900;margin-bottom:8px}.hubm .hg span{font-size:24px;font-weight:700;color:#8C6F2C;line-height:1.5}</style></head><body>
 
 <section class="fig" id="f1"><div class="hd"><span class="no">図1</span><span class="tt">本業は、売上と一緒に重くなる</span></div>
-<svg width="1064" height="640" viewBox="0 0 1064 640" id="s1" style="overflow:visible"></svg>
+<svg width="540" height="580" viewBox="0 0 540 580" id="s1" style="overflow:visible"></svg>
 <div class="note">※構造を示すイメージです</div>
 <div class="cap">その横に、<b>利益の厚いもうひとつの柱</b>を立てられるとしたら</div></section>
 
@@ -97,13 +98,9 @@ svg text{font-family:NS}
 </div></section>
 
 <section class="fig" id="f6"><div class="hd"><span class="no">図6</span><span class="tt">教育事業を持つと、本業まで強くなる</span></div>
-<svg width="1064" height="640" viewBox="0 0 1064 640">
-<g stroke="#A8873A" stroke-width="3" stroke-dasharray="8 8"><line x1="532" y1="320" x2="250" y2="120"/><line x1="532" y1="320" x2="814" y2="120"/><line x1="532" y1="320" x2="250" y2="520"/><line x1="532" y1="320" x2="814" y2="520"/></g>
-<circle cx="532" cy="320" r="130" fill="#1C1C1E"/>
-<text x="532" y="308" text-anchor="middle" font-size="38" font-weight="900" fill="#fff">教育事業</text>
-<text x="532" y="352" text-anchor="middle" font-size="22" font-weight="700" fill="#D9BC77">社長の知見</text>
-<g id="hub"></g>
-</svg></section>
+<div class="hubm"><div class="core"><b>教育事業</b><span>社長の知見</span></div><div class="hg">
+<div><b>採用</b><span>求人費をかけずに人が集まる</span></div><div><b>同業者</b><span>ライバル会社がお客さんになる</span></div>
+<div><b>社員育成</b><span>判断基準が言葉になる</span></div><div><b>紹介・取引</b><span>修了生が本業に売上を運ぶ</span></div></div></div><svg style="display:none"><g id="hub"></g></svg></section>
 
 <section class="fig" id="f7"><div class="hd"><span class="no">図7</span><span class="tt">社長がやること、やらないこと</span></div>
 <div class="rl2">
@@ -120,31 +117,25 @@ svg text{font-family:NS}
 <div id="secs"></div></section>
 
 <script>
-{// fig1 stacked bars + another pillar
-const s=document.getElementById('s1');const base=560,unit=118;let h='';
-h+=`<defs><linearGradient id="gg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9B866"/><stop offset="1" stop-color="#A8873A"/></linearGradient>
-<filter id="gl" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="14"/></filter></defs>`;
+{// fig1 mobile
+const s=document.getElementById('s1');const base=520,unit=100;let h='';
+h+=`<defs><linearGradient id="gg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9B866"/><stop offset="1" stop-color="#A8873A"/></linearGradient><filter id="gl" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="12"/></filter></defs>`;
+h+=`<rect x="0" y="4" width="24" height="24" rx="4" fill="#B3B0AA"/><text x="34" y="25" font-size="23" font-weight="700" fill="#45454B">人件費・家賃・広告費などのコスト</text><rect x="0" y="44" width="24" height="24" rx="4" fill="#A8873A"/><text x="34" y="65" font-size="23" font-weight="900" fill="#8E1B1B">利益</text>`;
 const cost=[['#D6D3CC',.34],['#B3B0AA',.30],['#8E8C87',.14],['#6E6D69',.12]];
-const stages=[['創業期',1],['成長期',2.1],['現在',3.4]];const bw=150;
-stages.forEach(([lab,v],i)=>{const x=40+i*200;let y=base;cost.forEach(([c,r])=>{const hh=v*unit*r;y-=hh;h+=`<rect x="${x}" y="${y}" width="${bw}" height="${hh}" fill="${c}"/>`});
+[['創業期',1],['成長期',2.1],['現在',3.4]].forEach(([lab,v],i)=>{const x=i*108,bw=88;let y=base;cost.forEach(([c,r])=>{const hh=v*unit*r;y-=hh;h+=`<rect x="${x}" y="${y}" width="${bw}" height="${hh}" fill="${c}"/>`});
 const ph=v*unit*.10;y-=ph;h+=`<rect x="${x}" y="${y}" width="${bw}" height="${ph}" fill="#A8873A"/>`;
-h+=`<text x="${x+bw/2}" y="${base+44}" text-anchor="middle" font-size="26" font-weight="900" fill="#1C1C1E">${lab}</text>`;
-if(i==2){h+=`<line x1="${x+bw+6}" y1="${y+ph/2}" x2="${x+bw+40}" y2="${y+ph/2}" stroke="#8E1B1B" stroke-width="3"/><text x="${x+bw+46}" y="${y+ph/2-4}" font-size="22" font-weight="900" fill="#8E1B1B">残る利益は</text><text x="${x+bw+46}" y="${y+ph/2+24}" font-size="22" font-weight="900" fill="#8E1B1B">細いまま</text>`}});
-h+=`<text x="315" y="60" text-anchor="middle" font-size="26" font-weight="900" fill="#7A7A80">本業</text>`;
-h+=`<line x1="20" y1="${base}" x2="620" y2="${base}" stroke="#BDBAB3" stroke-width="2"/>`;
-// divider
-h+=`<line x1="765" y1="40" x2="765" y2="${base+20}" stroke="#D8D4CC" stroke-width="2" stroke-dasharray="6 8"/>`;
-// another pillar
-const x4=820,w4=190,v4=3.0;let y4=base;
-h+=`<rect x="${x4-10}" y="${base-v4*unit-10}" width="${w4+20}" height="${v4*unit+10}" fill="#E9D59E" opacity=".55" filter="url(#gl)"/>`;
+h+=`<text x="${x+bw/2}" y="${base+40}" text-anchor="middle" font-size="25" font-weight="900" fill="#1C1C1E">${lab}</text>`;
+if(i==2){h+=`<text x="${x+bw/2}" y="${y-44}" text-anchor="middle" font-size="22" font-weight="900" fill="#8E1B1B">利益は</text><text x="${x+bw/2}" y="${y-16}" text-anchor="middle" font-size="22" font-weight="900" fill="#8E1B1B">細いまま</text>`}});
+h+=`<text x="98" y="250" text-anchor="middle" font-size="27" font-weight="900" fill="#7A7A80">本業</text>`;
+h+=`<line x1="0" y1="${base}" x2="310" y2="${base}" stroke="#BDBAB3" stroke-width="2"/><line x1="337" y1="100" x2="337" y2="${base+20}" stroke="#D8D4CC" stroke-width="2" stroke-dasharray="6 8"/>`;
+const x4=360,w4=176,v4=3.0;let y4=base;
+h+=`<rect x="${x4-8}" y="${base-v4*unit-8}" width="${w4+16}" height="${v4*unit+8}" fill="#E9D59E" opacity=".55" filter="url(#gl)"/>`;
 [['#D6D3CC',.12],['#B3B0AA',.10]].forEach(([c,r])=>{const hh=v4*unit*r;y4-=hh;h+=`<rect x="${x4}" y="${y4}" width="${w4}" height="${hh}" fill="${c}"/>`});
 const p4=v4*unit*.78;y4-=p4;h+=`<rect x="${x4}" y="${y4}" width="${w4}" height="${p4}" fill="url(#gg)"/>`;
-h+=`<text x="${x4+w4/2}" y="${y4+p4/2+4}" text-anchor="middle" font-size="40" font-weight="900" fill="#fff">利益</text><text x="${x4+w4/2}" y="${y4+p4/2+42}" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">がそのまま残る</text>`;
-h+=`<rect x="${x4+10}" y="${y4-62}" width="${w4-20}" height="46" rx="23" fill="#8E1B1B"/><text x="${x4+w4/2}" y="${y4-31}" text-anchor="middle" font-size="22" font-weight="900" fill="#fff">もうひとつの柱</text>`;
-h+=`<text x="${x4+w4/2}" y="${base+44}" text-anchor="middle" font-size="22" font-weight="900" fill="#1C1C1E">仕入れも在庫もない</text>`;
-h+=`<line x1="790" y1="${base}" x2="1040" y2="${base}" stroke="#BDBAB3" stroke-width="2"/>`;
-// legend
-h+=`<rect x="20" y="96" width="24" height="24" rx="4" fill="#B3B0AA"/><text x="54" y="116" font-size="21" font-weight="700" fill="#45454B">人件費・家賃・広告費などのコスト</text><rect x="420" y="96" width="24" height="24" rx="4" fill="#A8873A"/><text x="454" y="116" font-size="21" font-weight="900" fill="#8E1B1B">利益</text>`;
+h+=`<text x="${x4+w4/2}" y="${y4+p4/2}" text-anchor="middle" font-size="42" font-weight="900" fill="#fff">利益</text><text x="${x4+w4/2}" y="${y4+p4/2+40}" text-anchor="middle" font-size="23" font-weight="700" fill="#fff">がそのまま残る</text>`;
+h+=`<rect x="${x4}" y="${y4-60}" width="${w4}" height="46" rx="23" fill="#8E1B1B"/><text x="${x4+w4/2}" y="${y4-29}" text-anchor="middle" font-size="23" font-weight="900" fill="#fff">もうひとつの柱</text>`;
+h+=`<text x="${x4+w4/2}" y="${base+40}" text-anchor="middle" font-size="21" font-weight="900" fill="#1C1C1E">仕入れも在庫もない</text>`;
+h+=`<line x1="${x4-10}" y1="${base}" x2="540" y2="${base}" stroke="#BDBAB3" stroke-width="2"/>`;
 s.innerHTML=h}
 {const B=[['同じ業界で<br>上を目指す経営者','あなたが数年前に<br>通った道を歩く人'],['独立・開業を<br>目指す人','業界に入りたいが<br>始め方が分からない人'],['現場の技術を<br>身につけたい人','あなたの会社の技術を<br>仕事にしたい人']];
 const ic='<svg width="96" height="96" viewBox="0 0 96 96"><circle cx="48" cy="48" r="46" fill="#EFE6D2"/><circle cx="48" cy="38" r="15" fill="#1C1C1E"/><path d="M20 78 a28 24 0 0 1 56 0 Z" fill="#1C1C1E"/></svg>';
@@ -154,4 +145,17 @@ document.getElementById('hub').innerHTML=H.map(([x,y,t,d])=>`<rect x="${x-150}" 
 {const L=['社長の知見を、最短3日で<br>100万円の講座にまとめる方法','一度も会ったことのない人が、<br>100万円の講座に申し込む流れ','1人あたり1,000円以下で、<br>本気で学びたい人を集める方法','社長が売り込まなくても<br>申し込みが入る仕組み'];
 const lock='<svg width="54" height="62" viewBox="0 0 54 62"><rect x="4" y="26" width="46" height="34" rx="7" fill="#1C1C1E"/><path d="M14 26 V18 a13 13 0 0 1 26 0 V26" fill="none" stroke="#1C1C1E" stroke-width="6"/><circle cx="27" cy="42" r="5" fill="#A8873A"/></svg>';
 document.getElementById('secs').innerHTML=L.map((t,i)=>`<div class="sec"><div class="sn">${i+1}</div><div class="sx">${t}</div><div>${lock}</div></div>`).join('')}
-</script></body></html>
+</script><style>.fig{width:600px!important;padding:36px 30px 40px!important}
+.fig [style*="grid-template-columns"], .fig .c3,.fig .c4,.fig .bs,.fig .tl,.fig .tri,.fig .rl,.fig .md{grid-template-columns:1fr!important}
+.fig .hd{flex-direction:column;gap:6px!important;margin-bottom:28px!important}
+.fig .ph h3,.fig *{white-space:normal!important}
+.fig .two,.fig .cards,.fig .c3,.fig .c4,.fig .bs,.fig .tl,.fig .tri,.fig .rl,.fig .md{grid-template-columns:1fr!important}
+.fig .cmp,.fig .fu{grid-template-columns:118px 1fr 1fr!important}
+.fig .sec{grid-template-columns:60px 1fr 50px!important;padding:24px 22px!important}
+.fig .card{padding-right:100px!important;min-height:0!important}
+.fig .cap{font-size:28px!important;line-height:1.55}
+.fig .cmp>div,.fig .fu>div{padding:18px 14px!important}
+.fig .sec .sx{font-size:26px!important;line-height:1.5}
+.fig .cap,.fig .tt,.fig h3,.fig .sx,.fig p{text-wrap:balance}
+.fig .bar .lb,.fig .ex .tag{font-size:22px!important}
+</style></body></html>
