@@ -474,7 +474,7 @@ lang: ja
 - 1人あたり1,000円以下で、本気で学びたい人を集める方法
 - 先生が売り込まなくても申し込みが入る仕組み
 
-[LINEで無料講座を受け取る →](LPのURL){.btn}
+[LINEで無料講座を受け取る →](https://senahatowa.github.io/study-notes/kindle1/){.btn}
 
 [登録は無料です。いつでも解除できます。]{.ctafree}
 

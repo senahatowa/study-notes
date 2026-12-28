@@ -6,12 +6,11 @@
 
 | 項目 | 状態 |
 |---|---|
-| LPのURL | **未入力**（これだけで出版が止まっています） |
+| LPのURL | https://senahatowa.github.io/study-notes/kindle1/ |
 | KDPアカウント、税務情報、振込口座の登録 | 未登録なら、出版前に必要 |
-| 原稿EPUB | 検証済み（エラー0）。LPのURLを入れて作り直すだけ |
+| 原稿EPUB | LPのURL入りで作り直し、検証済み（エラー0）。そのまま入稿できます |
 | 表紙JPG | 1600×2560、RGB。KDPの推奨サイズを満たしています |
 
-LPができたら、URLを差し込んでEPUBを作り直します（`./build.sh https://LPのURL`）。
 
 ---
 
@@ -96,7 +95,7 @@ Sotsugyosei ga Ooi Kyoshitsu hodo, Ichiokuen ni Chikai
 | 項目 | 入力内容 |
 |---|---|
 | DRM | 適用する |
-| 原稿 | `sotsugyosei-ga-ooi-kyoshitsu.epub`（LPのURLを入れて作り直したもの） |
+| 原稿 | `sotsugyosei-ga-ooi-kyoshitsu.epub`（LPのURL入り・最終版） |
 | 表紙 | 「表紙をアップロード」で `cover.jpg` |
 | AI生成コンテンツ | **はい**。文章：AI生成（人の手で編集）。画像：AI生成（図版・表紙） |
 | ページの向き | 左から右（横書き） |
