@@ -1,0 +1,151 @@
+/* 提案書の土台（A4縦・1ページ＝section.page）。83版目で通った見た目。
+   色は紺と赤だけ。影・ぼかしは使わない（PDFで灰色の四角になる）。
+   --gold と --green は名前だけ残した紺系の灰色で、別の色を足さないための置き換え。 */
+:root{
+  --bg:#F2EDE3; --navy:#1C2142; --navy2:#262C55; --red:#C3272E; --pink:#F59A96;
+  --card:#FFFDF8; --line:#E6DDCD; --gray:#4F5366; --gray2:#5F6377; --tint:#F8E7E4; --ink:#1C2142;
+  --gold:#4f5577; --green:#1c2145;
+}
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#888}
+body{font-family:'Noto Sans JP','Noto Sans KR',sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact;font-feature-settings:"palt" 1;}
+.page{width:210mm;height:297mm;background:var(--bg);position:relative;overflow:hidden;padding:15mm 14.5mm 0 14.5mm;page-break-after:always;break-after:page;display:flex;flex-direction:column}
+.page:last-child{page-break-after:auto}
+.body{flex:1;display:flex;flex-direction:column;gap:14px;min-height:0}
+/* header */
+.hdr{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:12px;gap:10px}
+.lbl{color:var(--red);font-weight:700;font-size:12.5px;display:flex;align-items:center;gap:10px;line-height:1.35;max-width:62%}
+.lbl:before{content:"";width:22px;height:2px;background:var(--red);flex:none}
+.lbl .sep{color:#d9a3a3;margin:0 4px;font-weight:400}
+.nav{display:flex;gap:3px;font-size:10px;font-weight:700;color:var(--navy);align-items:center;white-space:nowrap;padding-top:1px}
+.nav span{padding:2px 3px}
+.nav span.off{color:var(--gray2)}
+.nav span.on{background:var(--red);color:#fff;border-radius:3px;padding:2px 6px}
+.nav i{color:var(--gray2);font-style:normal;font-weight:400}
+h1.t{font-size:29px;line-height:1.38;font-weight:900;letter-spacing:.01em;color:var(--navy);margin-bottom:6px}
+h1.t .r,.r{color:var(--red)}
+.lead{font-size:13.5px;color:var(--gray);font-weight:700;line-height:1.65;margin-bottom:2px}
+.quote-lead{background:var(--card);border-left:3px solid var(--red);padding:10px 14px;font-size:12.5px;line-height:1.7;color:#3a3f57;border-radius:0 6px 6px 0}
+/* footer */
+.foot{border-top:1px solid #d8cfbf;margin:0 0 0 0;padding:7px 0 9mm;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;font-size:8.3px;color:var(--gray);line-height:1.55;min-height:16mm;margin-top:10px;font-size:8.8px}
+.foot .n{font-size:11px;color:var(--gray);flex:none}
+/* cards */
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.card.navy{background:var(--navy);border-color:var(--navy);color:#fff}
+.card.redb{border:2px solid var(--red)}
+.card.tint{background:var(--tint);border-color:#f0d4d0}
+.card.dash{border:1.5px dashed #c9bfae;background:#F7F2E9}
+.card h3,.h3{font-size:15.5px;font-weight:900;line-height:1.45;margin-bottom:5px}
+.card p,.p{font-size:12px;line-height:1.75;color:#3d4258}
+.card.navy p{color:#d8dbe8}
+.sm{font-size:11px;line-height:1.65;color:var(--gray)}
+.xs{font-size:10.4px;line-height:1.55;color:var(--gray)}
+.tag{display:inline-block;background:var(--red);color:#fff;font-size:10.3px;font-weight:700;padding:2px 8px;border-radius:4px;margin-bottom:6px;line-height:1.5}
+.tag.navy{background:var(--navy)}
+.tag.gray{background:#8a8fa3}
+.tag.gold{background:var(--gold)}
+.tag.line{background:transparent;color:var(--red);border:1px solid var(--red)}
+.chip{display:inline-block;border:1px solid #cfc6b6;background:#fff;border-radius:999px;padding:3px 10px;font-size:10.8px;font-weight:700;margin:2px 3px 2px 0}
+.navy .chip{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.35);color:#fff}
+.sec{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:900;color:var(--navy);margin-top:2px}
+.sec b{color:var(--red);font-size:10.5px;letter-spacing:.06em}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.g5{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}
+.row{display:flex;gap:10px;align-items:stretch}
+.c{text-align:center}
+.big{font-size:34px;font-weight:900;color:var(--red);line-height:1.1;letter-spacing:-.01em}
+.big small{font-size:13px;margin-left:2px}
+.mid{font-size:22px;font-weight:900;color:var(--navy);line-height:1.15}
+.mid small{font-size:11px;margin-left:2px}
+.unit{font-size:12px;font-weight:700}
+/* banner */
+.banner{position:relative;margin-top:16px;background:linear-gradient(120deg,#1C2142,#252c5a);color:#fff;border-radius:14px;border-left:8px solid var(--red);padding:20px 22px 16px;box-shadow:none}
+.banner::before{content:"このページの結論";position:absolute;top:-11px;left:16px;background:var(--red);color:#fff;font-size:10.5px;font-weight:900;letter-spacing:.06em;padding:3px 10px;border-radius:4px}
+.banner .s{font-size:11.5px;color:#cfd3e6;margin-bottom:4px}
+.banner .b{font-size:21px;font-weight:900;line-height:1.45}
+.banner .b em{font-style:normal;color:var(--pink)}
+/* table */
+table.tb{width:100%;border-collapse:separate;border-spacing:0;font-size:11.2px;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.tb th{background:var(--navy);color:#fff;font-weight:700;padding:8px 9px;text-align:left;font-size:11.2px}
+.tb td{padding:8px 9px;border-top:1px solid var(--line);line-height:1.6;vertical-align:top}
+.tb tr td:first-child{font-weight:700;color:var(--navy);white-space:nowrap}
+.tb .hl{background:#fbefed}
+.tb .win{color:var(--red);font-weight:900}
+/* bars */
+.bar{height:16px;border-radius:3px;background:var(--navy)}
+.bar.r{background:var(--red)}
+.bar.g{background:#b9b2a4}
+.barrow{display:grid;grid-template-columns:64px 1fr 58px;align-items:center;gap:8px;font-size:10.8px;margin:3px 0}
+.barrow .v{font-weight:700;text-align:right}
+/* flow */
+.flow{display:flex;align-items:stretch;gap:0}
+.flow .st{flex:1;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 7px;text-align:center;font-size:11.5px;font-weight:700;line-height:1.5;display:flex;flex-direction:column;justify-content:center}
+.flow .ar{width:16px;display:flex;align-items:center;justify-content:center;color:var(--red);font-weight:900;font-size:14px;flex:none}
+.flow .st.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.flow .st.red{border:2px solid var(--red)}
+/* numbered */
+.num{width:22px;height:22px;border-radius:50%;background:var(--navy);color:#fff;font-weight:900;font-size:11px;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.num.r{background:var(--red)}
+.li{display:flex;gap:9px;align-items:flex-start;margin:5px 0}
+.li .tx{font-size:12px;line-height:1.65}
+.li .tx b{font-size:12.5px;color:var(--navy)}
+/* phone */
+.phone{width:168px;height:330px;border-radius:26px;background:#11152e;padding:9px;flex:none;box-shadow:none}
+.phone .scr{width:100%;height:100%;border-radius:19px;background:#fff;overflow:hidden;position:relative;font-size:9px}
+.phone .bar0{height:20px;background:#f4f4f4;font-size:7.5px;display:flex;align-items:center;justify-content:center;color:#666;font-weight:700}
+/* line chat */
+.lchat{background:#8ea3c7;height:100%;padding:6px 6px}
+.lmsg{background:#fff;border-radius:10px;padding:6px 7px;font-size:8.3px;line-height:1.5;margin:5px 0;color:#222}
+.lbtn{background:#06C755;color:#fff;border-radius:6px;text-align:center;font-weight:700;padding:4px;margin-top:4px;font-size:8.3px}
+/* misc */
+.note{font-size:10.3px;color:var(--gray);line-height:1.55}
+.hr{height:1px;background:#d8cfbf;margin:4px 0}
+.pill{display:inline-block;background:var(--navy);color:#fff;border-radius:6px;padding:4px 10px;font-weight:700;font-size:11px}
+.pill.r{background:var(--red)}
+.kv{display:grid;grid-template-columns:62px 1fr;gap:3px 8px;font-size:10.5px;line-height:1.6}
+.kv dt{color:var(--gray);font-weight:700}
+.kv dd{font-weight:700}
+.vs{font-size:20px;font-weight:900;color:var(--red);display:flex;align-items:center;justify-content:center}
+.strike{color:var(--gray2);text-decoration:line-through}
+.mark{background:linear-gradient(transparent 62%,#f6c9c5 62%)}
+.ok{color:var(--green);font-weight:900}
+.ng{color:var(--red);font-weight:900}
+.cover{padding:0;background:var(--navy)}
+.divider{padding:0;background:var(--navy);color:#fff}
+.letter{font-family:'Klee One',serif}
+.hyp{display:inline-block;white-space:nowrap;font-size:8.5px;font-weight:700;color:#8a6d1f;background:#f6ecd0;border-radius:3px;padding:1px 5px;vertical-align:middle;margin-left:4px}
+.fact{display:inline-block;font-size:8.5px;font-weight:700;color:#2f6b57;background:#dcebe4;border-radius:3px;padding:1px 5px;vertical-align:middle;margin-left:4px}
+.ask{display:inline-block;font-size:8.5px;font-weight:700;color:#fff;background:#8a8fa3;border-radius:3px;padding:1px 5px;vertical-align:middle;margin-left:4px}
+.body,.lead{zoom:1.12}
+h1.t{font-size:32px}
+
+.why{background:var(--card);border-radius:12px;padding:10px 14px;border:1px solid var(--line)}
+.why .h{font-size:11px;font-weight:900;color:var(--navy);margin-bottom:6px}
+.why .row{display:grid;grid-template-columns:1fr 16px 1fr 16px 1fr;gap:4px;align-items:stretch}
+.why .st{border-radius:8px;background:#f3efe6;padding:8px 10px}
+.why .st.r{background:#fbe9e9;border:1.5px solid var(--red)}
+.why .n{font-size:10px;font-weight:900;color:var(--red)}
+.why .t{font-size:12px;font-weight:900;line-height:1.45;color:var(--ink)}
+.why .x{font-size:10px;color:#5c6075;line-height:1.45;margin-top:2px}
+.why .ar{display:flex;align-items:center;justify-content:center;color:var(--red);font-weight:900;font-size:16px}
+
+.src{font-size:9.6px;line-height:1.45;color:#4b5064;margin-top:5px;font-weight:500;opacity:1;text-align:left}
+.src .k{display:inline-block;font-size:8.3px;font-weight:900;color:#fff;background:var(--navy);border-radius:3px;padding:0 4px;margin-right:4px;letter-spacing:.02em;vertical-align:1px}
+.src .k.tv{background:#7a7f94}.src .k.own{background:#b08a2e}.src .k.hear{background:var(--red)}.src .k.pub{background:#5d7a6b}
+.navy .src,.card.navy .src{color:#c6cae0}
+.body>*{flex-shrink:0}
+.divider .lbl{color:#ff8f87}.divider .lbl:before{background:#ff8f87}
+
+/* 長い言葉は意味の切れ目で折る。足もとと表は通常の折り方 */
+.page *{word-break:auto-phrase;text-wrap:balance}
+.page .foot *,.page table *{word-break:normal;text-wrap:pretty}
+/* 前のページ／このページ */
+.bridge{margin:-6px 0 6px;line-height:1.5}
+.bridge .prev{font-size:11px;color:#5f5a4e}
+.bridge .this{font-size:13.5px;font-weight:900;color:var(--navy)}
+.bridge .this b{color:var(--red);font-size:11px;margin-right:6px}
+/* 箱の中の文字を上下左右の中央に */
+.center{display:flex;align-items:center;justify-content:center;text-align:center}

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<title>ページの見本（提案書）</title>
+<!-- 書体：Noto Sans JP（400/500/700/900）と手紙用の Klee One。npm の @fontsource/noto-sans-jp・@fontsource/klee-one を入れ、その CSS を link する -->
+<link rel="stylesheet" href="base.css">
+</head><body>
+<!-- ページの見本。中身はすべて例。案件ごとに言葉・数字・写真を差しかえる。
+     1ページ＝1つのsection.page。本文(.body)は build_pdf.js がページの高さに合わせて拡大縮小する。 -->
+
+<!-- ① 表紙：何を約束する提案かを1文で -->
+<section class="page cover" style="color:#fff;padding:26mm 20mm 0">
+  <div style="font-size:13px;font-weight:700;color:#cfd3e6">〇〇株式会社様　ご提案資料</div>
+  <div style="margin-top:58mm;font-size:46px;font-weight:900;line-height:1.3">新しい投資を増やさずに、<br><span style="color:#ff8f87">来る理由</span>と<span style="color:#ff8f87">また来る理由</span>で<br>売上を伸ばす。</div>
+  <div style="margin-top:18px;font-size:17px;font-weight:700;color:#e8e9f1">年間 販売強化プロジェクトのご提案</div>
+  <div style="position:absolute;left:20mm;bottom:16mm;font-size:12px;color:#cfd3e6">2027年1月　｜　提案者名</div>
+</section>
+
+<!-- ② 対応領域：できることの幅を項目の数で。減らさない -->
+<section class="page">
+  <div class="hdr"><div class="lbl">事業支援・対応領域</div></div>
+  <h1 class="t">魅力を伝え、お客様を増やし、<br><span class="r">売上を伸ばす</span>。</h1>
+  <div class="body">
+    <div class="lead">企画から制作、販売、効果の検証まで一貫して対応します。8つの領域・40の対応項目。</div>
+    <div class="g4"><div class="card" style="padding:0;overflow:hidden"><div style="background:var(--navy);color:#fff;padding:8px 12px;font-weight:900;font-size:13px;line-height:1.35"><span style="color:#ff8f87;margin-right:6px">01</span>事業・販売戦略</div><div style="padding:8px 10px;font-size:11px;line-height:1.75;color:#3d4258;white-space:nowrap">● お客様・競合の調査<br>● 伸びしろの発掘<br>● 季節の販売戦略<br>● 年間の販促計画<br>● 売上・利益の設計</div></div><div class="card" style="padding:0;overflow:hidden"><div style="background:var(--navy);color:#fff;padding:8px 12px;font-weight:900;font-size:13px;line-height:1.35"><span style="color:#ff8f87;margin-right:6px">02</span>商品・体験企画</div><div style="padding:8px 10px;font-size:11px;line-height:1.75;color:#3d4258;white-space:nowrap">● 季節の催し<br>● 限定商品・セット<br>● 体験・ツアー<br>● 強みの言語化<br>● 先行販売</div></div><div class="card" style="padding:0;overflow:hidden"><div style="background:var(--navy);color:#fff;padding:8px 12px;font-weight:900;font-size:13px;line-height:1.35"><span style="color:#ff8f87;margin-right:6px">03</span>広告・情報発信</div><div style="padding:8px 10px;font-size:11px;line-height:1.75;color:#3d4258;white-space:nowrap">● SNS広告<br>● 検索・地図対策<br>● SNS・動画企画<br>● 広告の進行<br>● 取材・記事</div></div><div class="card" style="padding:0;overflow:hidden"><div style="background:var(--navy);color:#fff;padding:8px 12px;font-weight:900;font-size:13px;line-height:1.35"><span style="color:#ff8f87;margin-right:6px">04</span>ブランド・物語</div><div style="padding:8px 10px;font-size:11px;line-height:1.75;color:#3d4258;white-space:nowrap">● 物語を伝える<br>● 伝わる見せ方<br>● コピー・文章<br>● 共同企画<br>● 話題づくり</div></div></div><div class="g4"><div class="card" style="padding:0;overflow:hidden"><div style="background:var(--navy);color:#fff;padding:8px 12px;font-weight:900;font-size:13px;line-height:1.35"><span style="color:#ff8f87;margin-right:6px">05</span>集客・販売促進</div><div style="padding:8px 10px;font-size:11px;line-height:1.75;color:#3d4258;white-space:nowrap">● 予約・販売強化<br>● ホテル・旅行会社<br>● キャンペーン<br>● 販売ページ<br>● 海外向け案内</div></div><div class="card" style="padding:0;overflow:hidden"><div style="background:var(--navy);color:#fff;padding:8px 12px;font-weight:900;font-size:13px;line-height:1.35"><span style="color:#ff8f87;margin-right:6px">06</span>リピート</div><div style="padding:8px 10px;font-size:11px;line-height:1.75;color:#3d4258;white-space:nowrap">● 来た人へ再案内<br>● LINE・メール<br>● 会員の仕組み<br>● 再来店の理由<br>● 口コミを増やす</div></div><div class="card" style="padding:0;overflow:hidden"><div style="background:var(--navy);color:#fff;padding:8px 12px;font-weight:900;font-size:13px;line-height:1.35"><span style="color:#ff8f87;margin-right:6px">07</span>新規事業・販路</div><div style="padding:8px 10px;font-size:11px;line-height:1.75;color:#3d4258;white-space:nowrap">● 新しい収益源<br>● 法人・団体向け<br>● 学校・団体企画<br>● 他社と共同事業<br>● 県外・海外へ</div></div><div class="card" style="padding:0;overflow:hidden"><div style="background:var(--navy);color:#fff;padding:8px 12px;font-weight:900;font-size:13px;line-height:1.35"><span style="color:#ff8f87;margin-right:6px">08</span>データ・業務改善</div><div style="padding:8px 10px;font-size:11px;line-height:1.75;color:#3d4258;white-space:nowrap">● 売上・広告分析<br>● 広告費の検証<br>● AIで効率化<br>● 仕組み化<br>● 外部業者の窓口</div></div></div>
+    <div class="card navy center" style="font-size:15px;font-weight:900">提案だけで終わらず、実際に形にして、売上につなげるところまで。</div>
+  </div>
+  <div class="foot"><div>実作業は、御社・今のお取引先と分担し、提案者も手を動かします。</div><div class="n">2</div></div>
+</section>
+
+<!-- ③ 章の扉：ここまで → 次は。PARTの済／ここから／このあと -->
+<section class="page divider" style="padding:22mm 18mm 0">
+  <div class="hdr"><div class="lbl">扉 ｜ PART1</div></div>
+  <div style="margin-top:62mm;font-size:17px;font-weight:900;color:#cfd3e6">ここまでは、御社のいまと、狙うお客様の話でした。</div>
+  <div style="font-size:50px;font-weight:900;line-height:1.25;margin-top:10px">次は、<span style="color:#ff8f87">最初の90日</span>です。</div>
+  <div style="font-size:16px;font-weight:700;line-height:1.8;margin-top:16px;color:#e8e9f1">お金も人も、ほとんど増やさずにできることからです。</div>
+  <div style="margin-top:34px">
+    <div style="display:grid;grid-template-columns:86px 170px 1fr 96px;align-items:center;background:#fff;border-radius:10px;padding:16px 20px"><b style="color:var(--red)">PART 1</b><b style="font-size:21px;color:var(--navy)">最初の90日</b><span style="font-weight:700;color:var(--navy)">探して、買えて、また来る入口</span><span style="text-align:right"><span class="pill r">ここから</span></span></div>
+    <div style="display:grid;grid-template-columns:86px 170px 1fr 96px;align-items:center;border:1px solid rgba(255,255,255,.22);border-radius:10px;padding:16px 20px;margin-top:10px;color:#8f95b3"><b>PART 2</b><b style="font-size:21px">数字を見て足す</b><span style="font-weight:700">季節・海外・地元の家族</span><span style="text-align:right;font-weight:900">このあと</span></div>
+  </div>
+</section>
+
+<!-- ④ 本文ページ：他社の実績（証拠が先） -->
+<section class="page">
+  <div class="hdr"><div class="lbl">施策1 他社の実績 1/4</div><div class="nav"><span>結論</span><i>·</i><span>現状</span><i>·</i><span class="on">観光客</span><i>·</i><span class="off">地元</span><i>·</i><span class="off">進め方</span></div></div>
+  <h1 class="t">送り方を変えた施設は、<br><span class="r">もう数字が出ている</span>。</h1>
+  <div class="body">
+    <div class="bridge"><div class="prev"><b>前のページ</b>　最初の90日は、来るとまた来るの4つ。</div><div class="this"><b>このページ</b>同じことをした施設の、<span class="r">結果の数字</span></div></div>
+    <div class="g3">
+      <div class="card c"><div class="sm">施設A（例）</div><div class="big">6<small>倍</small></div><div class="p">期限を知らせた回の販売件数</div></div>
+      <div class="card c"><div class="sm">施設B（例）</div><div class="big">62<small>%</small></div><div class="p">年パスを買った人が、また来た割合</div></div>
+      <div class="card c redb"><div class="sm">御社（いま）</div><div class="mid">2,361<small>人</small></div><div class="p">友だちはもういる。最初の1通を変える</div></div>
+    </div>
+    <div class="why"><div class="h">なぜ効いたか</div><div class="row"><div class="st"><div class="n">1</div><div class="t">期限がある</div><div class="x">「今週まで」で、今決める理由ができる</div></div><div class="ar">›</div><div class="st"><div class="n">2</div><div class="t">行く日が1つ</div><div class="x">毎回「次に行く日」を1つだけ入れる</div></div><div class="ar">›</div><div class="st r"><div class="n">3</div><div class="t">その場で使える</div><div class="x">登録した日に使える特典がある</div></div></div></div>
+    <div class="card"><div class="h3">御社では（例）</div>
+    <div class="flow"><div class="st">登録</div><div class="ar">›</div><div class="st">最初の1通</div><div class="ar">›</div><div class="st on">次に来る日</div><div class="ar">›</div><div class="st red">来店</div></div>
+    <div class="p" style="margin-top:8px">全員へは月2回だけ。誕生月など、来る理由がある日はその人だけへ。</div></div>
+  </div>
+  <div class="banner"><div class="b">友だちは、もういる。<em>最初の1通</em>を、次に来る日の入口に変える。</div></div>
+  <div class="foot"><div>出典：施設A 公式発表（2025年）、施設B 公式発表（2024年）。御社の友だち数は公式アカウントの表示（2026年12月確認）。数字は例。</div><div class="n">4</div></div>
+</section>
+
+<!-- ⑤ 値段の根拠：相場の中の位置＋積み上げ -->
+<section class="page">
+  <div class="hdr"><div class="lbl">施策4 プランの値段 2/7</div><div class="nav"><span>結論</span><i>·</i><span>現状</span><i>·</i><span class="on">観光客</span><i>·</i><span class="off">地元</span><i>·</i><span class="off">進め方</span></div></div>
+  <h1 class="t">10万円台と3.7万円のあいだに、<br><span class="r">公式の5万円</span>を置く。</h1>
+  <div class="body">
+    <div class="bridge"><div class="prev"><b>前のページ</b>　御社はもう、撮影地として売られている。</div><div class="this"><b>このページ</b>なぜ<span class="r">5万円</span>か。相場の空いている段に置く</div></div>
+    <div class="card">
+      <div class="h3">いま各社が売っている値段（例）</div>
+      <div class="barrow"><span>大手</span><div class="bar g" style="width:100%"></div><span class="v">130,900円</span></div>
+      <div class="barrow"><span>衣装込み</span><div class="bar g" style="width:76%"></div><span class="v">99,800円</span></div>
+      <div class="barrow"><span style="color:var(--red);font-weight:900">公式（案）</span><div class="bar r" style="width:38%"></div><span class="v" style="color:var(--red)">50,000円</span></div>
+      <div class="barrow"><span>格安</span><div class="bar g" style="width:28%"></div><span class="v">37,000円</span></div>
+    </div>
+    <div class="card"><div class="h3">積み上げ：手頃なプランに、足すもの</div>
+      <div class="flow"><div class="st">格安プラン<br><b>37,000</b></div><div class="ar">＋</div><div class="st">延長と支度<br><b>10,000</b></div><div class="ar">＋</div><div class="st">軽食<br><b>3,000</b></div><div class="ar">＝</div><div class="st red">公式<br><b>50,000</b></div></div></div>
+    <div class="card"><div class="h3">内訳：5万円は、誰にいくら入るか（例）</div>
+      <div style="display:flex;height:34px;border-radius:6px;overflow:hidden;font-size:11.5px;font-weight:900;color:#fff"><div class="center" style="width:60%;background:var(--navy)">カメラマン 3万</div><div class="center" style="width:24%;background:var(--red)">御社 1.2万</div><div class="center" style="width:10%;background:#4f5366">支度</div><div class="center" style="width:6%;background:#8a8fa3">食</div></div>
+      <div class="p" style="margin-top:6px">御社の売上は1組1.2万円。カメラマンにも、ふたりにも得がある形。</div></div>
+  </div>
+  <div class="banner"><div class="b">高くて諦めていたお客様に、<em>公式の5万円</em>を。</div></div>
+  <div class="foot"><div>各社の公開ページ（確認日を書く・税込）。値段・内容は案で、御社が決めます。</div><div class="n">5</div></div>
+</section>
+
+<!-- ⑥ 評価表：同じものさしで比べる -->
+<section class="page">
+  <div class="hdr"><div class="lbl">全体像 ｜ 評価表</div><div class="nav"><span class="on">結論</span><i>·</i><span class="off">現状</span><i>·</i><span class="off">進め方</span></div></div>
+  <h1 class="t">施策を、<span class="r">根拠・効果・手間・費用</span>の<br>同じものさしで比べた。</h1>
+  <div class="body">
+    <table class="tb" style="table-layout:fixed"><colgroup><col style="width:23%"><col style="width:29%"><col style="width:9%"><col style="width:25%"><col style="width:14%"></colgroup><tr><th>施策</th><th>根拠（数字）</th><th>効果</th><th>御社の手間</th><th>費用</th></tr>
+      <tr><td>1 公式で買える</td><td>調べる人の半分は地図から</td><td class="win">●●●</td><td>初期3日／月2時間</td><td>追加なし</td></tr>
+      <tr><td>2 置き場所を増やす</td><td>近くに泊まる人 年85万人</td><td>●●</td><td>初期3日／月1回</td><td>少額</td></tr>
+      <tr><td>3 最初の1通</td><td>友だち2,361人</td><td>●●</td><td>初期1日／月2回</td><td>追加なし</td></tr>
+      <tr><td>4 公式のプラン</td><td>夜は単価が高い（発言）</td><td>●●</td><td>初期2日／今のまま</td><td>追加なし</td></tr>
+      <tr><td>5 季節の行事</td><td>近くに来る人 年27万人</td><td>●●</td><td>初期3日／季節ごと</td><td>印刷代</td></tr>
+      <tr><td>6 海外の入口</td><td>国別の調べ方の調査</td><td>●●</td><td>初期3日／月1回</td><td>少額</td></tr>
+      <tr><td>7 組む相手と</td><td>試合の日 1,500〜3,000人</td><td>●</td><td>了承のあと</td><td>原価のみ</td></tr></table>
+    <div class="g3"><div class="card c"><div class="sm">最初の90日</div><div class="big">4<small>つ</small></div><div class="p">追加の支出はほぼなし</div></div><div class="card c"><div class="sm">数字を見て足す</div><div class="big">2<small>つ</small></div><div class="p">当たりを見てから</div></div><div class="card c"><div class="sm">条件が整ったら</div><div class="big">1<small>つ</small></div><div class="p">相手の了承のあと</div></div></div>
+  </div>
+  <div class="banner"><div class="b">最初の3つは、ほとんど<em>追加の支出がない</em>。</div></div>
+  <div class="foot"><div>効果と手間は当方の見立てで、面談で御社の体制を伺って直します。</div><div class="n">6</div></div>
+</section>
+
+<!-- ⑦ 手紙 -->
+<section class="page">
+  <div class="hdr"><div class="lbl">最後に</div></div>
+  <h1 class="t">御社の物語を、<br><span class="r">次の季節へ、次の10年へ</span>。</h1>
+  <div class="body">
+    <div class="card letter" style="font-size:15px;line-height:2.1;padding:24px 28px">〇〇の皆さまへ<br><br>（自分の原点：地元、きっかけ）<br>（調べて、ほかの施設を自分の足で歩いて、感じたこと）<br>（御社の物語と、積み重ねてきたものへの敬意）<br>（経営者のお言葉の引用と、それへの共感）<br><br>値下げや一時の話題ではなく、来店と売上で応えます。<br>考えるだけでなく、現場にも入り、皆さまと一緒に手を動かします。<br>一緒に、次の10年をつくりましょう。<br><br><div style="text-align:right">2027年1月　提案者名</div></div>
+    <div class="sec"><b>PROMISE</b>お約束すること</div><div class="g3"><div class="card c"><span class="num r">1</span><div class="h3" style="margin-top:6px">数字で応える</div><div class="sm">90日ごとに数字でご判断を</div></div><div class="card c"><span class="num r">2</span><div class="h3" style="margin-top:6px">現場で一緒に動く</div><div class="sm">考える・つなぐ・手を動かす</div></div><div class="card c"><span class="num r">3</span><div class="h3" style="margin-top:6px">物語を守る</div><div class="sm">値下げで人を集めない</div></div></div>
+  </div>
+  <div class="foot"><div>本日は、お読みいただきありがとうございました</div><div class="n">7</div></div>
+</section>
+</body></html>
